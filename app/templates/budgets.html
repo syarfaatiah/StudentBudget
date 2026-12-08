@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h4 mb-1">Budgets</h1><p class="text-muted small">Limits apply to the current period. You are warned at 80% and again at 100% (also on Telegram if linked).</p>
+<div class="row g-3"><div class="col-lg-7"><div class="card p-3"><h2 class="h6">Current period <span id="period" class="text-muted small"></span></h2><div id="status"></div></div></div>
+<div class="col-lg-5"><div class="card p-3"><h2 class="h6">Edit limits</h2><form id="form"><label class="form-label small">Overall limit (RM, optional)</label><input class="form-control mb-2" id="total" type="number" step="0.01" min="0"><div id="cats"></div><div class="small text-muted mb-2">Leave a category empty to remove its limit.</div><button class="btn btn-primary">Save budget</button></form></div></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/budgets.js') }}"></script>{% endblock %}

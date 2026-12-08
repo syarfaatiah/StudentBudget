@@ -1,0 +1,40 @@
+{# "Sen" - StudentBudget's own mascot: a coin buddy with a sprout (savings that grow). Original artwork, pure SVG.
+   States are CSS classes on the wrapper: .is-thinking, .is-happy, .is-confused, .is-calm, .is-listening #}
+{% macro sen(uid="m", size=96, cls="", id="") -%}
+<span {% if id %}id="{{ id }}" {% endif %}class="sen {{ cls }}" style="--sen:{{ size }}px" aria-hidden="true">
+<svg viewBox="0 0 120 132" width="{{ size }}" height="{{ size * 1.1 }}">
+  <defs>
+    <radialGradient id="sen-g-{{ uid }}" cx=".38" cy=".32" r=".75">
+      <stop offset="0" stop-color="#ffe9a3"/><stop offset=".55" stop-color="#ffc93c"/><stop offset="1" stop-color="#f19a12"/>
+    </radialGradient>
+    <linearGradient id="sen-l-{{ uid }}" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8be06a"/><stop offset="1" stop-color="#3f9e3a"/>
+    </linearGradient>
+  </defs>
+  <ellipse class="sen-shadow" cx="60" cy="124" rx="30" ry="5" fill="#1d3b2a" opacity=".18"/>
+  <g class="sen-body">
+    <g class="sen-sprout">
+      <path d="M60 30 C60 22 60 16 61 10" stroke="#3f9e3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path d="M61 14 C66 4 80 3 84 8 C78 15 68 17 61 14Z" fill="url(#sen-l-{{ uid }})"/>
+      <path d="M60 18 C54 9 42 9 39 14 C45 20 54 21 60 18Z" fill="url(#sen-l-{{ uid }})"/>
+    </g>
+    <g class="sen-arm sen-arm-l"><path d="M20 78 C10 76 7 68 10 63" stroke="#e8900f" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g class="sen-arm sen-arm-r"><path d="M100 78 C110 76 113 68 110 63" stroke="#e8900f" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <circle cx="60" cy="74" r="44" fill="url(#sen-g-{{ uid }})" stroke="#e08a0b" stroke-width="4"/>
+    <circle cx="60" cy="74" r="35" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-dasharray="4 5"/>
+    <path d="M32 52 C38 40 50 34 62 34" stroke="#fff" stroke-opacity=".7" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g class="sen-face">
+      <g class="sen-eyes">
+        <ellipse class="sen-eye" cx="46" cy="70" rx="5.5" ry="7" fill="#2b2118"/>
+        <ellipse class="sen-eye" cx="74" cy="70" rx="5.5" ry="7" fill="#2b2118"/>
+        <circle cx="48" cy="67" r="2" fill="#fff"/><circle cx="76" cy="67" r="2" fill="#fff"/>
+      </g>
+      <ellipse cx="36" cy="84" rx="6.5" ry="4" fill="#ff7a8a" opacity=".55"/>
+      <ellipse cx="84" cy="84" rx="6.5" ry="4" fill="#ff7a8a" opacity=".55"/>
+      <path class="sen-mouth" d="M51 85 Q60 94 69 85" stroke="#2b2118" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <ellipse class="sen-mouth-o" cx="60" cy="88" rx="4" ry="4.5" fill="#2b2118"/>
+    </g>
+  </g>
+</svg>
+</span>
+{%- endmacro %}

@@ -1,0 +1,27 @@
+{
+ "source": "Kaggle 'Student Spending Dataset' (fictional/synthetic per its description)",
+ "rows": 1000,
+ "currency": "unstated",
+ "share_by_category": {
+  "rent": 0.3857,
+  "food": 0.1408,
+  "transport": 0.07,
+  "study": 0.0972,
+  "entertainment": 0.0476,
+  "shopping": 0.1336,
+  "health": 0.0641,
+  "other": 0.0609
+ },
+ "raw_share": {
+  "housing": 0.3857,
+  "food": 0.1408,
+  "transportation": 0.07,
+  "books_supplies": 0.0972,
+  "entertainment": 0.0476,
+  "personal_care": 0.0342,
+  "technology": 0.0994,
+  "health_wellness": 0.0641,
+  "miscellaneous": 0.0609
+ },
+ "median_monthly_non_tuition_total": 1784.0
+}

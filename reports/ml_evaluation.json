@@ -1,0 +1,153 @@
+{
+  "generated": "2026-12-07 19:51",
+  "category": {
+    "data": "hand-written (developer-written)",
+    "n_gold": 63,
+    "rules_accuracy": 0.873,
+    "rules_coverage": 0.937,
+    "ml_accuracy": 1.0,
+    "hybrid_rules_then_ml_accuracy": 0.937,
+    "leave_phrases_out": {
+      "n": 40,
+      "ml_accuracy": 0.75,
+      "rules_accuracy": 0.65,
+      "rules_coverage": 0.825
+    },
+    "note": "The gold set was written by the same developer who wrote the training phrases, so the first block is optimistic. The leave-phrases-out block removes 25% of the training phrases and tests on them, which is the fairer estimate of generalisation."
+  },
+  "forecast": {
+    "data": "synthetic students (5 archetypes, 90 days)",
+    "n_series": 120,
+    "mae_rm_next_7_days_total": {
+      "mean14": 33.65,
+      "ewma": 42.1,
+      "holt_damped": 48.36,
+      "weekday_profile": 28.52,
+      "blend": 34.1,
+      "selected_by_backtest": 32.38
+    },
+    "selection_counts": {
+      "mean14": 20,
+      "ewma": 3,
+      "blend": 14,
+      "weekday_profile": 82,
+      "holt_damped": 1
+    },
+    "chronos": "not run (optional package not installed)",
+    "note": "Synthetic data has a weekday/weekend pattern built in for some archetypes, so a weekday-aware model can win by construction. Real data may differ; the app therefore re-selects the model from each user's own backtest."
+  },
+  "risk": {
+    "data": "synthetic cohort, grouped 5-fold CV (a student never appears in both train and test)",
+    "positives_rate": 0.314,
+    "gradient_boosting": {
+      "auc": 0.983,
+      "accuracy@0.5": 0.932,
+      "f1@0.5": 0.891
+    },
+    "logistic_regression": {
+      "auc": 0.983,
+      "accuracy@0.5": 0.931,
+      "f1@0.5": 0.891
+    },
+    "naive_cover_rule": {
+      "auc": 0.926,
+      "accuracy@0.5": 0.814,
+      "f1@0.5": 0.58
+    },
+    "bootstrap_day14": {
+      "auc": 0.964,
+      "n": 360
+    },
+    "note": "Synthetic labels come from the same generator that created the features, so scores are optimistic. Treat as a sanity check that the pipeline learns a sensible signal, not as field accuracy."
+  },
+  "profile": {
+    "data": "kaggle student_spending.csv (fictional)",
+    "chosen_k": 5,
+    "silhouette_by_k": {
+      "3": 0.126,
+      "4": 0.128,
+      "5": 0.128
+    },
+    "cluster_sizes": [
+      170,
+      223,
+      171,
+      203,
+      233
+    ],
+    "cluster_labels": [
+      "High-outflow",
+      "Study-focused",
+      "Commuter",
+      "Shopper",
+      "Food-heavy"
+    ],
+    "note": "Silhouette below ~0.25 means weak structure: the clusters are soft. The app says 'closest profile' for that reason."
+  },
+  "anomaly": {
+    "data": "unit-level rule checks (duplicate / amount / OCR total / date) are covered by tests/test_ml.py",
+    "amount_parser_ok": true,
+    "note": "The Isolation-Forest vs robust-z comparison is in reports/evaluation.md section 5."
+  },
+  "intent_informal": {
+    "data": "hand-written informal set (50 sentences, developer-written)",
+    "results": {
+      "lr|informal_augmentation=False": {
+        "n_train": 1029,
+        "informal_gold_raw": 0.82,
+        "informal_gold_with_slang_normaliser": 0.9,
+        "formal_gold_with_normaliser": 0.839
+      },
+      "svm|informal_augmentation=False": {
+        "n_train": 1029,
+        "informal_gold_raw": 0.84,
+        "informal_gold_with_slang_normaliser": 0.9,
+        "formal_gold_with_normaliser": 0.828
+      },
+      "lr|informal_augmentation=True": {
+        "n_train": 1421,
+        "informal_gold_raw": 0.88,
+        "informal_gold_with_slang_normaliser": 0.9,
+        "formal_gold_with_normaliser": 0.839
+      },
+      "svm|informal_augmentation=True": {
+        "n_train": 1421,
+        "informal_gold_raw": 0.92,
+        "informal_gold_with_slang_normaliser": 0.9,
+        "formal_gold_with_normaliser": 0.805
+      }
+    },
+    "decision": "The slang normaliser gives most of the gain. Informal augmentation is OFF by default because it did not help once the normaliser is used and slightly hurt SVM on formal sentences. Add real classmate sentences to data/collected_utterances.csv and retrain to improve further."
+  },
+  "peer_index": {
+    "n": 99,
+    "mean_baseline": {
+      "mae_index": 0.241,
+      "mae_sd": 0.031,
+      "r2": -0.084
+    },
+    "Ridge": {
+      "mae_index": 0.197,
+      "mae_sd": 0.027,
+      "r2": 0.153,
+      "error_reduction_vs_baseline_pct": 18.3
+    },
+    "RandomForest": {
+      "mae_index": 0.136,
+      "mae_sd": 0.024,
+      "r2": 0.529,
+      "error_reduction_vs_baseline_pct": 43.6
+    },
+    "ExtraTrees": {
+      "mae_index": 0.122,
+      "mae_sd": 0.03,
+      "r2": 0.493,
+      "error_reduction_vs_baseline_pct": 49.4
+    },
+    "interval": {
+      "target_coverage": 0.8,
+      "observed_coverage": 0.869,
+      "mean_width_index": 0.572
+    }
+  }
+}

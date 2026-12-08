@@ -1,0 +1,3 @@
+# Optional extras (need internet + several hundred MB; the app works without them)
+setfit>=1.0        # preferred intent backend: INTENT_BACKEND=setfit, then python scripts/train_intent.py setfit
+gliner>=0.2        # zero-shot entity extraction (compared in scripts/evaluate.py)

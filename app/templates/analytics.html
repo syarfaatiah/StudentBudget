@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h4 mb-1">Analytics</h1><p class="text-muted small">Charts use only your own data. Forecasts and anomaly detection appear once there is enough history, never before.</p>
+<div class="row g-3 mb-3"><div class="col-lg-6"><div class="card p-3"><h2 class="h6">Balance forecast</h2><div id="forecast"></div></div></div>
+<div class="col-lg-6"><div class="card p-3"><h2 class="h6">Period vs period (same days elapsed)</h2><div style="height:220px"><canvas id="c-trend"></canvas></div><div id="trendtxt" class="small mt-2"></div></div></div></div>
+<div class="row g-3 mb-3"><div class="col-lg-6"><div class="card p-3"><h2 class="h6">Spending per period</h2><div style="height:220px"><canvas id="c-periods"></canvas></div></div></div>
+<div class="col-lg-6"><div class="card p-3"><h2 class="h6">AI coaching</h2><div id="coach"></div></div></div></div>
+<div class="row g-3"><div class="col-lg-6"><div class="card p-3"><h2 class="h6">Unusual spending <span class="estimate" id="method"></span></h2><div id="unusual"></div></div></div>
+<div class="col-lg-6"><div class="card p-3"><h2 class="h6">Saving ideas from your habits</h2><div id="savings"></div></div></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/analytics.js') }}"></script>{% endblock %}

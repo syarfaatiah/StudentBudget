@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3"><h1 class="h4 mb-0">Transactions</h1>
+ <div><a class="btn btn-sm btn-outline-primary" href="/api/export.csv">Export CSV</a> <button class="btn btn-sm btn-primary" id="add-btn">+ Expense</button> <button class="btn btn-sm btn-outline-primary" id="inc-btn">+ Income</button></div></div>
+<div class="card p-3 mb-3"><form id="filter" class="row g-2">
+ <div class="col-6 col-md-2"><select name="category" class="form-select form-select-sm"><option value="">All categories</option></select></div>
+ <div class="col-6 col-md-2"><input type="date" name="from" class="form-control form-control-sm" title="From"></div>
+ <div class="col-6 col-md-2"><input type="date" name="to" class="form-control form-control-sm" title="To"></div>
+ <div class="col-3 col-md-1"><input type="number" name="min" step="0.01" placeholder="Min" class="form-control form-control-sm"></div>
+ <div class="col-3 col-md-1"><input type="number" name="max" step="0.01" placeholder="Max" class="form-control form-control-sm"></div>
+ <div class="col-6 col-md-2"><input name="q" placeholder="Search" class="form-control form-control-sm"></div>
+ <div class="col-6 col-md-2"><button class="btn btn-sm btn-primary">Filter</button> <button type="reset" id="reset" class="btn btn-sm btn-light">Clear</button></div></form></div>
+<div class="card p-3"><div id="summary" class="small text-muted mb-2"></div><div class="table-responsive"><table class="table table-sm align-middle"><thead><tr><th>Date</th><th>Category</th><th>Description</th><th>Place</th><th class="text-end">Amount</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<button id="more" class="btn btn-sm btn-light d-none">Load more</button></div>
+<h2 class="h6 mt-4">Income</h2><div class="card p-3"><div id="income" class="table-responsive"></div></div>
+<div class="modal fade" id="modal" tabindex="-1"><div class="modal-dialog"><form class="modal-content" id="mform"><div class="modal-header"><h5 class="modal-title" id="mtitle"></h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body" id="mbody"></div><div class="modal-footer"><button class="btn btn-primary">Save</button></div></form></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/transactions.js') }}"></script>{% endblock %}

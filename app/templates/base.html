@@ -1,0 +1,78 @@
+{% from "_mascot.html" import sen %}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>{{ title }} · StudentBudget</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+{% block head %}{% endblock %}
+</head>
+<body class="{% block bodyclass %}{% endblock %} {{ 'page-' ~ page if page }}">
+{% if user %}
+<nav class="navbar navbar-expand-lg sb-nav sticky-top">
+  <div class="container-xl">
+    <a class="navbar-brand" href="/">{{ sen("nav", 30) }}StudentBudget</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      {% if user['role'] == 'student' %}
+      {% set primary = ['dashboard','chat','transactions','budgets','analytics'] %}
+      {% set more = ['calculator','groups','debts','receipts'] %}
+      <ul class="navbar-nav me-auto">
+        {% for key in primary %}<li class="nav-item"><a class="nav-link {{ 'active' if page == key }}" href="/{{ key }}">{{ pages[key] }}</a></li>{% endfor %}
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle {{ 'active' if page in more }}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+          <ul class="dropdown-menu">{% for key in more %}<li><a class="dropdown-item {{ 'active' if page == key }}" href="/{{ key }}">{{ pages[key] }}</a></li>{% endfor %}</ul>
+        </li>
+      </ul>
+      <ul class="navbar-nav ms-lg-auto me-lg-2 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link {{ 'active' if page == 'notifications' }}" href="/notifications" aria-label="Notifications">🔔 <span class="d-lg-none">Notifications</span><span id="unread" class="badge rounded-pill bg-danger d-none"></span></a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if page == 'profile' }}" href="/profile">Profile</a></li>
+      </ul>
+      {% else %}<ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link active" href="/admin">Welfare analytics</a></li></ul>{% endif %}
+      <button id="logout" class="btn btn-sm">Log out</button>
+    </div>
+  </div>
+</nav>
+{% endif %}
+<main class="container-xl py-4">{% block content %}{% endblock %}</main>
+{% if user and user['role'] == 'student' %}
+<template id="sen-tpl">{{ sen("av", 34) }}</template>
+{% if page != 'chat' %}
+<div class="sw" id="sw">
+  <section class="sw-panel" id="sw-panel" role="dialog" aria-modal="false" aria-labelledby="sw-h" hidden>
+    <span class="sw-peek">{{ sen("peek", 64, "is-wave") }}</span>
+    <div class="sw-top"><h2 id="sw-h">Say hello! 👋</h2><button class="sw-x" id="sw-x" aria-label="Close chat">×</button></div>
+    <div class="sw-line">
+      <div><div class="sw-l">Your money right now</div><div class="sw-v" id="sw-bal">–</div></div>
+      <div class="sw-icons"><span title="Balance">💰</span><span title="Safe daily">📅</span><span title="Goals">🎯</span><span title="Tips">💡</span></div>
+    </div>
+    <div class="sw-or"><span>chat with Sen</span></div>
+    <div class="sw-thread" id="sw-thread" aria-live="polite"></div>
+    <div class="sw-l mt-2">I need help with…</div>
+    <div class="sw-chips">
+      <button class="chip" data-sw="baki berapa">Balance</button><button class="chip" data-sw="how much can i spend today">Safe daily</button>
+      <button class="chip" data-sw="can i afford rm20 today">Afford check</button><button class="chip" data-sw="give me advice">Advice</button>
+      <button class="chip" data-sw="summary bulan ni">Summary</button><button class="chip" data-sw="tips jimat">Saving tips</button>
+    </div>
+    <form id="sw-form" class="mt-2">
+      <textarea id="sw-msg" class="form-control" rows="2" maxlength="500" placeholder="Ask Sen anything, or log spending: 'spent RM8 on lunch'" aria-label="Message to Sen"></textarea>
+      <button class="btn btn-primary w-100 mt-2">Send my message</button>
+    </form>
+    <a class="sw-full" href="/chat">Open full chat →</a>
+  </section>
+  <button class="sw-launch" id="sw-launch" aria-controls="sw-panel" aria-expanded="false" aria-label="Chat with Sen">
+    <span class="sw-tip" id="sw-tip">Hi! Ask me anything 🌱</span>{{ sen("launch", 58) }}
+  </button>
+</div>
+{% endif %}
+{% endif %}
+<div id="toasts" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+<script src="{{ url_for('static', filename='vendor/bootstrap.bundle.min.js') }}"></script>
+<script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% if user and user['role'] == 'student' and page != 'chat' %}<script src="{{ url_for('static', filename='js/sen_widget.js') }}"></script>{% endif %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb6ec"/>
+      <stop offset=".45" stop-color="#b9daf7"/>
+      <stop offset=".75" stop-color="#e3f1fc"/>
+      <stop offset="1" stop-color="#f3f9ee"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fb9d8"/><stop offset="1" stop-color="#cfe0ef"/>
+    </linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b6d98f"/><stop offset="1" stop-color="#93c46f"/>
+    </linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8cc762"/><stop offset="1" stop-color="#5fa843"/>
+    </linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6dbb4c"/><stop offset="1" stop-color="#3f8a32"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft2" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <g id="cloud" fill="#fff">
+      <ellipse cx="0" cy="0" rx="120" ry="42"/><ellipse cx="-70" cy="10" rx="80" ry="34"/>
+      <ellipse cx="80" cy="12" rx="90" ry="32"/><ellipse cx="10" cy="-30" rx="70" ry="45"/>
+      <ellipse cx="-30" cy="-18" rx="55" ry="36"/>
+    </g>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <!-- clouds -->
+  <g filter="url(#soft)" opacity=".9">
+    <use href="#cloud" transform="translate(260 180) scale(1.3)"/>
+    <use href="#cloud" transform="translate(880 120) scale(1.6)"/>
+    <use href="#cloud" transform="translate(1380 230) scale(1.2)"/>
+    <use href="#cloud" transform="translate(600 330) scale(.9)" opacity=".8"/>
+    <use href="#cloud" transform="translate(1150 420) scale(.8)" opacity=".7"/>
+    <use href="#cloud" transform="translate(80 420) scale(.7)" opacity=".7"/>
+  </g>
+  <g filter="url(#soft2)" opacity=".95">
+    <use href="#cloud" transform="translate(900 140) scale(1.1)"/>
+    <use href="#cloud" transform="translate(280 200) scale(.85)"/>
+  </g>
+  <!-- distant mountains -->
+  <path d="M0 640 L140 560 L230 600 L360 500 L470 580 L560 540 L700 610 L820 520 L960 600 L1080 540 L1210 610 L1330 530 L1460 590 L1600 550 L1600 720 L0 720Z" fill="url(#mtn)" opacity=".75"/>
+  <path d="M360 500 L330 528 L352 524 L372 540 L390 520Z M820 520 L795 545 L818 540 L838 555 L850 536Z M1330 530 L1305 552 L1328 548 L1346 560 L1360 545Z" fill="#fff" opacity=".7"/>
+  <!-- hills -->
+  <path d="M0 690 C220 620 420 650 620 680 C820 710 1000 640 1220 650 C1400 660 1500 690 1600 680 L1600 1000 L0 1000Z" fill="url(#h1)"/>
+  <path d="M0 770 C180 720 380 730 560 770 C760 815 940 740 1160 745 C1340 750 1480 790 1600 780 L1600 1000 L0 1000Z" fill="url(#h2)"/>
+  <path d="M0 860 C240 800 480 820 700 860 C920 900 1140 830 1360 840 C1480 846 1560 860 1600 865 L1600 1000 L0 1000Z" fill="url(#h3)"/>
+  <!-- path -->
+  <path d="M760 1000 C800 930 860 890 960 860 C1040 838 1080 815 1100 790" stroke="#e9e0bf" stroke-width="22" fill="none" opacity=".55" stroke-linecap="round"/>
+  <!-- trees -->
+  <g fill="#3d7f34">
+    <ellipse cx="190" cy="742" rx="26" ry="34"/><rect x="186" y="760" width="7" height="26" fill="#6b4a2b"/>
+    <ellipse cx="228" cy="752" rx="18" ry="24"/><rect x="225" y="766" width="6" height="20" fill="#6b4a2b"/>
+    <ellipse cx="1290" cy="728" rx="24" ry="31"/><rect x="1286" y="745" width="7" height="24" fill="#6b4a2b"/>
+  </g>
+  <!-- flowers -->
+  <g opacity=".9">
+    <g fill="#ffd54a">
+      <circle cx="80" cy="930" r="5"/><circle cx="140" cy="955" r="4"/><circle cx="230" cy="915" r="5"/><circle cx="310" cy="960" r="4"/>
+      <circle cx="420" cy="935" r="5"/><circle cx="520" cy="975" r="4"/><circle cx="640" cy="945" r="5"/><circle cx="1180" cy="935" r="5"/>
+      <circle cx="1260" cy="970" r="4"/><circle cx="1360" cy="920" r="5"/><circle cx="1450" cy="955" r="4"/><circle cx="1540" cy="930" r="5"/>
+      <circle cx="370" cy="890" r="3"/><circle cx="1100" cy="905" r="3"/><circle cx="1500" cy="895" r="3"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="110" cy="905" r="4"/><circle cx="270" cy="945" r="4"/><circle cx="470" cy="905" r="3"/><circle cx="590" cy="925" r="4"/>
+      <circle cx="1220" cy="905" r="4"/><circle cx="1320" cy="950" r="4"/><circle cx="1420" cy="910" r="3"/><circle cx="1570" cy="975" r="4"/>
+    </g>
+    <g fill="#f48fb1">
+      <circle cx="180" cy="975" r="4"/><circle cx="350" cy="925" r="3"/><circle cx="560" cy="955" r="4"/><circle cx="1240" cy="945" r="3"/><circle cx="1490" cy="975" r="4"/>
+    </g>
+    <g fill="#b39ddb">
+      <circle cx="60" cy="980" r="4"/><circle cx="440" cy="965" r="3"/><circle cx="1400" cy="985" r="4"/>
+    </g>
+  </g>
+</svg>

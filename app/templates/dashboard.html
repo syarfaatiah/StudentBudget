@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block head %}<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard_plus.css') }}">{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+  <div class="cw-hello mb-0"><span class="cw-badge">{{ sen("dash", 34, "is-wave") }}</span><h1>Hey, <span data-hello>there</span>!</h1></div>
+  <div class="dp"><div class="dp-seg dp-tabs" role="tablist" aria-label="Dashboard sections" id="dp-tabs">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button><button role="tab" data-tab="insights" aria-selected="false">Insights</button><button role="tab" data-tab="ai" aria-selected="false">AI</button><button role="tab" data-tab="activity" aria-selected="false">Activity</button>
+  </div></div>
+</div>
+<div id="empty" class="alert alert-info d-none">No transactions yet. Tell the chatbot "spent RM8 on lunch", scan a receipt, or add one in <a href="/transactions">Transactions</a>. Set your allowance in <a href="/profile">Profile</a> first for accurate daily limits.</div>
+<div class="dp-pane" id="pane-overview" role="tabpanel">
+<div class="row g-3 mb-3" id="kpis"></div>
+<section class="dp mb-3" aria-label="Advice">
+  <article class="card p-3" id="dp-advice" aria-labelledby="dp-adv-h">
+    <div class="dp-row" style="justify-content:flex-start;gap:10px;margin-bottom:8px"><span class="dp-avatar" aria-hidden="true">💡</span><div><h2 class="h6 mb-0" id="dp-adv-h">What to do next</h2><div class="dp-muted dp-sm">Based on your own spending this month.</div></div></div>
+    <div id="dp-adv-body" class="dp-adv-body" aria-live="polite"></div>
+    <div class="dp-row mt-2" style="justify-content:flex-start;gap:8px;flex-wrap:wrap">
+      <button class="dp-btn pri" id="dp-adv-send">Send to my notifications</button><a class="dp-btn" href="/chat" style="text-decoration:none">Ask the chatbot</a>
+    </div>
+  </article>
+</section>
+</div>
+<div class="dp-pane d-none" id="pane-ai" role="tabpanel">
+<section class="dp mb-3" aria-label="AI insights">
+  <article class="card p-3" id="ml-card" aria-labelledby="ml-h">
+    <h2 class="h6 mb-1" id="ml-h">AI insights</h2>
+    <div class="dp-muted dp-sm mb-2">Most of these small models use simulated or fictional data, so they are rough guides. They suggest; they never change your money.</div>
+    <div id="ml-body" class="ml-grid" aria-live="polite">Loading…</div>
+  </article>
+  <article class="card p-3 mt-3" id="peer-card" aria-labelledby="peer-h">
+    <h2 class="h6 mb-1" id="peer-h">Students like you</h2>
+    <div class="dp-muted dp-sm mb-2">Answer a few questions to compare with 99 surveyed university students. It shows a percentage, not money, because the survey used another currency.</div>
+    <form id="peer-form" class="row g-2 align-items-end">
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Where do you live?</label><select class="form-select form-select-sm" name="living"><option value="">Skip</option><option>Home</option><option>Hostel</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Scholarship?</label><select class="form-select form-select-sm" name="scholarship"><option value="">Skip</option><option>No</option><option>Yes</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Part-time job?</label><select class="form-select form-select-sm" name="part_time_job"><option value="">Skip</option><option>No</option><option>Yes</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">How do you travel?</label><select class="form-select form-select-sm" name="transport"><option value="">Skip</option><option value="No">No transport cost</option><option>Motorcycle</option><option>Car</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Monthly subscriptions?</label><select class="form-select form-select-sm" name="subscription"><option value="">Skip</option><option>No</option><option>Yes</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Games or hobbies?</label><select class="form-select form-select-sm" name="hobbies"><option value="">Skip</option><option>No</option><option>Yes</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label dp-sm">Self-care spending?</label><select class="form-select form-select-sm" name="self_care"><option value="">Skip</option><option>No</option><option>Yes</option></select></div>
+      <div class="col-6 col-md-3"><button class="btn btn-primary btn-sm w-100">Compare me</button></div>
+    </form>
+    <div id="peer-out" class="mt-2" aria-live="polite"></div>
+  </article>
+</section>
+</div>
+<div class="dp-pane d-none" id="pane-insights" role="tabpanel">
+<section class="dp" id="dp" aria-label="Spending insights">
+  <div class="dp-bar-top">
+    <div class="dp-seg" role="group" aria-label="Timeframe" id="dp-tf">
+      <button data-tf="daily" aria-pressed="false">Daily</button><button data-tf="weekly" aria-pressed="true">Weekly</button><button data-tf="monthly" aria-pressed="false">Monthly</button>
+    </div>
+    <label class="dp-sel">Semester phase
+      <select id="dp-phase" aria-label="Semester phase"><option value="early">Early Sem / Allowance</option><option value="mid" selected>Mid-Sem</option><option value="finals">Finals / Tight Week</option></select>
+    </label>
+  </div>
+  <div id="dp-body"></div>
+</section>
+<div class="dp-scrim" id="dp-scrim"></div>
+<aside class="dp-drawer" id="dp-drawer" role="dialog" aria-modal="true" aria-labelledby="dp-dt" aria-hidden="true">
+  <div class="hd"><div><h2 class="h6 mb-0" id="dp-dt"></h2><div class="dp-muted dp-sm" id="dp-ds"></div></div><button class="dp-x" id="dp-x" aria-label="Close details">×</button></div>
+  <div class="bd" id="dp-db"></div>
+</aside>
+</div>
+<div class="dp-pane d-none" id="pane-activity" role="tabpanel">
+<div class="row g-3 mb-3">
+  <div class="col-lg-8"><div class="card p-3"><h2 class="h6">Daily spending – last 30 days</h2><div style="height:240px"><canvas id="c-daily"></canvas></div></div></div>
+  <div class="col-lg-4"><div class="card p-3"><h2 class="h6">This period by category</h2><div style="height:240px"><canvas id="c-cat"></canvas></div></div></div>
+</div>
+<div class="row g-3">
+  <div class="col-lg-5"><div class="card p-3"><h2 class="h6">Budget status</h2><div id="budget"></div></div></div>
+  <div class="col-lg-7"><div class="card p-3"><h2 class="h6">Recent transactions</h2><div id="recent" class="table-responsive"></div></div></div>
+</div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/dashboard_plus.js') }}"></script><script src="{{ url_for('static', filename='js/ml_panel.js') }}"></script><script src="{{ url_for('static', filename='js/dashboard.js') }}"></script><script src="{{ url_for('static', filename='js/dashboard_tabs.js') }}"></script>{% endblock %}

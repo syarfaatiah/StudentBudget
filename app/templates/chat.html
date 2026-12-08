@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block bodyclass %}page-chat{% endblock %}
+{% block content %}
+<div class="cw-hello">
+  <span class="cw-badge">{{ sen("badge", 34, "is-wave") }}</span>
+  <h1>Hey, <span data-hello>there</span>!</h1>
+  <div class="ms-auto d-none d-md-flex align-items-center gap-2 small text-muted">Chatting with <strong class="text-dark">Sen</strong> <span class="tag tag-green tag-dot">Online</span></div>
+</div>
+
+<div class="row g-4 align-items-start">
+  <!-- left: money at a glance -->
+  <div class="col-lg-3 order-2 order-lg-1">
+    <div class="cw-buddy card">
+      <span class="x">🌱</span>
+      <div><div class="fw-semibold">Sen</div><div class="small text-muted">Your budget buddy</div></div>
+    </div>
+    <div class="cw-hero" id="cw-bal"><small>RM</small>–</div>
+    <div class="text-muted mb-3">Left until your next allowance</div>
+    <div class="cw-sun">
+      <div class="ttl">This period <span class="tag">Live</span></div>
+      <div class="nums">
+        <div><div class="n" id="cw-safe">–</div><div class="l">Safe / day</div></div>
+        <div><div class="n" id="cw-days">–</div><div class="l">Days left</div></div>
+        <div><div class="n" id="cw-today">–</div><div class="l">Spent today</div></div>
+      </div>
+    </div>
+    <div class="small text-muted mt-3" id="cw-status"></div>
+  </div>
+
+  <!-- centre: the chat card -->
+  <div class="col-lg-6 order-1 order-lg-2">
+    <section class="card cw-chat" aria-label="Chat with Sen">
+      <div class="cw-head">
+        {{ sen("head", 44, "", "sen-main") }}
+        <div class="flex-grow-1"><h2>Say hello! 👋</h2><div class="sub" id="sen-say">English, Bahasa Melayu or Manglish. I always ask before saving money changes.</div></div>
+        <span class="tag tag-green tag-dot d-md-none">Online</span>
+      </div>
+      <div class="chat-box" id="box" aria-live="polite"></div>
+      <div id="quick" class="mb-1"></div>
+      <div class="cw-foot">
+        <div class="cw-help-l">I need help with…</div>
+        <div class="cw-topics" id="topics">
+          <button type="button" class="chip" data-q="baki berapa">Balance</button>
+          <button type="button" class="chip" data-q="how much can i spend today">Safe daily</button>
+          <button type="button" class="chip" data-q="can i afford rm20 today">Can I afford?</button>
+          <button type="button" class="chip" data-q="summary bulan ni">Summary</button>
+          <button type="button" class="chip" data-q="give me advice">Advice</button>
+          <button type="button" class="chip" data-q="split rm60 with 3 friends">Split bill</button>
+          <button type="button" class="chip" data-q="save rm500 for trip in 3 months">Savings goal</button>
+          <button type="button" class="chip" data-q="help">Other</button>
+        </div>
+        <form id="form" class="cw-send">
+          <button type="button" id="mic2" class="btn btn-outline-primary btn-mic" title="Voice input" aria-label="Voice input">🎤</button>
+          <input id="msg" class="form-control" placeholder="Type to Sen… e.g. spent RM8 on lunch" maxlength="500" autocomplete="off" aria-label="Message">
+          <button class="btn btn-primary">Send</button>
+        </form>
+        <div id="voicehint" class="form-text"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- right: fast commands + voice -->
+  <div class="col-lg-3 order-3 cw-side">
+    <h2><span class="cw-star">⭐</span> Fast commands</h2>
+    <div class="small text-muted mb-2">Tap to ask Sen</div>
+    <button class="cmd" data-q="what if i cut food by 20%">See how much I save if I cut food spending by 20% <span class="play"></span></button>
+    <button class="cmd" data-q="will my money last until next allowance">Check if my money lasts until the next allowance <span class="play"></span></button>
+    <button class="cmd" data-q="last 5 transactions">Show my last 5 transactions <span class="play"></span></button>
+    <button class="cmd" data-q="undo">Undo the last thing I saved <span class="play"></span></button>
+    <div class="voice-card card">
+      <span class="tag tag-blue">Audio input</span>
+      <div class="big">Speak now<br>to Sen!</div>
+      <div class="wave" id="wave">{% for i in range(22) %}<span></span>{% endfor %}</div>
+      <button type="button" id="mic" class="mic-btn" title="Voice input" aria-label="Start voice input">🎤</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/chat.js') }}"></script>{% endblock %}

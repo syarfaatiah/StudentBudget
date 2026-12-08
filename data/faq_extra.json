@@ -1,0 +1,3882 @@
+[
+ {
+  "q": "What is a Savings Account?",
+  "a": "A savings account lets you keep your money safe in a bank while earning a small interest, usually around 2–4% per year.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a Current Account?",
+  "a": "A current account is mainly for businesses. It allows unlimited daily transactions but doesn't pay interest on the balance.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a Fixed Deposit?",
+  "a": "A fixed deposit lets you lock in a sum of money for a set period to earn a higher interest rate than a regular savings account.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a cheque?",
+  "a": "A cheque is a written instruction to your bank to pay a specific amount to someone else from your account.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What happens when a cheque bounces?",
+  "a": "When a cheque bounces, the bank refuses to pay it — usually because there's not enough money in the account. It can lead to a penalty or even legal action.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a Demand Draft?",
+  "a": "A demand draft is a prepaid payment made through the bank, so it can't bounce. It's great for paying college fees or government offices.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an overdraft?",
+  "a": "An overdraft lets you withdraw more money than you have in your account, up to a limit set by the bank. You pay interest on what you use.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a joint account?",
+  "a": "A joint account is shared between two or more people. All account holders can access and manage the funds together.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a nominee in a bank account?",
+  "a": "A nominee is someone you choose to receive your account funds if you pass away. They don't legally own the money, but they receive it on behalf of your family.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a Recurring Deposit?",
+  "a": "A recurring deposit lets you save a fixed amount every month for a chosen period. At the end, you get back all your money plus interest.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a zero balance account?",
+  "a": "A zero balance account doesn't require you to keep any minimum amount. You can open it with no money and use it freely.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can a minor open a bank account?",
+  "a": "Yes, a minor below 18 can open a bank account, but it's operated by a parent or guardian until they turn 18.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a senior citizen savings account?",
+  "a": "It's a special savings account for people above 60 years. It offers higher interest rates and sometimes priority service at branches.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an NRI account?",
+  "a": "An NRI account is for Indians living abroad. There are three types — NRE, NRO, and FCNR — depending on the currency and whether funds need to be repatriated.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an account number?",
+  "a": "Your account number is a unique code your bank gives your account. It's used to identify you during any transaction.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bank passbook?",
+  "a": "A passbook is a small booklet your bank gives you. It records all your deposits, withdrawals, and the current balance in your account.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a cheque book?",
+  "a": "A cheque book is a set of blank cheques given by your bank. You fill and sign them to make payments to others.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "How much interest does a savings account earn?",
+  "a": "Most Indian banks offer 2–4% per year on savings accounts. Some small finance banks offer up to 7%.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a dormant account?",
+  "a": "If you don't make any transaction in your account for 2 years, it becomes dormant and gets locked for security reasons.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a BSBD account?",
+  "a": "BSBD stands for Basic Savings Bank Deposit account. It's a zero-balance account made for low-income individuals with basic banking features.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "How do I reactivate a dormant account?",
+  "a": "Visit your bank branch with your KYC documents and submit a written request. Once verified, your account will be reactivated.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a sweep-in account?",
+  "a": "A sweep-in account automatically moves extra money above a threshold into a fixed deposit to earn higher interest, and brings it back when needed.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bank locker?",
+  "a": "A bank locker is a small safe inside the bank where you can store valuables like gold, jewellery, or important documents for a yearly fee.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is Form 15G?",
+  "a": "Form 15G is a self-declaration form for people below 60. Submitting it tells the bank not to deduct TDS if your total income is below the taxable limit.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is Form 15H?",
+  "a": "Form 15H is for senior citizens. It asks the bank not to deduct TDS if their total tax payable is nil.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a salary account?",
+  "a": "A salary account is a zero-balance savings account where your employer credits your salary each month. It often comes with extra perks like free insurance.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can I withdraw an FD before maturity?",
+  "a": "Yes, but you'll usually pay a penalty of around 0.5–1% less interest than the original rate.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is interest payout in FD?",
+  "a": "FD interest can be paid monthly, quarterly, half-yearly, or at maturity. Cumulative payout at maturity earns the most because of compounding.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an escrow account?",
+  "a": "An escrow account is a neutral account where money is held safely until both parties in a deal (like property purchase) meet their obligations.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a co-operative bank?",
+  "a": "A co-operative bank is owned and run by its members. It mainly provides banking services to rural communities and small businesses.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a small finance bank?",
+  "a": "A small finance bank serves people who don't have easy access to regular banking, like small farmers and micro businesses. Example: AU Small Finance Bank.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the NRE account used for?",
+  "a": "NRE account is used by NRIs to park their foreign earnings in India in Indian rupees. The interest is tax-free in India and the money can be sent back abroad freely.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an NRO account?",
+  "a": "NRO is for managing income earned in India by an NRI, like rent or dividends. Interest is taxable and repatriation has limits.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a FCNR account?",
+  "a": "FCNR lets NRIs deposit money in foreign currency (USD, GBP, EUR, etc.) without any exchange rate risk. Interest is tax-free and the deposit is fully repatriable.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is account nomination and why is it important?",
+  "a": "Nomination lets the bank release funds to your chosen person after your death, avoiding delays or legal complications for your family.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an inoperative account?",
+  "a": "An account with no transactions for 2 years is called inoperative. You need to submit fresh KYC at the branch to make it active again.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "How can I close a bank account?",
+  "a": "Visit your branch, submit a closure request form, return your debit card and unused cheques, and get any remaining balance transferred or in cash.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bank guarantee?",
+  "a": "A bank guarantee is a promise by the bank to pay a specific amount to someone if the bank's customer fails to meet their contractual commitment.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a letter of credit?",
+  "a": "A letter of credit is issued by a bank guaranteeing a seller will get paid as long as they meet the delivery conditions. It's widely used in international trade.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a trust account?",
+  "a": "A trust account holds money managed by one person (trustee) for the benefit of another (beneficiary) under a legal agreement.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an account statement?",
+  "a": "An account statement is an official record of all your transactions — deposits, withdrawals, charges, and interest — for a specific period.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can I open a bank account online?",
+  "a": "Yes. Most banks let you open an account online by filling a form, uploading KYC documents, and completing a video KYC call.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is video KYC?",
+  "a": "Video KYC lets you complete identity verification through a live video call with a bank official from your home, without visiting the branch.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a current account for businesses?",
+  "a": "A current account gives businesses unlimited daily transactions, overdraft facilities, and cheque books. It doesn't pay interest but provides all the tools a business needs.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an average monthly balance?",
+  "a": "Average monthly balance is the average of your daily closing balances in a month. Banks require you to maintain this to avoid penalty charges.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a banker's cheque?",
+  "a": "A banker's cheque is issued by the bank itself on your behalf using bank funds. It's safer than a personal cheque because it won't bounce.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a multipurpose financial inclusion card?",
+  "a": "It's a single card issued by banks under financial inclusion programs that combines savings, insurance, and credit access for rural customers.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an NBFC?",
+  "a": "NBFC stands for Non-Banking Financial Company. It offers loans and investments like a bank but doesn't have a banking licence. Examples: Bajaj Finance, HDFC Ltd.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can I have multiple bank accounts?",
+  "a": "Yes, you can have accounts in as many banks as you want. But each account has its own maintenance requirements and charges.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is auto-renewal of FD?",
+  "a": "If you don't give any instruction when your FD matures, the bank automatically renews it for the same duration at the current interest rate.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a partial withdrawal from FD?",
+  "a": "Some banks allow you to break only a part of your FD while the rest continues earning interest at the original rate.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a regional rural bank?",
+  "a": "Regional rural banks (RRBs) are government-owned banks that serve rural areas, giving loans to farmers, artisans, and laborers. They are co-owned by the central and state government and a sponsor bank.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a self-help group bank linkage?",
+  "a": "Banks provide loans directly to self-help groups (SHGs) of rural women, who then lend to members. This helps people without collateral access credit.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is account re-activation?",
+  "a": "To reactivate a dormant or inoperative account, visit the branch with KYC documents, fill a reactivation form, and do a transaction to restore normal access.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the difference between savings and current account?",
+  "a": "A savings account earns interest and limits daily transactions. A current account offers unlimited transactions without interest, and is meant for businesses.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a MICR code?",
+  "a": "MICR stands for Magnetic Ink Character Recognition. It's a code at the bottom of your cheque used by machines to process and clear it quickly.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a mini statement?",
+  "a": "A mini statement shows your last 5–10 transactions. You can get it at an ATM, through SMS banking, or by giving a missed call to your bank.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a cheque truncation system?",
+  "a": "CTS replaces physical cheque movement with digital images during clearing, making the process faster and reducing errors.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the Positive Pay System?",
+  "a": "Positive Pay requires you to share the cheque details with the bank before presenting it. This helps the bank catch fake or altered cheques.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a nidhi company?",
+  "a": "A nidhi company is a type of NBFC that takes deposits from and lends only to its own members, encouraging savings within a small community.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the difference between NRE and FCNR?",
+  "a": "NRE accounts hold foreign earnings in Indian rupees. FCNR accounts hold foreign earnings in the original foreign currency, protecting against exchange rate changes.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a SHG?",
+  "a": "SHG stands for Self-Help Group. It's a small group of people, usually women, who save together and take turns getting small loans from a pooled fund.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the NACH system?",
+  "a": "NACH is National Automated Clearing House. It automates bulk payments like salaries, EMIs, SIPs, and utility bills between banks.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a flexi deposit account?",
+  "a": "A flexi deposit combines a savings account with an FD. Extra money above a limit goes into an FD automatically to earn more interest.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an account opening bonus?",
+  "a": "Some banks offer cashback, welcome gifts, or reward points when you open a new account or upgrade to a premium account.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the difference between nominee and legal heir?",
+  "a": "A nominee receives the account balance after your death for safekeeping, but the legal heirs under your will or succession law are the actual owners.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a succession certificate?",
+  "a": "A succession certificate is issued by a court to allow legal heirs to claim funds from a deceased person's bank account when there's no will.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a passbook update?",
+  "a": "Passbook update means visiting your bank branch or using a passbook printing kiosk to record all your latest transactions in your passbook.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a joint account mode of operation?",
+  "a": "For a joint account you can choose: Either or Survivor (any one can operate), Former or Survivor (primary holder operates), or Jointly (both signatures required).",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "How do I update my mobile number in a bank account?",
+  "a": "Visit your branch with your old and new mobile number and a valid ID proof, fill a request form, and your number will be updated usually within one working day.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a SCSS account?",
+  "a": "SCSS is Senior Citizen Savings Scheme. It's a government-backed investment for people above 60, offering higher interest rates with a 5-year tenure.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bank's role in the economy?",
+  "a": "Banks collect savings from people and lend them to businesses and individuals. This keeps money flowing through the economy and supports growth.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the Insolvency and Bankruptcy Code's impact on banks?",
+  "a": "The IBC lets banks take faster legal action against large defaulters by initiating resolution or liquidation of the borrower's assets through the NCLT.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a stale cheque?",
+  "a": "A cheque becomes stale if it is not presented to the bank within 3 months from the date written on it. The bank will not honour a stale cheque.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an ante-dated cheque?",
+  "a": "An ante-dated cheque has a date earlier than the date it was written. It's valid as long as it's presented within 3 months of the written date.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a post-dated cheque?",
+  "a": "A post-dated cheque carries a future date. The bank will not process it until that date arrives.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bearer cheque?",
+  "a": "A bearer cheque can be encashed by anyone who presents it at the bank counter — no name is required. This makes it risky if lost.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an order cheque?",
+  "a": "An order cheque pays only to the person whose name is written on it. The bank verifies identity before making payment.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a crossed cheque?",
+  "a": "A crossed cheque has two parallel lines on it meaning it can only be deposited into a bank account and not encashed directly at the counter.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is account closure procedure?",
+  "a": "Submit a written request, return your debit card and unused cheques, and make sure all pending transactions are cleared. The bank will close the account and pay out the balance.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a savings bank interest calculation?",
+  "a": "Banks calculate interest on your daily closing balance and credit it to your account quarterly, usually in March, June, September, and December.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is the maximum FD tenure?",
+  "a": "Fixed deposits can be opened for a minimum of 7 days and a maximum of 10 years, depending on the bank's product offerings.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a gold savings scheme at a bank?",
+  "a": "Some banks offer gold savings schemes where you can make regular payments and redeem them as gold at the end of the scheme period.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an individual account?",
+  "a": "An individual account is a standard bank account held in the name of a single person who is the sole owner and operator.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can a housewife open a bank account?",
+  "a": "Yes, any Indian citizen regardless of employment status can open a savings account with valid KYC documents.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is an account holder?",
+  "a": "An account holder is the person or entity in whose name a bank account is officially registered and who has the authority to operate it.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a corporate banking account?",
+  "a": "A corporate banking account is designed for large businesses and offers services like cash management, trade finance, payroll, and foreign currency accounts.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a flexi recurring deposit?",
+  "a": "A flexi RD allows you to vary your monthly deposit amount, unlike a regular RD where the amount is fixed. It gives more flexibility to irregular earners.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a multi-currency account?",
+  "a": "A multi-currency account holds balances in multiple foreign currencies. It's mainly used by frequent international travellers and businesses dealing in multiple countries.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a debit card?",
+  "a": "A debit card is linked to your bank account. When you use it to shop or withdraw cash, the money is taken directly from your account.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card?",
+  "a": "A credit card lets you borrow money from the bank to make purchases. You pay it back later, and if you miss the deadline, you're charged interest.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a PIN?",
+  "a": "PIN stands for Personal Identification Number. It's your 4–6 digit secret code used to authorise card transactions at ATMs and shops.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is an ATM?",
+  "a": "An ATM is Automated Teller Machine. It lets you withdraw cash, check your balance, and do basic banking without visiting a branch.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is mobile banking?",
+  "a": "Mobile banking is using your bank's app on your smartphone to transfer money, pay bills, check your balance, and manage your account.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is net banking?",
+  "a": "Net banking lets you log in to your bank's website to do all your banking — transfers, bill payments, fixed deposits — from any browser.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is OTP?",
+  "a": "OTP is One-Time Password. It's a temporary code sent to your phone or email to confirm that it's really you doing a transaction.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a virtual card?",
+  "a": "A virtual card is a digital card number you can use for online shopping without using your real card, keeping your actual card details safe.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is two-factor authentication?",
+  "a": "Two-factor authentication means you need two things to log in — usually your password plus an OTP sent to your phone. It makes your account much harder to hack.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a daily transaction limit?",
+  "a": "Banks set a maximum amount you can transfer or withdraw in a day for security. You can usually change this in your banking app or at the branch.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is internet banking fraud?",
+  "a": "Internet banking fraud is when someone illegally accesses your account online to steal money. It often happens through phishing or fake bank websites.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a digital wallet?",
+  "a": "A digital wallet like Paytm or Amazon Pay stores your money digitally. You can use it to pay at stores, apps, and websites without a bank card.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is net banking login?",
+  "a": "You log in to net banking using your customer ID or username and a password. A second verification using OTP is usually needed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is tokenization of cards?",
+  "a": "Tokenization replaces your actual card number with a unique code (token) during online payments, so your real card details are never exposed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a banking correspondent?",
+  "a": "A banking correspondent is an agent, often a shopkeeper, who provides basic banking services in areas without a bank branch using a handheld device.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a prepaid card?",
+  "a": "A prepaid card is loaded with a set amount of money beforehand. You can use it like a debit card until the balance runs out.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is CVV on a card?",
+  "a": "CVV is a 3-digit security code on the back of your card. It's used for online transactions to confirm you physically have the card.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is phishing?",
+  "a": "Phishing is when fraudsters send fake emails or messages that look like they're from your bank, trying to trick you into giving your password or OTP.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is vishing?",
+  "a": "Vishing is phone fraud. Someone calls pretending to be a bank official and tries to get you to share your account details or OTP.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is smishing?",
+  "a": "Smishing is SMS fraud. You get a message with a suspicious link claiming to be from your bank. Clicking it can steal your info or install malware.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is card skimming?",
+  "a": "Card skimming is when fraudsters attach a hidden device to an ATM to copy your card data, which they then use to make fake cards.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a chargeback?",
+  "a": "If you dispute a card transaction — say you didn't get what you paid for — your bank can reverse the payment through a chargeback process.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is USSD banking?",
+  "a": "USSD banking lets you access banking services like balance check and fund transfer by dialling *99# on any mobile phone, even without internet.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is the BBPS?",
+  "a": "BBPS is Bharat Bill Payment System. It's a single platform to pay all kinds of bills — electricity, water, gas, loan EMIs — through any bank or app.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a missed call banking service?",
+  "a": "Many banks let you check your balance or get a mini statement by just giving a missed call from your registered mobile number — no internet needed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is IVR banking?",
+  "a": "IVR lets you do basic banking by calling your bank's helpline and pressing numbered keys on your phone to check balance, report lost cards, etc.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is open banking?",
+  "a": "Open banking lets you share your financial data with trusted third-party apps (with your permission) to get better financial tools and services.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a banking chatbot?",
+  "a": "A banking chatbot is an AI assistant on your bank's app or website that answers questions, helps with transactions, and resolves issues instantly.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a failed ATM transaction?",
+  "a": "If money is deducted from your account but you don't get cash from the ATM, the bank must reverse the amount within 5 business days.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card statement?",
+  "a": "It's a monthly summary of all your credit card transactions, the total amount due, minimum payment due, and the payment due date.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card billing cycle?",
+  "a": "A billing cycle is the monthly period (usually 30 days) during which all credit card transactions are recorded and billed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card grace period?",
+  "a": "The grace period is the time between your billing date and payment due date — usually 15–25 days. Pay the full amount in this period to avoid interest.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card minimum payment?",
+  "a": "The minimum payment is the smallest amount (usually 5% of the balance) you must pay each month to keep your credit card account in good standing.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is credit card interest?",
+  "a": "If you don't pay your full credit card bill, interest is charged on the outstanding amount — usually 24% to 42% per year, which is very high.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card cash advance?",
+  "a": "A cash advance lets you withdraw cash using your credit card. It usually has a high fee and interest starts from day one, with no grace period.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a debit card international usage?",
+  "a": "Debit cards can be used abroad if the bank activates international access. A small conversion fee applies on each foreign currency transaction.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a credit card reward program?",
+  "a": "Credit card rewards give you points or cashback on every purchase. Accumulated points can be redeemed for travel, shopping, or bill payments.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a card block request?",
+  "a": "If your card is lost or stolen, you can block it instantly by calling the bank's helpline, using the mobile app, or sending an SMS.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a digital loan?",
+  "a": "A digital loan is sanctioned and disbursed entirely online in minutes, using data from your bank account, credit score, and digital income proof.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is SIM swap fraud?",
+  "a": "SIM swap fraud is when a criminal gets a duplicate SIM in your name, takes over your mobile number, and intercepts your OTPs to access your bank account.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a bank's cyber security team?",
+  "a": "A bank's cyber security team monitors transactions around the clock, blocks suspicious activity, and responds to fraud to protect customer accounts.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a debit card EMI?",
+  "a": "Some banks allow you to convert large debit card purchases into EMIs. The amount is deducted monthly from your account with a small interest charge.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a recurring payment?",
+  "a": "A recurring payment is an automatic debit that happens every month for things like loan EMIs, insurance premiums, or streaming subscriptions.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is NACH debit?",
+  "a": "NACH debit is an automatic payment pulled from your account by a lender or service provider after you authorize it once via a mandate.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is Net Banking 2FA?",
+  "a": "Net banking uses two-factor authentication: your password (first factor) and an OTP sent to your registered mobile (second factor), to keep your account safe.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is biometric login in banking?",
+  "a": "Biometric login lets you access your banking app using your fingerprint or face instead of a password, making it faster and more secure.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is an IBAN?",
+  "a": "IBAN is International Bank Account Number. It's a standard format for bank account numbers used in international transfers, especially in Europe and the Middle East.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a SWIFT code?",
+  "a": "SWIFT code is a unique code identifying your bank's international address. It's needed when sending or receiving money across countries.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is cross-border payment?",
+  "a": "Cross-border payment is sending money from one country to another. It involves currency conversion and is processed through SWIFT or correspondent banks.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a wire transfer?",
+  "a": "A wire transfer is an electronic transfer of funds between banks, often used for international payments. It's secure but may take 1–5 business days.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a remittance?",
+  "a": "Remittance is money sent by someone working abroad back to their family in their home country. In India, remittances from NRIs are a major source of income.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a Demat account?",
+  "a": "A Demat account holds your shares and securities in electronic form, like a bank account holds money. It's needed for trading in the stock market.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is an online fixed deposit?",
+  "a": "You can open an FD through net banking or your mobile app without visiting a branch. The rate is the same as at the branch.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is 3D Secure for credit cards?",
+  "a": "3D Secure is an extra authentication step — usually an OTP — required for online credit card transactions to prevent unauthorised use.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is card-not-present fraud?",
+  "a": "Card-not-present fraud happens when someone uses your card details (number, CVV, expiry) for online purchases without having your physical card.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a mobile POS terminal?",
+  "a": "A mobile POS is a card-swiping device connected to a smartphone. Small merchants use it to accept debit/credit card payments on the go.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is cardless cash withdrawal?",
+  "a": "You can withdraw cash at certain ATMs using just your mobile banking app and a one-time code — no card needed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a digital savings account?",
+  "a": "A digital savings account is opened and operated entirely online. It works like a regular savings account but with no physical branch visits required.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is real-time balance update?",
+  "a": "After any transaction, your account balance is updated instantly in your mobile app or net banking, so you always know exactly how much you have.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is an SMS transaction alert?",
+  "a": "Banks send you an SMS every time a transaction happens on your account — credit, debit, ATM withdrawal — so you can immediately detect fraud.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a bank's 24x7 helpline?",
+  "a": "Most banks have a toll-free 24-hour helpline where you can block cards, report fraud, get balance info, or raise complaints anytime.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a payment failure and auto-refund?",
+  "a": "If an online payment fails but money is deducted, the bank must auto-refund within 5 business days. If not done, they owe you compensation.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is BBPS bill payment?",
+  "a": "Through BBPS, you can pay any recurring bill — electricity, broadband, water, insurance, school fees — through any bank app or payment platform.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a bank token?",
+  "a": "A bank token (hardware or software) generates a one-time code for added security when logging into net banking or authorizing large transactions.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a push notification in banking?",
+  "a": "Push notifications are alerts from your bank app for every transaction, low balance, new offers, or due payments — keeping you instantly informed.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a one-time password for banking?",
+  "a": "An OTP is a temporary 4–6 digit code sent to your phone to confirm a transaction or login attempt. It expires in 60–300 seconds and can't be reused.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a loan?",
+  "a": "A loan is money you borrow from a bank and agree to pay back over time with interest.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a home loan?",
+  "a": "A home loan is money borrowed from a bank to buy or build a house. You repay it in monthly instalments over 10–30 years.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a personal loan?",
+  "a": "A personal loan is an unsecured loan you can use for any purpose — medical bills, travel, wedding, or home repair. No collateral is needed.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a car loan?",
+  "a": "A car loan is taken to buy a vehicle. The car itself acts as security. You repay it in EMIs, usually over 3–7 years.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a gold loan?",
+  "a": "A gold loan is where you pledge your gold jewellery or coins at the bank and get cash in return. It's quick and doesn't need a credit score.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an education loan?",
+  "a": "An education loan helps students fund their higher education in India or abroad. Repayment usually begins 6–12 months after getting a job.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a business loan?",
+  "a": "A business loan provides working capital or funds for business expansion. It can be secured or unsecured depending on the lender.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is collateral?",
+  "a": "Collateral is an asset you offer the bank as security for a loan — like your house, car, or gold. If you don't repay, the bank can take it.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an EMI?",
+  "a": "EMI stands for Equated Monthly Instalment. It's the fixed amount you pay every month to repay your loan, combining principal and interest.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a credit score?",
+  "a": "A credit score is a number between 300 and 900 that shows how reliable you are as a borrower. A score above 750 is considered good.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is CIBIL score?",
+  "a": "CIBIL score is a credit score by TransUnion CIBIL, the most commonly used credit bureau in India. Lenders check it before approving loans.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "How can I improve my credit score?",
+  "a": "Pay your EMIs and credit card bills on time, avoid applying for too many loans at once, and keep your credit utilisation below 30%.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a default on a loan?",
+  "a": "Defaulting means failing to repay a loan as agreed. It damages your credit score and the bank can take legal action or seize your collateral.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is the base rate?",
+  "a": "The base rate is the minimum rate banks can lend at. It was replaced by MCLR in 2016 to make loan interest rates more transparent.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is MCLR?",
+  "a": "MCLR is Marginal Cost of Funds based Lending Rate — the minimum interest rate below which a bank cannot lend. It adjusts monthly.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is compound interest?",
+  "a": "Compound interest is calculated on the original amount plus previously earned interest. Your money grows faster with compounding.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan tenure?",
+  "a": "Loan tenure is the total time you have to repay the loan. Longer tenures mean smaller EMIs but more total interest paid.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan sanction letter?",
+  "a": "A loan sanction letter is an official document from the bank confirming your loan is approved, with details of the amount, interest rate, and repayment terms.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan disbursement?",
+  "a": "Loan disbursement is when the bank actually transfers the approved loan money to your account or directly to the seller (in case of home or car loans).",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan statement?",
+  "a": "A loan statement shows your outstanding principal, interest paid, EMIs paid so far, and the remaining schedule of payments.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is loan foreclosure?",
+  "a": "Foreclosure means paying off your entire remaining loan balance before the tenure ends. Most banks allow this with minimal or no penalty for floating rate loans.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a secured loan?",
+  "a": "A secured loan requires collateral. If you don't repay, the lender takes your pledged asset. Examples: home loan, car loan, gold loan.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an unsecured loan?",
+  "a": "An unsecured loan doesn't need collateral. It's based on your credit score and income. Examples: personal loan, credit card loan.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a top-up loan?",
+  "a": "A top-up loan is an additional loan on top of your existing home loan. It's useful for renovation or emergencies and comes at a similar low interest rate.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan against property?",
+  "a": "You mortgage your residential or commercial property to the bank and get a large loan. The property is returned to you once the loan is repaid.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan against FD?",
+  "a": "You can borrow up to 90% of your FD value by pledging it as collateral. The interest rate is usually 1–2% above the FD rate.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a moratorium period?",
+  "a": "A moratorium is a temporary pause on loan repayment allowed by the bank. During this time, EMIs are paused but interest keeps accumulating.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an amortisation schedule?",
+  "a": "An amortisation schedule is a table showing how each EMI is split between principal and interest, and the outstanding balance after each payment.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is the impact of credit score on loan?",
+  "a": "A higher credit score helps you get a loan approved faster, at a lower interest rate, and with better repayment terms. A low score may result in rejection.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan EMI calculator?",
+  "a": "An EMI calculator is an online tool where you enter loan amount, interest rate, and tenure to instantly calculate your monthly payment.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is floating rate of interest?",
+  "a": "A floating rate changes with market conditions (like MCLR or repo rate). Your EMI or tenure can change when interest rates go up or down.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a fixed rate of interest?",
+  "a": "A fixed interest rate stays the same throughout the loan tenure, making your EMI predictable and unaffected by market fluctuations.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan restructuring?",
+  "a": "Loan restructuring is when the bank changes the terms of your loan — like extending tenure or reducing interest rate — to help you if you're struggling to repay.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a microfinance loan?",
+  "a": "Microfinance loans are tiny loans given to low-income individuals or groups (especially women in rural areas) who can't access regular bank credit.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a Subvention scheme on home loan?",
+  "a": "Under a subvention scheme, the builder pays the home loan interest during construction. The buyer starts paying EMI only after possession.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a home loan balance transfer?",
+  "a": "Transferring your home loan to another bank offering a lower interest rate is called a balance transfer. It can save you a significant amount over the loan tenure.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is loan processing fee?",
+  "a": "A processing fee is a one-time charge by the bank for evaluating and approving your loan application. It's usually 0.5–2% of the loan amount.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a guarantor?",
+  "a": "A guarantor is a person who promises to repay the loan if the primary borrower fails to do so. Banks sometimes require a guarantor for unsecured or large loans.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is credit utilisation ratio?",
+  "a": "It's the percentage of your credit card or loan limit that you're currently using. Keeping it below 30% helps maintain a healthy credit score.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan default notice?",
+  "a": "If you miss several EMIs, the bank sends a legal notice warning you to clear dues. Ignoring it can lead to recovery action or asset seizure.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an NPA?",
+  "a": "NPA is Non-Performing Asset. If a loan's interest or principal hasn't been paid for 90 days, it becomes an NPA and the bank has to make a provision for it.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is SARFAESI Act?",
+  "a": "The SARFAESI Act allows banks to take over and sell a defaulter's secured assets without going to court, to recover outstanding loan amounts.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a debt consolidation loan?",
+  "a": "A debt consolidation loan combines multiple loans or debts into one single loan with a lower interest rate, making repayment simpler.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan against mutual funds?",
+  "a": "You can pledge your mutual fund units as collateral and get an overdraft or loan against them. You don't need to sell your investments.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a working capital loan?",
+  "a": "A working capital loan helps businesses cover day-to-day operating costs like salaries, inventory, and utility bills when cash flow is low.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a term loan?",
+  "a": "A term loan is a lump sum borrowed for a fixed period, repaid in regular instalments. Used for business expansion, equipment purchase, or personal needs.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a cash credit facility?",
+  "a": "Cash credit is a short-term credit facility where a business can withdraw money up to a sanctioned limit as needed, paying interest only on what's used.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a bill discounting?",
+  "a": "Bill discounting is when a bank pays you the value of a trade invoice before its due date (minus a discount fee), improving your business cash flow.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is hypothecation?",
+  "a": "Hypothecation is pledging a movable asset (like a car or stocks) as security for a loan without transferring ownership to the lender.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a pledge vs mortgage?",
+  "a": "A pledge is for movable assets (gold, shares) given to the lender. A mortgage is for immovable property (land, house) where ownership stays with you.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a lien on account?",
+  "a": "A lien is a hold placed by the bank on your account or asset to secure repayment of a loan. You can't freely use the linked funds until the lien is lifted.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a balloon payment?",
+  "a": "A balloon payment is a large lump sum paid at the end of a loan tenure after smaller regular payments. Common in some vehicle and business loans.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a step-up EMI?",
+  "a": "A step-up EMI plan starts with lower EMIs that gradually increase over time — helpful for young professionals whose income is expected to grow.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a step-down EMI?",
+  "a": "Step-down EMIs start higher and decrease over time — suitable for borrowers who expect income to reduce in future years.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is education loan interest deduction?",
+  "a": "Interest paid on education loans is fully deductible under Section 80E of the Income Tax Act for up to 8 years after the loan repayment starts.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a co-applicant in a home loan?",
+  "a": "Adding a co-applicant like a spouse increases combined income, improving eligibility and sometimes getting a better interest rate. Both share repayment responsibility.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a bridge loan?",
+  "a": "A bridge loan is a short-term loan to bridge a funding gap — for example, when you're selling one house and buying another at the same time.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan EMI bounce?",
+  "a": "An EMI bounce happens when your bank account doesn't have enough funds to pay the EMI on the due date. The bank charges a bounce fee and it affects your credit score.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan against shares?",
+  "a": "You can pledge your stock market holdings as collateral and get an overdraft facility from the bank. The limit is usually 50–70% of share market value.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an emergency loan?",
+  "a": "An emergency loan or instant personal loan is a quick, short-tenure loan disbursed in hours or minutes through a mobile app, meant for urgent cash needs.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a revolving credit facility?",
+  "a": "A revolving credit facility lets you borrow, repay, and borrow again up to a set limit — like a credit card or overdraft account. You only pay interest on what you use.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a substandard asset?",
+  "a": "A substandard asset is a loan that has remained an NPA for less than or equal to 12 months. Banks need to set aside provisions for these.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a doubtful asset?",
+  "a": "A doubtful asset is a loan that has been NPA for more than 12 months. Recovery becomes uncertain and banks have to provision heavily.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loss asset?",
+  "a": "A loss asset is a loan where the bank has accepted that recovery is almost impossible. The entire loan amount must be written off or provisioned.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a written-off loan?",
+  "a": "When a bank gives up on recovering a loan, it removes it from its books as a loss. But the bank can still legally pursue the borrower for repayment.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a credit bureau?",
+  "a": "A credit bureau collects credit history from banks and issues credit scores. In India, the four main credit bureaus are CIBIL, Experian, Equifax, and CRIF High Mark.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a credit report?",
+  "a": "A credit report is a detailed record of all your past and current loans, credit cards, repayment history, and outstanding amounts, compiled by a credit bureau.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a hard enquiry on credit?",
+  "a": "A hard enquiry happens when a bank pulls your credit report to evaluate a loan or credit card application. Too many in a short period can lower your credit score.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a soft enquiry on credit?",
+  "a": "A soft enquiry is when you or a company checks your credit score for informational purposes. It doesn't affect your credit score.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an auto loan?",
+  "a": "An auto loan or vehicle loan is taken to purchase a two-wheeler or four-wheeler. The vehicle itself is hypothecated to the bank until the loan is fully repaid.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a tractor loan?",
+  "a": "A tractor loan is a specialized agricultural vehicle loan given to farmers at concessional interest rates, often subsidized by the government.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a housing finance company?",
+  "a": "A housing finance company (HFC) like LIC Housing Finance or HDFC Ltd specializes in home loans. They are regulated by NHB (National Housing Bank).",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a microfinance institution?",
+  "a": "An MFI provides small loans to low-income borrowers, especially women in rural areas, without requiring collateral. They operate through joint liability groups.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a joint liability group?",
+  "a": "A joint liability group is 4–10 individuals who borrow collectively and are jointly responsible for repaying the loan. If one defaults, others are liable.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is the subvention scheme for home loans?",
+  "a": "In a subvention scheme, the developer pays the loan interest during construction. The buyer's full EMI starts only when the property is handed over.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a secured overdraft?",
+  "a": "A secured overdraft gives you a credit line by pledging FD, property, or shares as collateral. Interest is charged only on the amount withdrawn.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an unsecured overdraft?",
+  "a": "An unsecured overdraft gives you a credit line based on your income and credit score, without pledging any asset. It usually has a higher interest rate.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan NOC?",
+  "a": "An NOC (No Objection Certificate) is issued by the bank after you repay your loan fully. It confirms the debt is cleared and releases any lien on your asset.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan hypothecation removal?",
+  "a": "After repaying a vehicle or asset loan, you apply to remove the hypothecation from the RC (Registration Certificate). The bank issues NOC to complete this process.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an EMI holiday?",
+  "a": "An EMI holiday is a break from paying instalments, allowed by some banks at the beginning of a loan. Interest continues to accumulate during this period.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a home equity loan?",
+  "a": "A home equity loan lets you borrow against the equity (market value minus outstanding loan) in your property for a one-time lump sum.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is digital lending?",
+  "a": "Digital lending is applying for and receiving a loan entirely online through a bank or fintech app, often getting approval and disbursal within minutes.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is credit risk?",
+  "a": "Credit risk is the risk that a borrower will not repay their loan as promised. Banks assess this using credit scores, income proof, and collateral.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an interest rate reset?",
+  "a": "For floating rate loans, the interest rate resets periodically (monthly or annually) based on the benchmark like MCLR or repo rate at that time.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a standing instruction for EMI?",
+  "a": "A standing instruction authorizes your bank to automatically debit the EMI amount from your account every month on the due date, so you never miss a payment.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a bank statement?",
+  "a": "A bank statement is a monthly record of all transactions in your account — deposits, withdrawals, fees, and interest — for a specific time period.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is ledger balance?",
+  "a": "Ledger balance is the total amount in your account at the start of the day, including any recent transactions that have been processed and settled.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is available balance?",
+  "a": "Available balance is the money you can actually spend right now. It may be lower than the ledger balance if some transactions are still pending.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank teller?",
+  "a": "A bank teller is the staff member at the bank counter who handles cash deposits, withdrawals, and other basic customer requests.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a branch manager?",
+  "a": "The branch manager is in charge of the entire branch — managing staff, approving certain loans, ensuring good customer service, and meeting business targets.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is account freezing?",
+  "a": "Account freezing is a temporary block on your account — no withdrawals or transfers — usually due to fraud suspicion, court orders, or KYC non-compliance.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a stop payment request?",
+  "a": "A stop payment is an instruction to the bank to not honour a cheque you already issued. It must be placed before the cheque is presented for clearing.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a cash deposit machine?",
+  "a": "A CDM is a self-service machine at the bank where you can deposit cash into your account without needing a teller, even outside banking hours.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is AML?",
+  "a": "AML stands for Anti-Money Laundering. It's a set of rules and checks that banks follow to prevent criminals from disguising dirty money as legitimate funds.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is bank reconciliation?",
+  "a": "Bank reconciliation is when a business compares its own records with the bank statement to make sure every transaction matches and there are no errors.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a suspicious transaction report?",
+  "a": "If a bank spots an unusual or potentially illegal transaction, it files a Suspicious Transaction Report (STR) with the Financial Intelligence Unit (FIU-IND).",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a locker access procedure?",
+  "a": "To access your bank locker, you visit the branch, sign the locker access register, and use your key along with the bank's master key to open it.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank holiday?",
+  "a": "A bank holiday is a day when bank branches are closed — due to a national or local festival. But digital banking and ATMs usually work normally.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is statutory liquidity ratio (SLR)?",
+  "a": "SLR is the minimum percentage of deposits banks must hold in liquid assets like government bonds, gold, or approved securities.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is BASEL norms?",
+  "a": "Basel norms are international banking regulations (Basel I, II, III) that set minimum capital requirements, risk management standards, and disclosure rules for banks.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is financial fraud in banking?",
+  "a": "Financial fraud includes activities like identity theft, cheque fraud, phishing, loan fraud, and insider theft aimed at stealing money from banks or customers.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is FEMA?",
+  "a": "FEMA is the Foreign Exchange Management Act. It governs all foreign exchange transactions in India, including NRI accounts, imports, exports, and foreign investments.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is PMLA?",
+  "a": "PMLA is the Prevention of Money Laundering Act. It requires banks to monitor and report suspicious transactions and carry out due diligence on high-risk customers.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's know-your-customer policy?",
+  "a": "A KYC policy ensures that banks verify who their customers are using identity and address proofs, both at account opening and periodically thereafter.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is CERSAI?",
+  "a": "CERSAI is a central registry where banks record mortgage details on properties. It prevents fraudsters from getting loans from multiple banks using the same property.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is internal audit in a bank?",
+  "a": "Internal audit is an in-house review of a bank's processes, financial records, and compliance to identify risk areas and ensure correct procedures are followed.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's risk management?",
+  "a": "Risk management in banking involves identifying, measuring, and controlling risks — credit risk, market risk, operational risk, and liquidity risk — to protect the bank.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a systemic risk?",
+  "a": "Systemic risk is the risk that the failure of one large bank can trigger a chain reaction, causing other banks and the entire financial system to collapse.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a run on the bank?",
+  "a": "A bank run happens when a large number of customers withdraw their money simultaneously out of panic, fearing the bank may fail.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is moral hazard in banking?",
+  "a": "Moral hazard is when banks take on excessive risk knowing they'll be bailed out by the government. Deposit insurance can sometimes contribute to this.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a debit freeze on account?",
+  "a": "A debit freeze stops all outgoing transactions from your account while allowing incoming credits. It's applied during fraud investigation or court orders.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is signature verification in banking?",
+  "a": "Banks verify your signature on cheques and forms against the sample stored at account opening. A mismatch can lead to the transaction being rejected.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a current liability in banking?",
+  "a": "A current liability includes short-term obligations the bank must pay within one year — like short-term deposits, interbank borrowings, and accounts payable.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a non-performing loan?",
+  "a": "A non-performing loan is a loan where the borrower hasn't made interest or principal payments for at least 90 days. It's a problem asset for the bank.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is provisioning for NPAs?",
+  "a": "Provisioning means banks set aside a portion of their profit as a buffer to cover potential losses from NPAs, based on how bad (substandard, doubtful, loss) the asset is.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a Fiat currency?",
+  "a": "Fiat currency is money issued by the government that is not backed by gold or any physical commodity. Its value is based on trust in the government.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a foreign bank in India?",
+  "a": "A foreign bank is a bank incorporated outside India but operating through branches in India. Examples: Citibank, Standard Chartered, HSBC, Deutsche Bank.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a public sector bank?",
+  "a": "A public sector bank is majority-owned by the government. Examples include SBI, Punjab National Bank, Bank of Baroda. The government controls more than 50% stake.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a private sector bank?",
+  "a": "A private sector bank is majority-owned by private shareholders. Examples include HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is consumer price index?",
+  "a": "CPI measures how much a basket of common goods and services (food, clothing, housing, transport) costs compared to a base year. It's used to track retail inflation.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is wholesale price index?",
+  "a": "WPI tracks the average price change of goods at the wholesale level. It covers manufacturing and mining but not services, and was the main inflation benchmark before CPI.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is financial inclusion?",
+  "a": "Financial inclusion means giving all people — especially the poor and rural — access to affordable financial services like bank accounts, loans, insurance, and payments.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is the SARFAESI Act?",
+  "a": "SARFAESI Act empowers banks to recover NPAs by directly taking possession of and selling secured assets without a court order, speeding up recovery.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a consent letter in banking?",
+  "a": "A consent letter is a written permission from the customer authorizing the bank to share their data, access their account, or take specific actions.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is an encumbrance certificate?",
+  "a": "An encumbrance certificate confirms that a property is free from any loan or legal charges. Banks check this before approving a property loan.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is title search in home loan?",
+  "a": "Title search is a legal check done before sanctioning a home loan to confirm the property's ownership history and ensure there are no disputes or claims on it.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a property valuation for loan?",
+  "a": "Banks hire an approved valuator to estimate the current market value of a property before deciding how much loan (usually 75–80% of value) to sanction.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is an annual report of a bank?",
+  "a": "An annual report is a yearly document published by a bank showing its financial performance, profit/loss, NPA levels, capital adequacy, and future plans.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's balance sheet?",
+  "a": "A bank's balance sheet lists all its assets (loans, investments) and liabilities (deposits, borrowings) to show its financial health at a point in time.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a core banking system?",
+  "a": "Core Banking Solution (CBS) is the central software that connects all bank branches, enabling real-time transactions and account access from any location.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is SWIFT messaging?",
+  "a": "SWIFT messages are secure standardized messages used by banks worldwide to send payment instructions and financial information across borders.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a central KYC registry (CKYC)?",
+  "a": "CKYC is a central repository managed by CERSAI where a customer's KYC information is stored once and can be used by any regulated entity without re-verification.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank merger?",
+  "a": "A bank merger is when two or more banks combine into one, usually to improve scale, reduce costs, and manage NPAs. Example: 10 public sector banks merged into 4 in 2020.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank resolution?",
+  "a": "Bank resolution refers to the process of dealing with a failing bank — through sale, merger, or restructuring — to prevent financial system collapse and protect depositors.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a financial year in banking?",
+  "a": "In India, the financial year runs from April 1 to March 31. Banks publish their annual results and calculate interest, TDS, and depreciation for this period.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a cashier's order?",
+  "a": "A cashier's order is issued by a bank against its own funds on behalf of a customer. It's like a DD — guaranteed payment and cannot bounce.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a safe deposit locker agreement?",
+  "a": "Before renting a locker, you sign an agreement with the bank stating the terms of use, fee, liability, and access rules.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is an alert transaction?",
+  "a": "An alert transaction is any transaction that triggers a fraud monitoring alert — like a large unusual transfer, login from a new device, or late-night withdrawal.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is two-person integrity in banking?",
+  "a": "Two-person integrity means critical bank operations require authorisation from two separate officials, preventing any single person from committing fraud alone.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a correspondent bank?",
+  "a": "A correspondent bank provides services on behalf of another bank in a different country, enabling cross-border payments and foreign currency transactions.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a ring-fencing of bank assets?",
+  "a": "Ring-fencing protects a bank's core retail deposits and operations from risks taken by its investment banking arm, ensuring retail customers aren't harmed.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's profitability ratio?",
+  "a": "Key ratios include Net Interest Margin (NIM), Return on Assets (ROA), and Return on Equity (ROE), used to judge how efficiently a bank is generating profit.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is net interest margin?",
+  "a": "NIM is the difference between interest income earned on loans and interest paid on deposits, expressed as a percentage of earning assets. It shows a bank's core profitability.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is return on assets for banks?",
+  "a": "ROA measures how much profit a bank earns per rupee of assets. A higher ROA means the bank is more efficient in using its assets to generate profit.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is the difference between retail and wholesale banking?",
+  "a": "Retail banking serves individual customers with savings accounts, personal loans, and credit cards. Wholesale banking serves large corporations with complex financial products.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is treasury operations in a bank?",
+  "a": "Treasury manages a bank's investments, liquidity, forex operations, and compliance with CRR/SLR requirements to maximize returns on the bank's own funds.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a digital branch?",
+  "a": "A digital branch is a virtual banking outlet that offers all services — account opening, loans, FDs, complaints — through video, chat, and digital forms without physical premises.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's customer service charter?",
+  "a": "It's a public commitment by the bank listing the service standards, turnaround times, and customer rights it promises to uphold.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a financial crime?",
+  "a": "Financial crime includes fraud, money laundering, tax evasion, identity theft, and cybercrime that results in financial loss to banks or customers.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a forged signature?",
+  "a": "A forged signature on a cheque or bank form is a criminal offence. Banks can refuse to process the transaction and report it to the police.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is an indemnity bond in banking?",
+  "a": "An indemnity bond is a legal undertaking by the customer to protect the bank from any future claim or loss — required when issuing duplicate statements or cheque books.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's stress test?",
+  "a": "A stress test simulates extreme economic conditions (like a financial crash) to see if a bank has enough capital to survive without failing.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a credit concentration risk?",
+  "a": "Credit concentration risk arises when a bank lends too much to one sector, borrower, or region. If that sector fails, the bank faces huge losses.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is liquidity coverage ratio?",
+  "a": "LCR requires banks to hold enough high-quality liquid assets to cover 30 days of cash outflow under a stressed scenario, ensuring they can survive a short-term crisis.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a bank's contingency plan?",
+  "a": "A contingency plan outlines how a bank will continue operations and protect customers in case of a cyberattack, natural disaster, or financial crisis.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is inflation?",
+  "a": "Inflation is when prices of everyday goods and services rise over time, reducing how much you can buy with the same amount of money.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is deflation?",
+  "a": "Deflation is when prices fall over time. While it sounds good, it often signals weak demand and can slow down economic growth.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is GDP?",
+  "a": "GDP is Gross Domestic Product — the total value of all goods and services produced in a country in one year. It measures the size of the economy.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is liquidity?",
+  "a": "Liquidity is how quickly and easily an asset can be converted to cash without losing much value. Cash is the most liquid asset.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is fiscal policy?",
+  "a": "Fiscal policy is how the government uses taxes and public spending to influence the economy — like cutting taxes to boost growth or increasing spending.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is monetary policy?",
+  "a": "Monetary policy is how the central bank controls money supply and interest rates to manage inflation and support economic growth.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a budget deficit?",
+  "a": "A budget deficit happens when the government spends more than it earns through taxes and other revenues. It has to borrow to fill the gap.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a mutual fund?",
+  "a": "A mutual fund pools money from many investors and invests it in stocks, bonds, or other securities managed by a professional fund manager.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a stock market?",
+  "a": "A stock market is a marketplace where investors buy and sell shares of publicly listed companies. In India, the main exchanges are NSE and BSE.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a bond?",
+  "a": "A bond is a debt investment where you lend money to a company or government. In return, you receive regular interest and your principal back at maturity.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is diversification?",
+  "a": "Diversification means spreading your investments across different assets — stocks, bonds, gold, real estate — to reduce the impact of any single loss.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is foreign exchange?",
+  "a": "Foreign exchange (forex) is the system for converting one country's currency into another. Exchange rates change constantly based on demand and supply.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the stock exchange?",
+  "a": "A stock exchange is an organized platform where shares and securities are bought and sold. NSE and BSE are India's two main stock exchanges.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a share?",
+  "a": "A share represents a small ownership stake in a company. When you buy shares, you become a part-owner and can profit from the company's growth.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a dividend?",
+  "a": "A dividend is a portion of a company's profits paid out to its shareholders. It rewards investors for holding the company's stock.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a bull market?",
+  "a": "A bull market is when stock prices are rising and investor confidence is high. It usually comes during strong economic growth.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a bear market?",
+  "a": "A bear market is when stock prices fall 20% or more from recent highs. It usually happens during economic downturns or recessions.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a portfolio?",
+  "a": "A portfolio is your complete collection of investments — stocks, bonds, mutual funds, FDs, real estate — held to meet your financial goals.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is risk and return?",
+  "a": "Risk and return are linked. Higher return investments (like stocks) come with higher risk. Lower risk assets (like FDs) offer lower but stable returns.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a financial year?",
+  "a": "In India, the financial year runs from April 1 to March 31. Taxes, bank interest, and company results are calculated for this period.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is income tax?",
+  "a": "Income tax is a direct tax paid to the government based on your annual income. The rate depends on your income slab under the new or old tax regime.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is TDS?",
+  "a": "TDS is Tax Deducted at Source. The payer deducts tax before making a payment — for interest, salary, rent — and deposits it with the government.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a direct tax?",
+  "a": "A direct tax is paid directly by the person or entity on whom it is levied. Examples include income tax and corporate tax.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is capital gains tax?",
+  "a": "Capital gains tax is charged on profit made from selling an asset like shares or property. Short-term and long-term gains are taxed at different rates.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a demat account?",
+  "a": "A demat account stores your shares and securities electronically, the way a bank account stores money. It's mandatory for trading in the stock market.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a trading account?",
+  "a": "A trading account is used to place buy and sell orders in the stock market. It works alongside a demat account.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is NSE and BSE?",
+  "a": "NSE (National Stock Exchange) and BSE (Bombay Stock Exchange) are India's two main stock exchanges where shares are bought and sold.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is Sensex?",
+  "a": "Sensex is BSE's benchmark index tracking 30 large and actively traded Indian companies. A rising Sensex generally indicates a growing economy.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is Nifty 50?",
+  "a": "Nifty 50 is NSE's benchmark index tracking 50 large-cap Indian companies across sectors. It's widely used to gauge the health of the Indian stock market.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a systematic investment plan (SIP)?",
+  "a": "SIP lets you invest a fixed amount in a mutual fund every month. It averages out market fluctuations and builds wealth over time through compounding.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is NAV of a mutual fund?",
+  "a": "NAV is Net Asset Value — the price per unit of a mutual fund. It's calculated daily based on the current market value of the fund's investments.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a debt fund?",
+  "a": "A debt fund invests in bonds, government securities, and money market instruments. It's less risky than equity funds and offers more stable returns.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an equity fund?",
+  "a": "An equity fund invests mainly in stocks. It offers higher potential returns but comes with more volatility and risk.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a hybrid fund?",
+  "a": "A hybrid fund invests in both equity and debt. It balances growth and stability, making it suitable for moderate risk-takers.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is gold as an investment?",
+  "a": "Gold is a traditional safe-haven asset in India. You can invest in physical gold, gold ETFs, or Sovereign Gold Bonds, which also pay annual interest.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is real estate investment?",
+  "a": "Real estate investing means buying property — residential, commercial, or land — with the expectation of rental income or capital appreciation.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a Sovereign Gold Bond?",
+  "a": "Sovereign Gold Bonds are government-issued bonds where the value is tied to gold prices. You also earn 2.5% annual interest and capital gains are tax-free at maturity.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an IPO?",
+  "a": "An IPO (Initial Public Offering) is when a company sells shares to the public for the first time to raise capital. You can apply through your bank account via ASBA.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is ASBA?",
+  "a": "ASBA (Application Supported by Blocked Amount) blocks the IPO application amount in your bank account and only deducts it if shares are allotted to you.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is net worth?",
+  "a": "Net worth is the total value of everything you own (assets) minus everything you owe (liabilities). It's a measure of your overall financial health.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is financial planning?",
+  "a": "Financial planning is the process of setting financial goals and creating a roadmap — through saving, investing, insuring, and budgeting — to achieve them.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is insurance?",
+  "a": "Insurance is a contract where you pay a premium and the insurer pays a large sum to cover financial losses from events like illness, accident, or death.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is term insurance?",
+  "a": "Term insurance is pure life insurance that pays a lump sum to your family if you die during the policy term. It has no maturity benefit and offers maximum cover at low cost.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a health insurance plan?",
+  "a": "Health insurance covers medical expenses for hospitalization, surgery, and illness. It protects you from huge medical bills that can drain your savings.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is asset allocation?",
+  "a": "Asset allocation is dividing your investment money among different asset types (equity, debt, gold, real estate) based on your risk appetite and financial goals.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is compounding?",
+  "a": "Compounding is earning returns on both your original investment and the returns already earned. Over time, it dramatically increases wealth — which is why starting early matters.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is inflation's impact on savings?",
+  "a": "Inflation erodes the purchasing power of your savings. If inflation is 6% and your FD earns 6%, your real return is zero. You need returns that beat inflation.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is liquidity risk?",
+  "a": "Liquidity risk is when you can't access your money quickly enough — like having all savings in a long-term FD when an emergency hits.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an emergency fund?",
+  "a": "An emergency fund is 3–6 months of expenses kept in a liquid savings account or liquid mutual fund to handle job loss, medical bills, or urgent repairs.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a budget?",
+  "a": "A budget is a plan showing how you'll earn and spend money over a period. The 50-30-20 rule suggests spending 50% on needs, 30% on wants, and saving 20%.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is net banking security?",
+  "a": "Net banking uses 256-bit encryption, OTP verification, session timeouts, and fraud monitoring to keep your online banking secure.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is foreign direct investment?",
+  "a": "FDI is when a company or individual from one country invests directly in a business in another country by setting up operations or buying a major stake.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is foreign portfolio investment?",
+  "a": "FPI is investment in a country's financial markets (stocks, bonds) by foreign investors, without direct control over the companies.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is balance of payments?",
+  "a": "Balance of payments is a record of all financial transactions between India and the rest of the world — trade, services, investments, and transfers.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a current account deficit?",
+  "a": "A current account deficit means India imports more goods and services than it exports, paying more to the world than it earns.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is purchasing power parity?",
+  "a": "PPP is a theory that exchange rates should adjust so identical goods cost the same in every country when priced in a common currency.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a wealth manager?",
+  "a": "A wealth manager provides personalized investment, tax, estate planning, and financial advice to high-net-worth individuals.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is estate planning?",
+  "a": "Estate planning involves deciding how your assets will be distributed after your death — through a will, trusts, nominations, and insurance.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a will?",
+  "a": "A will is a legal document stating how you want your assets distributed after death. Without a will, property is divided according to succession law.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the cost of living?",
+  "a": "Cost of living is the amount of money needed to cover basic expenses — food, housing, transport, healthcare — in a particular city or region.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a credit rating agency?",
+  "a": "Credit rating agencies like CRISIL, ICRA, and CARE evaluate the creditworthiness of companies and governments issuing bonds, rating them from AAA (best) to D (default).",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a AAA rated bond?",
+  "a": "A AAA rated bond is considered the safest investment with the lowest risk of default. These are usually issued by the government or top-rated companies.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an index fund?",
+  "a": "An index fund tracks a market index like Nifty 50 or Sensex, investing in the same stocks in the same proportion. Low cost and good for long-term investors.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an ETF?",
+  "a": "An ETF (Exchange Traded Fund) is like a mutual fund but traded on the stock exchange like a share. It tracks an index, commodity, or sector.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is rupee depreciation?",
+  "a": "Rupee depreciation means the rupee's value falls against foreign currencies like the US dollar. It makes imports costlier and can increase inflation.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is rupee appreciation?",
+  "a": "Rupee appreciation means the rupee's value rises against other currencies. It makes imports cheaper and foreign travel more affordable.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is an economic recession?",
+  "a": "A recession is when the economy contracts — GDP falls for two consecutive quarters. Unemployment rises, businesses slow down, and consumer spending drops.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is economic growth?",
+  "a": "Economic growth is measured by the percentage rise in GDP. A growing economy means more jobs, higher incomes, and better living standards.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is stagflation?",
+  "a": "Stagflation is a rare economic situation with high inflation, slow growth, and high unemployment happening at the same time — very difficult to manage.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a credit default swap?",
+  "a": "A CDS is a financial contract where the buyer pays a fee to the seller, who promises to compensate if a borrower defaults on a loan or bond.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is Basel III in banking?",
+  "a": "Basel III introduced stricter capital requirements, leverage ratios, and liquidity standards for banks worldwide after the 2008 global financial crisis.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the money multiplier?",
+  "a": "The money multiplier shows how much money banks can create from a base amount through lending. If CRR is 4%, the multiplier is 25x.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a financial bubble?",
+  "a": "A financial bubble is when asset prices rise far above their real value due to speculation. When confidence collapses, prices crash rapidly — like the dot-com or housing bubble.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is core inflation?",
+  "a": "Core inflation excludes food and fuel prices (which are volatile) to give a clearer picture of the underlying, persistent inflation trend in the economy.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the fiscal deficit?",
+  "a": "Fiscal deficit is the difference between what the government spends and what it earns (excluding borrowed money). It must borrow to finance this gap.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is public debt?",
+  "a": "Public debt is the total amount the government has borrowed over the years from domestic and foreign sources, to be repaid with interest in the future.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is crowd-funding?",
+  "a": "Crowdfunding raises small amounts of money from a large number of people, usually via online platforms, to fund a startup, project, or social cause.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a fintech company?",
+  "a": "A fintech (financial technology) company uses technology to provide financial services — like digital lending, insurance, investing, or payments — faster and cheaper than traditional banks.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the Pradhan Mantri Awas Yojana?",
+  "a": "PMAY is a government scheme giving interest subsidies on home loans for economically weaker sections (EWS), low-income groups (LIG), and middle-income groups (MIG) to promote affordable housing.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is the Employee Provident Fund?",
+  "a": "EPF is a retirement savings scheme where both employee and employer contribute 12% of basic salary each month. The corpus earns 8.15% annual interest and is tax-free at maturity.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a dividend yield?",
+  "a": "Dividend yield is the annual dividend paid by a company as a percentage of its share price. A higher yield means better income for investors relative to price.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a P/E ratio?",
+  "a": "Price-to-Earnings ratio is the share price divided by earnings per share. A high P/E may mean the stock is expensive; a low P/E may signal undervaluation.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a rights issue?",
+  "a": "A rights issue is when a company offers existing shareholders the right to buy additional shares at a discounted price to raise more capital.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a bonus share?",
+  "a": "A bonus share is a free extra share issued by a company to existing shareholders from its reserves. The total value stays the same but the share price adjusts.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a stock split?",
+  "a": "A stock split divides existing shares into more shares of lower face value. It makes the stock more affordable for small investors without changing total market value.",
+  "section": "General Finance"
+ },
+ {
+  "q": "How do I check my bank balance?",
+  "a": "You can check your balance through your mobile banking app, net banking, ATM, SMS banking, or by calling your bank's helpline.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I block my debit card?",
+  "a": "Call your bank's 24x7 helpline, use the mobile banking app, or send an SMS as instructed by your bank. Your card will be blocked instantly.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I reset my net banking password?",
+  "a": "Click 'Forgot Password' on the net banking login page. Verify using your OTP, account number, or debit card details to set a new password.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I update my mobile number in the bank?",
+  "a": "Visit your branch with a valid ID proof and fill a mobile number update form. Some banks also allow this online through net banking.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I request a new cheque book?",
+  "a": "Request online through mobile banking or net banking. Alternatively, submit a cheque book requisition slip at your bank branch.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I activate my debit card?",
+  "a": "Use the card at an ATM with your PIN or do a transaction at a POS terminal. Some banks require you to call the helpline for the first activation.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What should I do if an ATM transaction fails but money is deducted?",
+  "a": "Your money should be auto-refunded within 5 business days. If not, raise a complaint with your bank's helpline or internet banking.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process to close a bank account?",
+  "a": "Visit the branch with your passbook, debit card, and ID proof. Submit a closure request, withdraw your balance, and return all issued instruments.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a duplicate passbook?",
+  "a": "Visit your branch and submit a request along with an indemnity bond. A small fee may be charged for issuing a duplicate passbook.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I add a nominee to my account?",
+  "a": "Fill a nomination form at the bank branch or use the online nomination update facility available in net banking or the mobile app.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How can I get my bank statement?",
+  "a": "Download it instantly from your net banking or mobile banking app. You can also request a physical statement at the branch for a fee.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I report fraud in my account?",
+  "a": "Call your bank's 24x7 helpline immediately, block your cards, and file a written complaint at the branch. Also report to cybercrime.gov.in.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I apply for a debit card?",
+  "a": "A debit card is usually issued automatically when you open a savings account. If you haven't received one, request it at the branch or through net banking.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I set a PIN for my debit card?",
+  "a": "Use the ATM's 'Set PIN' option, or if the bank supports green PIN, follow the SMS/app-based PIN generation process.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I change my ATM PIN?",
+  "a": "Go to any ATM of your bank, select 'PIN Change', enter the old PIN, and then enter and confirm the new PIN.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I register for mobile banking?",
+  "a": "Download your bank's official app, enter your account details, verify with an OTP on your registered mobile, and set your MPIN.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is MPIN?",
+  "a": "MPIN is a 4–6 digit code you set to log in or authorize transactions in your bank's mobile app, similar to an ATM PIN.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I view my FD details online?",
+  "a": "Log in to your net banking or mobile app and go to the 'Fixed Deposits' or 'Deposits' section to see all active FDs, interest rates, and maturity dates.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "Can I pay income tax through net banking?",
+  "a": "Yes. Log in to net banking, go to the tax payment section, fill in your details, and pay TDS or advance tax directly using your account.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I open an FD online?",
+  "a": "Log in to mobile banking or net banking, go to 'Open FD', enter the amount, tenure, and preferred payout option, and confirm with an OTP.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I check my credit score for free?",
+  "a": "You can check your CIBIL score for free once a year at cibil.com. Many banks and apps like Paytm, BankBazaar, and CRED also offer free credit score checks.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a No Objection Certificate after loan repayment?",
+  "a": "After clearing your loan, request an NOC from the bank. They'll issue it within a few days, confirming the loan is closed.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process for removing hypothecation from a vehicle?",
+  "a": "Collect the NOC from the bank, then visit the RTO with the NOC, RC, and required forms to update the Registration Certificate and remove the hypothecation entry.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I pay an EMI early?",
+  "a": "Transfer the outstanding amount to your loan account via net banking. The bank will close the loan and issue an NOC. For home loans on floating rates, no prepayment penalty applies.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I dispute a credit card charge?",
+  "a": "Log in to net banking, find the disputed transaction, and raise a dispute. The bank will investigate and initiate a chargeback if the dispute is valid.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I apply for an education loan?",
+  "a": "Approach the bank with your admission letter, fee structure, co-applicant details, and KYC documents. Some banks process education loans within 15 days.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I report a lost or stolen credit card?",
+  "a": "Call the bank's 24x7 helpline immediately to block the card. You can also block it instantly via the mobile app. A replacement card will be issued within 3–5 days.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I activate international usage on my debit card?",
+  "a": "Log in to mobile banking and enable international usage under card settings. Some banks require calling the helpline to activate this.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get my bank account number?",
+  "a": "Find it on your passbook, cheque book, bank statement, or by logging in to mobile banking. You can also call the helpline with your registered mobile number.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I download my bank statement for ITR filing?",
+  "a": "Log in to net banking, go to account statements, select the financial year (April to March), and download as PDF. Most banks offer this for the current and previous 2 years.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I register for NACH / standing instructions?",
+  "a": "Fill a NACH mandate form with your account details, sign it, and submit to the bank or service provider (like your insurer or mutual fund).",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process to upgrade my savings account?",
+  "a": "Visit the branch or use net banking to request an upgrade to a premium account tier. You may need to maintain a higher balance or pay a fee.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I activate e-statement instead of physical statement?",
+  "a": "Log in to net banking and go to account preferences. Select 'e-statement' and provide your email address. Physical statements will stop and digital ones will be sent monthly.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a duplicate FD receipt?",
+  "a": "Submit a request at your branch with an indemnity bond. The bank will issue a duplicate FD receipt after verification.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I enable net banking?",
+  "a": "Visit your bank's website, register using your account number and debit card details, verify with an OTP, and create a login ID and password.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "Can I reopen a closed bank account?",
+  "a": "Generally, a closed account cannot be reopened. You would need to open a fresh account. Some banks may allow reinstatement within a short window after closure.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I transfer my home loan to another bank?",
+  "a": "Apply to the new bank with existing loan statements, property papers, and KYC documents. On approval, the new bank repays the old bank and takes over the loan.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What should I do if I receive an unknown credit in my account?",
+  "a": "Do not spend the money. Inform your bank immediately. It may be a wrong credit by another customer and the bank will reverse it.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the minimum age to get a credit card?",
+  "a": "You must be at least 18 years old to get a primary credit card. Some banks require a minimum age of 21.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I increase my credit card limit?",
+  "a": "Request a limit increase through net banking, mobile app, or by calling the helpline. The bank reviews your income and repayment history before approving.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I avoid credit card interest charges?",
+  "a": "Pay the full outstanding bill amount by the due date every month. Paying only the minimum amount will attract interest on the remaining balance.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process for a credit card dispute?",
+  "a": "Log in to net banking, raise a transaction dispute, or call the helpline. The bank investigates and initiates a chargeback to the merchant if the dispute is valid.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I cancel a standing instruction?",
+  "a": "Log in to net banking and go to 'Manage Mandates' or call the helpline to cancel the standing instruction before the next debit date.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I check my loan outstanding balance?",
+  "a": "Log in to mobile banking or net banking and go to the loans section. You'll see outstanding principal, upcoming EMI, and the full repayment schedule.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process to get a home loan top-up?",
+  "a": "Apply to your bank with latest salary slips, property documents, and existing loan statements. Approval depends on your repayment history and current LTV ratio.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get CIBIL report with details?",
+  "a": "Visit cibil.com, register, and pay a fee for a full report. Your bank may also provide it through their app. It shows all loans, repayment history, and hard enquiries.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I add a joint holder to my bank account?",
+  "a": "Visit the branch with the new joint holder and their KYC documents. Fill a joint account addition form and specify the mode of operation.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I change nominee in a bank account?",
+  "a": "Fill a nomination change form at the branch or through the online banking portal, providing the new nominee's name, relationship, and date of birth.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process to get credit card physical form delivered?",
+  "a": "After credit card approval, the card is sent to your registered mailing address within 5–7 business days. Track dispatch status through the bank's app.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I convert a debit card purchase to EMI?",
+  "a": "Call the bank helpline within the specified days of purchase or use the mobile app. Select the transaction, choose EMI tenure, and confirm. A small processing fee applies.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I set up auto pay for credit card?",
+  "a": "Register for NACH mandate with your bank, linking your savings account to auto-debit the minimum due or full outstanding amount on the credit card due date.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a loan repayment certificate for IT purposes?",
+  "a": "Request a provisional or final interest certificate from the bank's branch or net banking portal. It shows total interest paid in the financial year for tax filing.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the process for an e-mandate cancellation?",
+  "a": "Log in to net banking, go to 'Mandates / AutoPay', select the active mandate, and click cancel. Some mandates may also be cancelled through the company's portal.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I set up alerts for low balance?",
+  "a": "Log in to net banking or the mobile app, go to alert settings, and enable low balance alerts. Enter the threshold amount below which you want to be notified.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I update my email ID in the bank?",
+  "a": "Visit the branch or use net banking account settings to update your email. An OTP will be sent to your registered mobile for verification.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a no-dues certificate from the bank?",
+  "a": "Once you repay a loan fully, request a no-dues or loan closure certificate from the bank. It's usually issued within 3–5 working days after all dues are cleared.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I check if my FD is auto-renewed?",
+  "a": "Log in to mobile or net banking and check the FD details page. The renewal date and status will show if it has been auto-renewed and at what rate.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I get a copy of my sanction letter for a loan?",
+  "a": "Log in to net banking or visit the branch to request a copy of your loan sanction letter. It's useful for tax filing and verifying loan terms.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I opt out of telemarketing calls from my bank?",
+  "a": "Register your number on the DND (Do Not Disturb) registry by calling 1909 or through TRAI's website. You can also ask your bank to remove you from marketing lists.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is life insurance?",
+  "a": "Life insurance pays a lump sum to your family if you pass away during the policy term. It financially protects your dependents.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is endowment insurance?",
+  "a": "Endowment insurance combines life cover with savings. It pays out on death or on maturity of the policy, whichever comes first.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is whole life insurance?",
+  "a": "Whole life insurance covers you for your entire life (or up to age 99–100). It builds cash value over time that you can borrow against.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is ULIP?",
+  "a": "Unit Linked Insurance Plan (ULIP) combines insurance with market-linked investment. Part of your premium goes into funds (equity, debt, hybrid).",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a health insurance deductible?",
+  "a": "A deductible is the amount you must pay out of pocket before your health insurance starts covering the medical bill.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a cashless hospitalization?",
+  "a": "With cashless hospitalization, your insurer directly settles the bill with the hospital (from a network list), so you don't need to pay and claim later.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a waiting period in health insurance?",
+  "a": "A waiting period is a time after purchasing the policy during which certain conditions (pre-existing diseases, maternity) are not covered.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a pre-existing disease clause?",
+  "a": "Pre-existing diseases (conditions you had before buying the policy) are usually not covered for 2–4 years after purchasing health insurance.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a sum insured in insurance?",
+  "a": "Sum insured is the maximum amount your insurer will pay in a year for your health or the lump sum paid in life insurance on death/maturity.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a premium in insurance?",
+  "a": "A premium is the regular amount you pay (monthly, quarterly, or annually) to keep your insurance policy active.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a claim in insurance?",
+  "a": "A claim is when you formally ask the insurance company to pay you for a loss covered under your policy — like a medical bill or life insurance payout.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a maturity benefit in insurance?",
+  "a": "Maturity benefit is the amount paid to you at the end of the insurance policy term if you're still alive. Applicable in endowment and ULIP plans.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a death benefit in insurance?",
+  "a": "Death benefit is the amount paid to your nominee when you die during the active policy period.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is an annuity plan?",
+  "a": "An annuity plan is an insurance product that provides a regular income — monthly, quarterly, or annually — typically used for retirement planning.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is EPF?",
+  "a": "Employee Provident Fund is a retirement savings scheme where both employee and employer contribute 12% of basic salary. Interest is 8.15% p.a., tax-free on maturity.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is EPS?",
+  "a": "Employee Pension Scheme is part of the EPF. 8.33% of the employer's share goes into EPS, providing a monthly pension after retirement.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Senior Citizen Savings Scheme?",
+  "a": "SCSS offers a 5-year savings option for those above 60 with the highest interest rate among post office/bank schemes (currently 8.2%). Qualifies for 80C deduction.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the National Savings Certificate?",
+  "a": "NSC is a 5-year government savings bond issued by post offices offering ~7.7% annual interest. It qualifies for Section 80C deduction and interest is reinvested.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Post Office Monthly Income Scheme?",
+  "a": "POMIS is a 5-year scheme where you deposit a lump sum and receive fixed monthly interest. Safe for retirees needing regular income — currently offering 7.4% p.a.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is Rashtriya Vayoshri Yojana?",
+  "a": "RVY is a government scheme providing senior citizens from the BPL category with free assistive devices like hearing aids, wheelchairs, and spectacles.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is PM Vaya Vandana Yojana?",
+  "a": "PMVVY is a pension scheme from LIC of India for senior citizens above 60, offering assured returns of 7.4% p.a. for 10 years, paid as monthly, quarterly, or annual pension.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Credit Guarantee Fund Trust for Micro & Small Enterprises?",
+  "a": "CGTMSE provides collateral-free credit guarantee coverage to banks lending to MSMEs, encouraging banks to lend without security to small businesses.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Jan Suraksha Scheme?",
+  "a": "Jan Suraksha comprises PMJJBY (life cover), PMSBY (accident cover), and APY (pension), providing low-cost social security to millions of unorganized sector workers.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a general insurance policy?",
+  "a": "General insurance covers non-life assets and health — like car insurance, home insurance, health insurance, and travel insurance. It typically renews every year.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a third-party motor insurance?",
+  "a": "Third-party insurance is mandatory for all vehicles in India. It covers damage or injury caused to another person or vehicle in an accident involving your vehicle.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is comprehensive vehicle insurance?",
+  "a": "Comprehensive insurance covers damage to your own vehicle in addition to third-party liability — from accidents, theft, fire, flood, and natural disasters.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is IDV in vehicle insurance?",
+  "a": "IDV is Insured Declared Value — the maximum amount the insurer will pay if your vehicle is stolen or totally damaged. It reduces each year as the vehicle ages.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a no-claim bonus in vehicle insurance?",
+  "a": "If you don't make any claim in a year, you get a no-claim bonus — a discount of 20–50% on the premium for the next year.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is travel insurance?",
+  "a": "Travel insurance covers you during a trip for medical emergencies, trip cancellation, lost luggage, flight delays, and passport loss.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is fire insurance?",
+  "a": "Fire insurance covers damage to property and assets from fire, lightning, explosion, and related perils. Required for commercial properties and often recommended for homes.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is marine insurance?",
+  "a": "Marine insurance covers goods in transit — by sea, air, or land. It protects merchants and exporters from losses due to cargo damage or delay.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a microinsurance plan?",
+  "a": "Microinsurance provides small, low-cost coverage to low-income individuals for health, life, or assets. It's designed to be simple and affordable for rural and informal workers.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a policy surrender value?",
+  "a": "Surrender value is the amount you receive if you cancel your life insurance policy before maturity. It's less than the premiums paid, especially if surrendered early.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a paid-up policy?",
+  "a": "A paid-up policy is one where you stop paying premiums but retain a reduced sum assured. The policy continues with a lower benefit.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a lapsed insurance policy?",
+  "a": "A policy lapses when you miss premium payments beyond the grace period. Coverage stops. You may revive it within 2–5 years by paying arrears with interest.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is policy revival?",
+  "a": "A lapsed policy can be revived by paying all overdue premiums plus interest and sometimes passing a medical examination, within the revival period of 2–5 years.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a free-look period in insurance?",
+  "a": "Free-look period is a 15–30 day window after receiving your policy document. If you're unhappy, you can return it and get a full premium refund.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a rider in insurance?",
+  "a": "A rider is an add-on benefit attached to your base insurance policy — like critical illness rider, accidental disability rider, or waiver of premium rider.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is critical illness insurance?",
+  "a": "Critical illness insurance pays a lump sum on diagnosis of specified illnesses like cancer, heart attack, stroke, or kidney failure, regardless of actual medical expenses.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is group insurance?",
+  "a": "Group insurance is a single policy covering a group of people — like company employees or bank account holders under PMJJBY. It's cheaper than individual policies.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the claims settlement ratio of an insurer?",
+  "a": "Claims settlement ratio is the percentage of total claims settled by an insurer in a year. A higher ratio (above 95%) indicates a reliable insurer.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the National Health Mission?",
+  "a": "NHM is a government program providing affordable healthcare services, especially maternal and child health, to underserved populations in urban and rural India.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Central Government Health Scheme?",
+  "a": "CGHS provides comprehensive health facilities to Central Government employees, pensioners, and their families through dispensaries and empanelled hospitals.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a gratuity?",
+  "a": "Gratuity is a one-time payment given by an employer to an employee on retirement or resignation after 5 or more years of service. Calculated as 15 days' salary per year of service.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a provident fund?",
+  "a": "A provident fund is a retirement savings account where both employee and employer contribute a percentage of salary each month. It earns guaranteed interest and is tax-free at maturity.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is VPF?",
+  "a": "Voluntary Provident Fund allows employees to contribute more than the mandatory 12% of salary to their EPF account, earning the same 8.15% interest rate.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Gratuity Act?",
+  "a": "The Payment of Gratuity Act mandates that employers pay gratuity to employees who have completed at least 5 years of service on retirement or resignation.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is ESOP?",
+  "a": "Employee Stock Option Plan gives employees the right to buy company shares at a set price after a vesting period, allowing them to benefit from company growth.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a home loan insurance?",
+  "a": "Home loan insurance (mortgage reducing term assurance) is a decreasing term life insurance plan that covers your outstanding home loan. If you die, the insurer repays the bank.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a credit card insurance?",
+  "a": "Credit card insurance covers outstanding credit card dues in case of death, permanent disability, or job loss, protecting your family from the burden of repayment.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is personal accident insurance?",
+  "a": "Personal accident insurance provides compensation for accidental death, permanent disability, or hospitalization due to an accident. Separate from regular health insurance.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is an annuity in insurance?",
+  "a": "An annuity is a stream of regular payments from an insurer, typically for life or a set term, used to provide post-retirement income. You deposit a lump sum upfront.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the role of insurance in banking?",
+  "a": "Banks sell insurance products (bancassurance) as a distribution channel. Insurance also protects bank assets — loans are covered by collateral insurance and life insurance.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is bancassurance?",
+  "a": "Bancassurance is the partnership between a bank and an insurance company where the bank sells insurance products (life, health, general) to its customers through its branches and digital channels.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a pension plan in insurance?",
+  "a": "A pension plan helps you accumulate a retirement corpus by paying regular premiums. On retirement, the corpus is converted to a monthly annuity income for the rest of your life.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the Jan Aushadhi scheme?",
+  "a": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana provides quality generic medicines at up to 50–90% lower prices through Jan Aushadhi Kendras across India.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is international banking?",
+  "a": "International banking provides financial services across borders — foreign currency accounts, international money transfers, trade finance, and forex services.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a SWIFT transfer?",
+  "a": "SWIFT transfer is the standard way to send money internationally. It uses SWIFT codes to route the payment through correspondent banks to the destination.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is forex?",
+  "a": "Forex is the foreign exchange market where currencies are bought and sold. Exchange rates fluctuate based on demand and supply, economic data, and geopolitical events.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is currency conversion?",
+  "a": "Currency conversion is the process of exchanging one currency for another at the current exchange rate, done at banks, forex agencies, or ATMs abroad.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a forex card?",
+  "a": "A forex card (travel card) is a prepaid card loaded with foreign currency at a locked-in exchange rate. It's cheaper than using a regular debit card abroad.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the Liberalised Remittance Scheme?",
+  "a": "LRS allows resident Indians to remit up to USD 2,50,000 per financial year abroad for permitted purposes like education, travel, investment, and maintenance of relatives.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is FEMA in banking?",
+  "a": "FEMA (Foreign Exchange Management Act) governs all cross-border transactions, NRI accounts, imports, exports, and foreign investments in India.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is IBAN?",
+  "a": "IBAN (International Bank Account Number) is a standard account number format used in Europe and many countries for cross-border transfers, containing country code, check digits, and account details.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the difference between NRE and NRO accounts?",
+  "a": "NRE holds foreign earnings in INR, interest is tax-free, and funds are fully repatriable. NRO holds India-earned income, interest is taxable, and repatriation has limits.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is FCNR deposit?",
+  "a": "FCNR lets NRIs keep deposits in foreign currency (USD, GBP, EUR, CAD, etc.) in Indian banks, earning interest in the same foreign currency without any exchange rate risk.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is wire transfer?",
+  "a": "A wire transfer is an electronic funds transfer between banks in different countries using the SWIFT network. It's secure but takes 1–5 working days and charges fees.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is cross-currency transaction fee?",
+  "a": "When you use a card abroad or make an international payment in a foreign currency, the bank charges a cross-currency markup — usually 2–4% above the exchange rate.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a foreign currency account?",
+  "a": "A foreign currency account holds money in currencies other than the home currency — like a USD account in an Indian bank — used for international trade or travel.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a nostro account?",
+  "a": "A nostro account is a bank account held by an Indian bank in a foreign country in a foreign currency — used to facilitate international payments.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a vostro account?",
+  "a": "A vostro account is a foreign bank's account held in an Indian bank in Indian rupees, used for trade settlements and international payments.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a loro account?",
+  "a": "A loro account is a third-party perspective — when Bank A refers to the account that Bank B holds at Bank C, it calls it a loro account.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a trade finance letter of credit?",
+  "a": "A letter of credit in trade finance is a bank guarantee to the exporter that payment will be made when shipment documents confirming delivery are presented.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a bank draft for international transfer?",
+  "a": "An international bank draft is a bank-issued cheque in foreign currency payable at a specified foreign bank. Used for large one-time payments abroad.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a forex trading account?",
+  "a": "A forex trading account with a broker allows you to buy and sell currency pairs to profit from exchange rate movements. High risk; not for average savers.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is currency hedging?",
+  "a": "Currency hedging means locking in an exchange rate using forward contracts or options to protect against unfavourable currency movements in international trade.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a forward contract in forex?",
+  "a": "A forward contract is an agreement to exchange currency at a fixed rate on a future date, protecting businesses from exchange rate risk on future transactions.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the India-Russia Rupee Trade settlement?",
+  "a": "India and Russia (and some other countries) have bilateral agreements to settle trade in Indian rupees or their own currencies, reducing dependence on the US dollar.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a packing credit loan?",
+  "a": "Packing credit is a pre-shipment loan given to exporters by banks to buy raw material and produce goods before shipping. Repaid when payment from foreign buyer is received.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is an export credit guarantee?",
+  "a": "Export Credit Guarantee Corporation (ECGC) provides insurance to Indian exporters against the risk of non-payment by foreign buyers.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a documentary collection?",
+  "a": "Documentary collection is a trade payment method where the exporter's bank forwards shipping documents to the importer's bank, releasing them only when the buyer pays or commits to pay.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is an LC at sight?",
+  "a": "A sight LC requires the importer's bank to pay immediately when the exporter presents the correct shipping documents, with no credit period.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a usance LC?",
+  "a": "A usance (deferred payment) LC allows the importer to pay after a set period (30, 60, or 90 days) after shipment documents are presented.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a bank guarantee in international trade?",
+  "a": "A bank guarantee assures the overseas buyer or seller that if the Indian party fails to meet its contractual commitment, the bank will pay the guaranteed amount.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is foreign currency non-repatriable (FCNR) vs NRE?",
+  "a": "FCNR deposits are in foreign currency, protecting against exchange risk. NRE deposits are in rupees, so exchange rate applies on deposit and withdrawal.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is hawala?",
+  "a": "Hawala is an informal, illegal money transfer system operating outside the formal banking system. It's banned in India as it facilitates money laundering and tax evasion.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is money laundering?",
+  "a": "Money laundering is the process of disguising illegally obtained funds as legitimate income, often involving multiple bank transactions across countries.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a sanctions screening in banking?",
+  "a": "Banks screen transactions and customers against government and global sanction lists (OFAC, UN) to prevent financial dealings with sanctioned individuals or countries.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is de-dollarization?",
+  "a": "De-dollarization is the effort by countries to reduce dependence on the US dollar for trade, reserves, and financial transactions, using local or alternative currencies instead.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a digital currency for international payments?",
+  "a": "Central banks are exploring CBDCs for cross-border transactions that could be faster and cheaper than SWIFT, reducing reliance on correspondent banking.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a currency peg?",
+  "a": "A currency peg is when a country fixes its exchange rate to a major currency like the US dollar. It provides stability but limits monetary policy flexibility.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the special drawing right (SDR)?",
+  "a": "SDR is an international reserve asset created by the IMF. Its value is based on a basket of major currencies (USD, EUR, CNY, JPY, GBP). India holds SDRs as part of forex reserves.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the International Monetary Fund?",
+  "a": "The IMF is an international organization that provides financial assistance and policy advice to countries facing balance of payments crises, promoting global economic stability.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the World Bank?",
+  "a": "The World Bank provides loans and grants to developing countries for development projects — infrastructure, education, health — to reduce poverty.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is ADB?",
+  "a": "Asian Development Bank (ADB) provides loans, grants, and technical assistance to Asian countries, focusing on infrastructure, energy, and sustainable development.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the BIS?",
+  "a": "Bank for International Settlements (BIS) is a global institution owned by central banks that promotes international monetary cooperation and acts as a bank for central banks.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is G20 and its banking relevance?",
+  "a": "G20 is a forum of the world's 20 largest economies. It discusses financial regulation, tax policy, global banking rules (Basel), and economic coordination between nations.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a bilateral currency swap?",
+  "a": "A bilateral currency swap is an agreement between two central banks to exchange currencies up to a set limit to support each other during liquidity crises without needing US dollars.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a euro bond?",
+  "a": "A eurobond is a bond issued by a company or government in a currency different from the country where it's issued — like an Indian company issuing USD bonds in London.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a masala bond?",
+  "a": "A masala bond is a rupee-denominated bond issued by an Indian entity in overseas markets. Foreign investors take the currency risk, and India gets foreign funds in rupees.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is an offshore banking unit?",
+  "a": "OBU is a special bank branch in India's special economic zones (SEZs) that can conduct banking transactions in foreign currencies with non-resident entities.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a free trade zone banking?",
+  "a": "Banks in free trade zones or SEZs operate under relaxed regulations to attract foreign business and facilitate international trade finance.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the rupee trade settlement mechanism?",
+  "a": "India allows bilateral trade settlement in rupees with several countries. The exporter/importer gets paid in rupees instead of converting to dollars, simplifying trade.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a country risk in banking?",
+  "a": "Country risk is the risk that a foreign country may default, impose capital controls, or face instability, making it difficult for borrowers to repay international loans.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a sovereign risk?",
+  "a": "Sovereign risk is the risk that a government will default on its own debt or be unable to honour guarantees given to foreign lenders.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is foreign debt?",
+  "a": "Foreign debt is money borrowed by a government or company from international lenders in foreign currencies. Repayment becomes more expensive if the local currency weakens.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a foreign exchange derivative?",
+  "a": "Forex derivatives (options, futures, swaps) are contracts used to hedge against or speculate on future currency movements.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is arbitrage in forex?",
+  "a": "Forex arbitrage is simultaneously buying and selling currency pairs across markets to profit from tiny price differences. High-frequency computers mostly do this today.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is carry trade?",
+  "a": "Carry trade is borrowing in a low-interest-rate currency and investing in a higher-interest-rate currency. Profitable in stable conditions, but risky if exchange rates move.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the purchasing power of the rupee abroad?",
+  "a": "The purchasing power of the rupee abroad depends on the exchange rate. A weaker rupee means your money buys less in foreign currency terms.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a currency war?",
+  "a": "A currency war is when countries deliberately devalue their currencies to make exports cheaper, boosting trade at the expense of trading partners.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is dollarization?",
+  "a": "Dollarization is when a country officially or unofficially uses the US dollar as its currency instead of its own, often when local currency is too unstable.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the impact of a strong dollar on India?",
+  "a": "A strong dollar makes the rupee weaker, increasing the cost of imports (especially oil), raising inflation, but also benefiting IT and export companies that earn in dollars.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is an import letter of credit?",
+  "a": "An import LC is issued by an Indian buyer's bank to assure the foreign seller of payment upon shipment. It gives the seller confidence to export goods.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a bank's forex dealing room?",
+  "a": "The forex dealing room is where a bank's treasury traders buy and sell currencies for the bank and clients, managing the bank's forex exposure in real time.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is FATF?",
+  "a": "FATF (Financial Action Task Force) is an intergovernmental body setting global standards for combating money laundering and terrorist financing. Countries failing FATF assessments face restrictions.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the FEMA compliance for sending money abroad?",
+  "a": "Under LRS, residents can remit up to USD 2,50,000 per year abroad. They must complete a Form A2 declaration stating the purpose of the remittance.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a grey list in FATF?",
+  "a": "Being on FATF's grey list means increased monitoring due to strategic deficiencies in anti-money-laundering and counter-terrorism financing measures.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a correspondent banking relationship?",
+  "a": "When Bank A (in India) and Bank B (in the US) maintain accounts with each other to process international transactions on behalf of their customers, they have a correspondent relationship.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the capital market?",
+  "a": "The capital market is where long-term financial instruments like shares, debentures, and bonds are bought and sold. NSE and BSE are India's main capital markets.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the money market?",
+  "a": "The money market deals with short-term borrowing and lending — usually under 1 year. Instruments include Treasury Bills, Commercial Paper, and Certificates of Deposit.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a government security (G-Sec)?",
+  "a": "G-Secs are debt instruments issued by the central government to borrow money. They pay regular interest and are considered the safest investment in India.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a corporate bond?",
+  "a": "A corporate bond is a debt security issued by a company to raise funds. It pays fixed interest and the principal at maturity. Higher yield than G-Secs but more risk.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a debenture?",
+  "a": "A debenture is a form of long-term debt issued by companies. It pays fixed interest and is backed by the company's creditworthiness, not specific assets.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a commercial paper?",
+  "a": "Commercial paper is a short-term unsecured promissory note issued by large corporations to raise funds for working capital needs, typically for 7–365 days.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a certificate of deposit?",
+  "a": "A CD is a short-term fixed-income instrument issued by banks to raise funds, similar to an FD but in standardized denominations and tradeable in the secondary market.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is call money market?",
+  "a": "The call money market is where banks lend and borrow funds overnight to manage their daily cash requirements, at the call money rate.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the primary market?",
+  "a": "The primary market is where new securities — IPOs, FPOs, and new bond issues — are sold for the first time directly by the issuer to investors.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the secondary market?",
+  "a": "The secondary market is where already-issued securities are traded among investors on stock exchanges. The issuing company doesn't receive money here.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an FPO?",
+  "a": "A Follow-on Public Offer is when an already-listed company issues additional shares to raise more capital from the public.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a private placement?",
+  "a": "Private placement is when a company raises funds by selling securities directly to select institutional investors or HNIs, not through a public stock exchange.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a Qualified Institutional Buyer (QIB)?",
+  "a": "QIBs are large institutional investors like mutual funds, FIIs, and insurance companies that are permitted to invest in certain securities due to their financial expertise.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is book building in IPO?",
+  "a": "Book building is the process where the IPO price is determined by collecting bids from investors within a price band. The final price is set where demand meets supply.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a price band in IPO?",
+  "a": "A price band is the minimum (floor) and maximum (cap) price within which investors can bid for shares in a book-built IPO.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is grey market premium in IPO?",
+  "a": "Grey market premium (GMP) is the informal price at which IPO shares are traded before official listing. It indicates expected listing gains but is unofficial and risky.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is ASBA in IPO application?",
+  "a": "ASBA (Application Supported by Blocked Amount) blocks the application money in your bank account. If shares aren't allotted, the block is released automatically.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a large-cap stock?",
+  "a": "Large-cap stocks are the top 100 companies by market cap on Indian exchanges. They are more stable, well-established, and have more liquidity.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a mid-cap stock?",
+  "a": "Mid-cap stocks are companies ranked 101st to 250th by market cap. They offer higher growth potential than large-caps but with more volatility.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a small-cap stock?",
+  "a": "Small-cap stocks are companies below 250th rank by market cap. They can multiply in value rapidly but are high-risk and less liquid.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a blue-chip stock?",
+  "a": "A blue-chip stock is a share of a well-known, financially stable company with a long record of reliable performance. Examples: TCS, HDFC Bank, Infosys.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a sector fund?",
+  "a": "A sector fund invests in companies from a specific industry — IT, pharma, banking, FMCG. High reward but concentration risk.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a thematic fund?",
+  "a": "A thematic fund invests across sectors around a theme — like infrastructure, consumption, ESG, or digital economy. More diversified than sector funds.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a circuit breaker in stock market?",
+  "a": "A circuit breaker halts trading temporarily when the index moves up or down by 10%, 15%, or 20% in a day, preventing panic-driven extreme movements.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an upper circuit?",
+  "a": "An upper circuit is a maximum price rise limit (like 5% or 20%) for a stock in a single trading session to prevent excessive speculation.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a lower circuit?",
+  "a": "A lower circuit is a maximum price fall limit for a stock in a session, preventing panic selling beyond a set percentage.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is intraday trading?",
+  "a": "Intraday trading means buying and selling shares within the same trading day. Profit depends on short-term price movements. High risk; not for beginners.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is delivery trading?",
+  "a": "Delivery trading means buying shares and holding them in your demat account for more than one day. Suitable for long-term investors.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is BTST trade?",
+  "a": "BTST (Buy Today Sell Tomorrow) is when you sell shares the next day after buying, before they are officially credited to your demat account.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is margin trading?",
+  "a": "Margin trading lets you buy more stocks than you can afford by borrowing funds from your broker, using your existing portfolio as collateral. High risk.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is short selling?",
+  "a": "Short selling means selling a stock you don't own (borrowed from a broker), expecting its price to fall, so you can buy it back cheaper and profit.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is futures trading?",
+  "a": "A futures contract is an agreement to buy or sell an asset at a predetermined price on a future date. Used for hedging or speculation.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is options trading?",
+  "a": "Options give you the right (not obligation) to buy (call) or sell (put) an asset at a set price before a specific date. Used for hedging and speculation.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a derivative?",
+  "a": "A derivative is a financial contract whose value is derived from an underlying asset — like stocks, bonds, currencies, or commodities. Includes futures and options.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is NSDL?",
+  "a": "NSDL (National Securities Depository Limited) holds your shares and securities in electronic form. It's one of India's two main depositories alongside CDSL.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is CDSL?",
+  "a": "CDSL (Central Depository Services Limited) is the other depository in India, holding shares, bonds, and mutual fund units in electronic (demat) form.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a depository participant?",
+  "a": "A DP is an agent of NSDL or CDSL — like a bank or broker — through whom you open your demat account. They link you to the depository.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a real estate investment trust?",
+  "a": "REITs allow you to invest in income-generating real estate (like malls and offices) listed on stock exchanges, earning rental income without directly owning property.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an Infrastructure Investment Trust?",
+  "a": "InvITs are listed trusts that pool money from investors to invest in infrastructure assets (roads, power, pipelines), paying out regular income from project revenues.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is commodity trading?",
+  "a": "Commodity trading involves buying and selling physical goods like gold, silver, crude oil, and agricultural products through exchanges like MCX or NCDEX.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is MCX?",
+  "a": "MCX (Multi Commodity Exchange) is India's largest commodity derivatives exchange, where contracts for gold, silver, copper, crude oil, and other commodities are traded.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is gold ETF?",
+  "a": "A gold ETF is an exchange-traded fund where each unit represents physical gold. You can buy and sell gold ETF units like shares on the stock exchange.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a liquid fund?",
+  "a": "A liquid mutual fund invests in short-term money market instruments. It's safer than equity, offers slightly better returns than savings accounts, and is highly liquid — redemption in 24 hours.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an overnight fund?",
+  "a": "An overnight fund invests in securities maturing the next day. It's the safest mutual fund category and ideal for parking surplus cash for 1–3 days.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an arbitrage fund?",
+  "a": "An arbitrage fund exploits price differences between cash and futures markets. It's taxed like equity but is low risk, making it efficient for short-term parking.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is dividend reinvestment plan (DRIP)?",
+  "a": "DRIP automatically reinvests dividends received from a stock or mutual fund back into more units or shares, compounding wealth without any effort.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a capital gain distribution?",
+  "a": "When a mutual fund sells securities at a profit, it distributes the gains to unit holders as capital gain distributions, which may attract tax.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a stop-loss order?",
+  "a": "A stop-loss is an automatic order to sell a stock when its price falls to a set level, limiting your maximum loss on a trade.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is limit order?",
+  "a": "A limit order is an instruction to buy or sell a stock only at a specific price or better. Unlike a market order, execution is not guaranteed.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a market order?",
+  "a": "A market order is to buy or sell a stock immediately at the best available price in the market. Execution is guaranteed but the exact price isn't.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the settlement cycle in India?",
+  "a": "NSE and BSE follow T+1 settlement — shares bought today are credited to your demat account by the next trading day.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is STT?",
+  "a": "Securities Transaction Tax is a tax levied on buying or selling of shares, mutual fund units, and derivatives on Indian stock exchanges. It's collected at source.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is STCG tax on equity?",
+  "a": "Short-term capital gains from equity shares sold within 1 year are taxed at 15% (now 20% from FY2025).",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is indexation benefit?",
+  "a": "Indexation adjusts your purchase price for inflation, reducing taxable capital gains on debt mutual funds and property held for long term.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a discount broker?",
+  "a": "A discount broker offers low-cost trading without investment advisory services. Examples: Zerodha, Upstox, Groww. They charge flat fees per trade.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a full-service broker?",
+  "a": "A full-service broker provides research, advisory, portfolio management, and trading. Higher commissions than discount brokers. Examples: ICICI Direct, Motilal Oswal.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a trading terminal?",
+  "a": "A trading terminal is software provided by a broker through which traders place orders, monitor prices, and analyse charts in real time.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an algo trading?",
+  "a": "Algorithmic (algo) trading uses computer programs to execute trades automatically based on pre-defined rules — price, time, volume — at high speed and frequency.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an ETF expense ratio?",
+  "a": "The expense ratio is the annual fee charged by an ETF or mutual fund to cover management and operational costs, expressed as a percentage of assets under management.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an index ETF?",
+  "a": "An index ETF tracks a benchmark index like Nifty 50 or Sensex, replicating its composition. Very low cost and passive strategy.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a sector rotation strategy?",
+  "a": "Sector rotation is shifting investments from one sector to another based on the economic cycle — for example, moving from defensive sectors (FMCG) to cyclical ones (metals) during recovery.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is market timing?",
+  "a": "Market timing is trying to buy at the market bottom and sell at the top. It's extremely difficult to do consistently — most experts recommend staying invested instead.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a financial benchmark?",
+  "a": "A financial benchmark is a standard index or rate used to measure performance — like Nifty 50 for equity funds or G-Sec yield for debt funds.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the yield curve?",
+  "a": "The yield curve plots interest rates of bonds of the same quality but different maturities. A normal upward-sloping curve means the economy is healthy; an inverted curve can signal recession.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is quantitative easing?",
+  "a": "Quantitative easing (QE) is when a central bank buys government securities or other financial assets to inject money into the economy and stimulate growth.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the exchange traded market vs OTC market?",
+  "a": "An exchange-traded market (like NSE) is regulated with standardized contracts. OTC (Over-the-Counter) markets involve direct, customised deals between two parties without an exchange.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a bank's annual report?",
+  "a": "An annual report is a yearly document published by a bank showing its financial performance, profit and loss, NPA levels, capital strength, and future plans.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is gross NPA ratio?",
+  "a": "Gross NPA ratio is the total NPAs as a percentage of a bank's total loans. A lower ratio means better loan quality and health of the bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is net NPA?",
+  "a": "Net NPA is gross NPA minus the provisions already set aside for those bad loans. It shows the actual uncovered risk the bank faces.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is provisioning coverage ratio?",
+  "a": "PCR is the percentage of bad loans a bank has already set aside provisions for. A higher PCR (like 70%+) shows the bank is well-protected against future losses.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's net worth?",
+  "a": "A bank's net worth is its total assets minus total liabilities — essentially the shareholders' equity. It's a measure of financial strength.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is tier 1 capital?",
+  "a": "Tier 1 capital is a bank's core equity capital — paid-up capital, reserves, and retained earnings — that absorbs losses without closing the bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is tier 2 capital?",
+  "a": "Tier 2 capital is supplementary capital like subordinated debt and loan loss provisions, providing additional buffer but less reliable than Tier 1.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a performing asset?",
+  "a": "A performing asset is a loan where the borrower is making regular interest and principal payments on time, as agreed in the loan contract.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is interest income for a bank?",
+  "a": "Interest income is the money a bank earns from the interest it charges on loans and advances. It's the primary source of revenue for most banks.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is non-interest income for a bank?",
+  "a": "Non-interest income includes fees and commissions from services like account maintenance, fund transfers, insurance, and wealth management.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is CASA ratio?",
+  "a": "CASA ratio is the proportion of Current Account and Savings Account deposits to total deposits. A higher CASA (above 40%) means cheaper funds for the bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's spread?",
+  "a": "Spread is the difference between the interest rate a bank charges on loans and the rate it pays on deposits. A wider spread means more profit.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a credit appraisal?",
+  "a": "Credit appraisal is the process of evaluating a loan applicant's ability and willingness to repay — checking income, credit history, employment, and the purpose of the loan.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a guarantor vs co-applicant?",
+  "a": "A co-applicant shares ownership and repayment of the loan equally. A guarantor only pays if the borrower defaults and doesn't get the loan benefit.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bullet repayment loan?",
+  "a": "A bullet loan requires you to pay only interest during the loan period and repay the entire principal in one lump sum at the end of the tenure.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the interbank rate?",
+  "a": "The interbank rate is the interest rate at which banks lend to each other for short-term needs. In India, MIBOR (Mumbai Interbank Offered Rate) is the key benchmark.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a structured product in banking?",
+  "a": "A structured product combines a traditional instrument (bond or FD) with a derivative to offer customised risk-return profiles, usually for HNIs and institutions.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's credit rating?",
+  "a": "A bank's credit rating (AA+, AA, A) is issued by agencies like CRISIL or ICRA based on capital strength, asset quality, management, and earnings stability.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is window dressing in banking?",
+  "a": "Window dressing is when banks temporarily improve their balance sheet numbers at quarter-end by calling in loans or shifting funds to look financially healthier than they are.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a credit card balance transfer?",
+  "a": "Balance transfer moves your outstanding credit card debt to a new card offering lower or zero interest for a promotional period, reducing your interest burden.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is digital onboarding?",
+  "a": "Digital onboarding is the process of becoming a customer of a bank or financial service entirely through online channels — without physical documents or branch visits.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a soft loan?",
+  "a": "A soft loan is offered at below-market interest rates, often by governments or development banks to support sectors like agriculture, exports, or social housing.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the Basel Accord?",
+  "a": "The Basel Accords (I, II, III) are international banking regulations developed by the Basel Committee on Banking Supervision to ensure banks hold enough capital to absorb losses.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a debt-to-income ratio?",
+  "a": "Debt-to-Income (DTI) ratio compares your total monthly debt payments to gross monthly income. Banks prefer it below 40–50% when evaluating loan eligibility.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a fixed-rate home loan?",
+  "a": "A fixed-rate home loan has the same interest rate throughout the tenure, making EMIs predictable. Useful when rates are expected to rise.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a floating-rate home loan?",
+  "a": "A floating-rate home loan's interest rate changes with market benchmarks like the repo rate. EMIs can go up or down when rates change.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's cost of funds?",
+  "a": "Cost of funds is the average interest rate a bank pays to acquire its funds — from deposits and borrowings. Keeping it low improves profitability.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a delinquency rate?",
+  "a": "The delinquency rate is the percentage of loans where borrowers have missed at least one payment. A rising rate signals worsening loan quality.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a stress test in banking?",
+  "a": "A stress test simulates extreme economic scenarios to check if a bank has enough capital to stay solvent during a crisis — like a sharp rise in NPAs or liquidity crunch.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a contingent liability?",
+  "a": "A contingent liability is a potential obligation that may arise depending on an uncertain future event — like a lawsuit or a bank guarantee that may be invoked.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's efficiency ratio?",
+  "a": "Efficiency ratio measures operating expenses as a percentage of revenue. A lower ratio (below 50%) means the bank manages costs well relative to income generated.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a subordinated debt?",
+  "a": "Subordinated debt is a loan or bond that ranks below senior debt in priority during liquidation. Banks issue it to boost Tier 2 capital at lower cost than equity.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is securitisation in banking?",
+  "a": "Securitisation is when a bank bundles similar loans (home loans, auto loans) into securities and sells them to investors, getting upfront cash while transferring credit risk.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a green loan?",
+  "a": "A green loan is specifically used to fund environmentally sustainable projects — renewable energy, energy efficiency, green buildings, and clean transport.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is ESG in banking?",
+  "a": "ESG stands for Environmental, Social, and Governance. Banks increasingly incorporate ESG criteria into lending decisions and investment policies.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is financial literacy?",
+  "a": "Financial literacy is the knowledge and skills to make informed financial decisions — budgeting, saving, investing, understanding loans, and protecting against fraud.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's ALCO?",
+  "a": "ALCO (Asset Liability Committee) is a risk management committee of senior bankers that monitors and manages the bank's balance sheet, interest rate risk, and liquidity.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's treasury?",
+  "a": "The treasury department manages a bank's own investments, liquidity, forex exposure, and compliance with CRR and SLR requirements.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a correspondent account?",
+  "a": "A correspondent account is held by one bank at another bank to facilitate payment processing and clearing between them, especially for cross-border transactions.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is core capital in banking?",
+  "a": "Core capital is the highest quality capital — equity and retained earnings — that a bank uses to absorb losses. It's the foundation of a bank's financial safety.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank consortium?",
+  "a": "A bank consortium is a group of banks jointly funding a large loan to a single borrower, sharing the risk. The lead bank coordinates the consortium.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a lender's liability?",
+  "a": "Lender's liability refers to legal obligations banks have towards borrowers — to act in good faith, disclose terms fairly, and not arbitrarily change loan conditions.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is sub-debt issuance?",
+  "a": "Sub-debt (subordinated debt) is issued by banks as bonds that pay higher interest but are repaid last in case of winding up. Used to boost Tier 2 regulatory capital.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a yield inversion?",
+  "a": "Yield inversion occurs when short-term bond yields exceed long-term yields. It often signals that investors expect economic slowdown or recession ahead.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a floating rate bond?",
+  "a": "A floating rate bond's interest adjusts periodically with a market benchmark. It protects investors when interest rates are rising.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is an AT1 bond?",
+  "a": "Additional Tier 1 (AT1) bonds are high-risk, high-yield bonds issued by banks to raise regulatory capital. In a crisis, they can be written down (value reduced to zero) to save the bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's return on equity?",
+  "a": "Return on Equity (ROE) measures how much profit a bank earns per rupee of shareholders' equity. Higher ROE is better for investors.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a financial conglomerate?",
+  "a": "A financial conglomerate is a group offering banking, insurance, and investment services under one umbrella — like SBI Group or HDFC Group.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is an asset reconstruction company?",
+  "a": "An ARC buys bad loans (NPAs) from banks at a discount and then works to recover the money from the defaulting borrowers, cleaning up the bank's books.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is bank nationalisation?",
+  "a": "Bank nationalisation is when the government takes ownership of private banks. India nationalised 14 major banks in 1969 and 6 more in 1980 to expand banking access.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a banking sector reform?",
+  "a": "Banking sector reforms include liberalisation (new bank licences), privatisation discussions, NPA resolution, digital push, financial inclusion, and technology upgrades.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the significance of the 1991 reforms in Indian banking?",
+  "a": "The 1991 liberalisation allowed private banks to enter the sector, introduced CRAR norms, deregulated interest rates, and modernised the Indian banking system.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's net interest income (NII)?",
+  "a": "NII is the difference between interest income from loans and interest paid on deposits. It's the most important revenue line for a bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is an accretion model in banking?",
+  "a": "Accretion is the gradual increase in value of a security bought at a discount over its life to reach face value at maturity, booked as income.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the IBC resolution process for banks?",
+  "a": "Under the Insolvency and Bankruptcy Code, banks refer large defaulters to NCLT for resolution within 180–270 days. If not resolved, the company goes into liquidation.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a consortium lending?",
+  "a": "Consortium lending is when multiple banks jointly fund a large project loan, sharing risk proportionally, with one bank acting as the lead arranger.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is auto-debit in banking?",
+  "a": "Auto-debit is a standing instruction where the bank automatically deducts a fixed amount from your account on a set date — for EMIs, insurance, or utility bills.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is account transfer from one branch to another?",
+  "a": "You can transfer your account to a different branch of the same bank by submitting a request form. Your account number usually stays the same.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "Can I have two savings accounts in the same bank?",
+  "a": "Generally, banks allow only one savings account per person. However, joint accounts, salary accounts, and special accounts like NRE are exceptions.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a salary account conversion?",
+  "a": "When you change jobs, your old salary account can be converted to a regular savings account. You may then need to maintain a minimum balance.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a bank's role in money creation?",
+  "a": "Banks create money through the lending process — every rupee deposited allows banks to lend multiple times that amount, expanding the money supply.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is session timeout in net banking?",
+  "a": "Net banking automatically logs you out after 5–15 minutes of inactivity to prevent unauthorised access if you forget to log out.",
+  "section": "Digital Banking"
+ },
+ {
+  "q": "What is a CIBIL dispute?",
+  "a": "If your CIBIL report has an error — like a loan you never took — you can raise a dispute on the CIBIL website. CIBIL verifies with the bank and corrects it.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan against property interest rate?",
+  "a": "Loan against property (LAP) interest rates are typically 8–12% p.a. — lower than personal loans because the property provides security to the bank.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a home loan pre-payment?",
+  "a": "Pre-payment is paying a lump sum amount towards your home loan principal before the EMI date. It reduces the outstanding balance and saves on total interest.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is the difference between interest rate and APR?",
+  "a": "Interest rate is the base cost of borrowing. APR (Annual Percentage Rate) includes all fees and charges, giving the true total cost of the loan.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a co-borrower vs co-applicant?",
+  "a": "Co-borrower and co-applicant usually mean the same thing. They jointly apply, share ownership of the loan, and are equally responsible for repayment.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is loan amortisation?",
+  "a": "Amortisation is the process of gradually paying off a loan in regular instalments. In early EMIs, a larger portion covers interest; later, more goes to principal.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a loan write-off?",
+  "a": "A loan write-off means the bank removes a bad loan from its books as a loss but can still legally pursue recovery from the borrower.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a farm loan waiver?",
+  "a": "A farm loan waiver is when the state or central government cancels outstanding agricultural loans for farmers, usually for small and marginal farmers facing distress.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is priority sector classification for loans?",
+  "a": "Priority sector loans include credit to agriculture, MSMEs, education, housing for low-income groups, and social infrastructure. Banks must allocate 40% of advances here.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is an anti-phishing tip?",
+  "a": "Banks will never ask for your OTP, password, or CVV by phone, SMS, or email. Always verify before sharing any information, even if the caller claims to be from your bank.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a cyber fraud recovery?",
+  "a": "If you're a victim of cyber fraud, report immediately to your bank and the national cybercrime portal (cybercrime.gov.in). Act within 24 hours to improve chances of recovery.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is the role of FIU-IND?",
+  "a": "Financial Intelligence Unit India (FIU-IND) collects, analyses, and shares financial intelligence reports (STRs and CTRs) from banks to detect money laundering and terror financing.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is account takeover fraud?",
+  "a": "Account takeover is when a fraudster gains full control of your bank account by stealing credentials through phishing, vishing, or SIM swap.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a debit card cloning?",
+  "a": "Card cloning copies your debit card's magnetic stripe data using a skimming device. The cloned card is then used for unauthorized withdrawals.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "What is a cash flow statement?",
+  "a": "A cash flow statement shows how cash moves in and out of a business — from operations, investments, and financing. It's one of the three main financial statements.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a profit and loss statement?",
+  "a": "A P&L statement shows a company's revenue, expenses, and net profit or loss over a period. Also called an income statement.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is working capital?",
+  "a": "Working capital is current assets minus current liabilities. Positive working capital means the business can meet short-term obligations without borrowing.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is free cash flow?",
+  "a": "Free cash flow is the cash left after a company meets its operating costs and capital expenditure. It can be used for debt repayment, dividends, or growth.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is leverage in finance?",
+  "a": "Leverage is using borrowed money to amplify investment returns. It increases both potential gains and potential losses.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a financial statement analysis?",
+  "a": "Financial statement analysis examines a company's balance sheet, income statement, and cash flows using ratios and trends to assess its health and performance.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is equity financing?",
+  "a": "Equity financing is raising money by issuing shares of ownership in a company. Unlike debt, it doesn't need to be repaid, but ownership is diluted.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is debt financing?",
+  "a": "Debt financing is borrowing money — through loans or bonds — that must be repaid with interest. It doesn't dilute ownership but creates a repayment obligation.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is a line of credit?",
+  "a": "A line of credit is a flexible borrowing facility from a bank where you can withdraw up to a set limit as needed and pay interest only on the amount used.",
+  "section": "General Finance"
+ },
+ {
+  "q": "What is solvency?",
+  "a": "Solvency is the ability of a person or company to meet long-term financial obligations. Insolvent means liabilities exceed assets.",
+  "section": "General Finance"
+ },
+ {
+  "q": "How do I get a no-objection certificate from a bank?",
+  "a": "After fully repaying a loan, request an NOC at the branch. It's usually issued within 3–7 working days confirming the loan is closed.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I change my bank account's email ID?",
+  "a": "Log in to net banking and update email under account settings, or visit the branch. An OTP to your mobile will confirm the change.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I request a bank reference letter?",
+  "a": "Visit your branch and request a bank reference or confirmation letter. It confirms your account existence and is usually issued within 2–3 working days.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I activate push notifications for my bank account?",
+  "a": "Log in to your mobile banking app, go to notification settings, and enable push alerts for credits, debits, logins, and low balance warnings.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I apply for a loan balance transfer?",
+  "a": "Apply to the new bank with your existing loan statements, property papers (for home loan), and income documents. On approval, the new bank pays off the old lender.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I check the status of my credit card application?",
+  "a": "Use the bank's application tracking portal, mobile app, or call the helpline with your reference number to check approval, pending, or rejected status.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "How do I split FD into multiple accounts?",
+  "a": "While opening an FD, you can choose to split the amount into multiple FDs of different tenures or amounts, giving you staggered maturity dates for liquidity.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is the claim process for PMJJBY?",
+  "a": "In case of the insured's death, the nominee submits the claim form with death certificate, bank passbook copy, and identity proof to the insured's bank branch.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is the claim process for PMSBY?",
+  "a": "The nominee submits a claim form with accident report (FIR or panchnama), death/disability certificate, and bank details to the bank branch within 30 days.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a group health insurance by bank?",
+  "a": "Some banks offer group health insurance to account holders at discounted rates. It's an optional product sold through bancassurance tie-ups.",
+  "section": "Insurance & Govt Schemes"
+ },
+ {
+  "q": "What is a foreign currency demand draft?",
+  "a": "A foreign currency DD is a prepaid bank draft in a foreign currency (like USD) used for university fee payments abroad. The bank charges a conversion fee.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the FATCA declaration in banking?",
+  "a": "FATCA (Foreign Account Tax Compliance Act) requires Indian banks to report accounts of US persons to the US tax authority. All customers must submit a FATCA declaration at account opening.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is the CRS declaration?",
+  "a": "Common Reporting Standard (CRS) is a global tax information exchange framework. Banks collect residency and tax information from customers to share with tax authorities.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a cross-border NACH mandate?",
+  "a": "A cross-border NACH-like arrangement is being developed for recurring international payments. Currently, international recurring payments use card-based mandates.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a BIC code?",
+  "a": "BIC (Bank Identifier Code) is another term for the SWIFT code used to identify a bank's specific branch in international wire transfers.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is a money transfer operator?",
+  "a": "MTOs like Western Union, MoneyGram, and Wise (TransferWise) facilitate international money transfers quickly, often faster and cheaper than traditional bank wires.",
+  "section": "International Banking"
+ },
+ {
+  "q": "What is an open-ended mutual fund?",
+  "a": "An open-ended fund continuously accepts new investments and redemptions at the current NAV. You can invest and withdraw anytime — unlike closed-ended funds.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a closed-ended mutual fund?",
+  "a": "A closed-ended fund raises money once during an NFO (New Fund Offer) and is listed on the stock exchange. Units can only be bought/sold on the exchange after the NFO.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an interval fund?",
+  "a": "An interval fund allows redemption only during specific intervals (monthly, quarterly). It invests in less liquid assets and offers slightly higher returns.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a debt mutual fund taxation?",
+  "a": "From April 2023, debt mutual funds are taxed at your income tax slab rate regardless of holding period. The earlier LTCG with indexation benefit was removed.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is an exit load in mutual fund?",
+  "a": "Exit load is a charge (usually 1%) if you redeem mutual fund units before a specified holding period (typically 1 year for equity funds). It discourages premature withdrawal.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is total expense ratio?",
+  "a": "TER is the annual cost of managing a mutual fund, expressed as a percentage of assets. A lower TER means more of your returns stay with you.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a direct plan mutual fund?",
+  "a": "A direct plan is purchased directly from the fund house without a broker. It has a lower expense ratio than a regular plan and gives better long-term returns.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a regular plan mutual fund?",
+  "a": "A regular plan is bought through a broker or distributor. The distributor earns a commission built into the expense ratio, making the TER slightly higher than direct plans.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is the Nifty Bank index?",
+  "a": "Nifty Bank tracks the 12 most liquid and large banking sector stocks on NSE. It's a benchmark for banking sector performance and related ETFs.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a gold mutual fund?",
+  "a": "A gold fund invests in gold ETFs or shares of gold mining companies. It provides gold exposure without holding physical metal.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a bank's interest rate risk?",
+  "a": "Interest rate risk is the impact on a bank's earnings and capital when interest rates change unexpectedly. Rising rates reduce the value of fixed-rate bonds held by the bank.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's operational risk?",
+  "a": "Operational risk is the risk of loss from failed internal processes, people, systems, or external events — like a system outage, fraud, or natural disaster.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is market risk for banks?",
+  "a": "Market risk is the risk that changes in interest rates, forex rates, equity prices, or commodity prices will reduce the value of a bank's trading or investment portfolio.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's reputation risk?",
+  "a": "Reputation risk is the potential for negative public perception — from fraud, poor service, or regulatory penalties — to damage the bank's customer base and business.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's technology risk?",
+  "a": "Technology risk includes cyber threats, system failures, data breaches, and outdated IT infrastructure that can disrupt banking operations or expose customer data.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is an enterprise risk management framework?",
+  "a": "ERM is a bank-wide approach to identify, assess, manage, and monitor all risks — credit, market, liquidity, operational — to protect the bank's stability.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's non-interest expense?",
+  "a": "Non-interest expenses are operating costs — salaries, rent, IT, marketing, and depreciation — that are not directly related to interest on deposits or borrowings.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the difference between bank credit and bank debit?",
+  "a": "In banking, a credit is money added to your account (deposit, transfer received). A debit is money taken from your account (withdrawal, EMI, fee).",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a banker's acceptance?",
+  "a": "A banker's acceptance is a short-term debt instrument issued by a company and guaranteed by its bank. Commonly used in international trade to finance imports.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is the difference between gross and net NPA?",
+  "a": "Gross NPA is total bad loans before deducting provisions. Net NPA deducts the provisions already set aside, showing the actual uncovered risk.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is a bank's capital buffer?",
+  "a": "A capital conservation buffer is an extra 2.5% of capital that banks must hold above the minimum CAR to absorb losses in stressful periods, as per Basel III norms.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is liquidity risk in banking?",
+  "a": "Liquidity risk is the risk that a bank can't meet its short-term obligations — like sudden deposit withdrawals — because it can't convert assets to cash quickly enough.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is bank reconciliation for personal accounts?",
+  "a": "It's comparing your own transaction records with your bank statement to spot errors, missed entries, or fraud. A good habit to do monthly.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is a balance transfer EMI?",
+  "a": "A balance transfer EMI moves your credit card outstanding balance to a personal loan with lower interest, converting it into fixed monthly instalments.",
+  "section": "Loans & Interest"
+ },
+ {
+  "q": "What is a bank's cybersecurity policy?",
+  "a": "A bank's cybersecurity policy outlines rules for data protection, access control, incident response, and employee training to guard against digital threats.",
+  "section": "Operations & Security"
+ },
+ {
+  "q": "How do I check my PMJJBY insurance status?",
+  "a": "Log in to your bank's mobile app or visit the branch to check if your PMJJBY premium has been deducted and your cover is active for the current year.",
+  "section": "Customer Service"
+ },
+ {
+  "q": "What is a balanced advantage fund?",
+  "a": "A balanced advantage fund (BAF) dynamically shifts allocation between equity and debt based on market valuations. It reduces equity when markets are expensive and increases it when they're cheap.",
+  "section": "Financial Markets"
+ },
+ {
+  "q": "What is a bank's interest coverage ratio?",
+  "a": "Interest coverage ratio measures how easily a company can pay interest on its debt from operating earnings. Banks use it to assess a borrower's repayment capacity.",
+  "section": "Banking Terminology"
+ },
+ {
+  "q": "What is e-statement in banking?",
+  "a": "An e-statement is a digital version of your monthly bank account statement, delivered to your registered email instead of a physical printout.",
+  "section": "Basic Accounts"
+ },
+ {
+  "q": "What is PTPTN?",
+  "a": "PTPTN (Perbadanan Tabung Pendidikan Tinggi Nasional) is the Malaysian government agency that gives study loans to students at public and private higher-learning institutions. The loan is repaid after you finish studying and start working. Check ptptn.gov.my for the current terms.",
+  "section": "Malaysia Student Finance"
+ },
+ {
+  "q": "Apa itu PTPTN?",
+  "a": "PTPTN (Perbadanan Tabung Pendidikan Tinggi Nasional) ialah agensi kerajaan Malaysia yang beri pinjaman pengajian kepada pelajar institusi pengajian tinggi. Pinjaman dibayar balik selepas tamat belajar dan mula bekerja. Semak ptptn.gov.my untuk syarat terkini.",
+  "section": "Malaysia Student Finance"
+ },
+ {
+  "q": "What is ASB?",
+  "a": "ASB (Amanah Saham Bumiputera) is a unit trust run by PNB for Bumiputera Malaysians. You buy units and receive a yearly income distribution, but returns are not guaranteed. Check the PNB website for the latest terms.",
+  "section": "Malaysia Savings"
+ },
+ {
+  "q": "Apa itu ASB?",
+  "a": "ASB (Amanah Saham Bumiputera) ialah unit amanah yang diuruskan oleh PNB untuk Bumiputera Malaysia. Awak beli unit dan terima agihan pendapatan tahunan, tetapi pulangan tidak dijamin. Semak laman web PNB untuk syarat terkini.",
+  "section": "Malaysia Savings"
+ },
+ {
+  "q": "What is Tabung Haji?",
+  "a": "Tabung Haji is a Malaysian savings institution that helps Muslims save for the Hajj pilgrimage. It also offers savings and investment products. Check the official website for current services.",
+  "section": "Malaysia Savings"
+ },
+ {
+  "q": "Apa itu dana kecemasan?",
+  "a": "Dana kecemasan ialah wang yang diasingkan untuk perkara tak dijangka seperti telefon rosak atau balik kampung mengejut. Sasaran biasa ialah perbelanjaan asas satu hingga tiga bulan. Mulakan kecil, walau RM10 seminggu.",
+  "section": "Saving Basics"
+ }
+]

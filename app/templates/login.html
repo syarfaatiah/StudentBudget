@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block bodyclass %}auth{% endblock %}
+{% block content %}
+<div class="auth-top">
+  <div class="auth-pill">
+    <span class="brand">{{ sen("brand", 26) }}StudentBudget</span>
+    <span class="d-none d-md-inline">Chatbot</span><span class="d-none d-md-inline">Budgets</span><span class="d-none d-md-inline">Insights</span>
+    <a class="cta" href="{{ '/login' if mode == 'register' else '/register' }}">{{ 'Log in' if mode == 'register' else 'Start free' }}</a>
+  </div>
+</div>
+<div class="auth-scene">
+  <div class="auth-hero">
+    <h1>Spend smart today,<br>keep the rest as <em>savings</em></h1>
+    <p>Meet Sen, a little coin buddy who logs your spending, tells you how much is safe to spend each day and chats in English, Malay or Manglish.</p>
+  </div>
+  <div class="auth-card">
+    {{ sen("auth", 88, "is-wave") }}
+    <h2>{{ 'Say hello! 👋' if mode == 'register' else 'Welcome back 👋' }}</h2>
+    <p class="text-muted small mb-3">{{ 'Create your account. It takes a minute.' if mode == 'register' else 'Log in to see your money and chat with Sen.' }}</p>
+    <form id="form" autocomplete="on" data-mode="{{ mode }}">
+      {% if mode == 'register' %}
+      <div class="row g-2">
+        <div class="col-6"><label class="form-label">Display name</label><input class="form-control mb-2" name="display_name" maxlength="40" placeholder="Full name" required></div>
+        <div class="col-6"><label class="form-label">Email</label><input class="form-control mb-2" type="email" name="email" placeholder="Email" required></div>
+      </div>
+      {% endif %}
+      <label class="form-label">{{ 'Username' if mode == 'register' else 'Username or email' }}</label>
+      <input class="form-control mb-2" name="username" required autocomplete="username">
+      <label class="form-label">Password</label>
+      <input class="form-control mb-2" type="password" name="password" minlength="8" required autocomplete="{{ 'new-password' if mode == 'register' else 'current-password' }}">
+      {% if mode == 'register' %}<div class="form-text mb-2">At least 8 characters with letters and numbers.</div>
+      <label class="form-label">Confirm password</label><input class="form-control mb-2" type="password" name="confirm" required autocomplete="new-password">{% endif %}
+      <div class="form-label mt-2">Sen can help with…</div>
+      <div class="auth-tags"><span>Daily spending</span><span>Safe daily limit</span><span>Saving goals</span><span>Split bills</span><span>Receipts</span><span>Debts</span></div>
+      <div id="err" class="text-bad small mb-2"></div>
+      <button class="btn btn-primary w-100">{{ 'Create my account' if mode == 'register' else 'Log in' }}</button>
+    </form>
+    <div class="text-center mt-3 small">{% if mode == 'register' %}Already registered? <a href="/login">Log in</a>{% else %}New here? <a href="/register">Create an account</a>{% endif %}</div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/login.js') }}"></script>{% endblock %}

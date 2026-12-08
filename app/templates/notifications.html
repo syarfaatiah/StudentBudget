@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="d-flex justify-content-between mb-3"><h1 class="h4 mb-0">Notifications</h1><button id="readall" class="btn btn-sm btn-outline-primary">Mark all read</button></div><div class="card p-3"><div id="list"></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/notifications.js') }}"></script>{% endblock %}
