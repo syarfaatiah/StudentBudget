@@ -28,6 +28,8 @@ Open <http://127.0.0.1:5000>, click **Create an account**, then open **Profile**
 | Telegram | create a bot with @BotFather, put the token in `TELEGRAM_BOT_TOKEN`. For local testing run `python scripts\telegram_poll.py` (no public URL needed). For a server: set `TELEGRAM_WEBHOOK_SECRET` and run `python scripts\set_telegram_webhook.py https://your-domain/telegram/webhook`. Students link with the code on their Profile page (`/start CODE`) |
 | Google Maps | enable *Places API (New)* in Google Cloud, put the key in `GOOGLE_MAPS_API_KEY`. Without a key the app gives a Google Maps search link and says so – it never invents places |
 | Scheduled alerts (daily summary, low balance, reminders) | `ENABLE_SCHEDULER=1` runs a background thread, or run `python scripts\run_scheduler.py` from Windows Task Scheduler |
+| RAG answers with sources (LLM) | get a free Gemini key at [Google AI Studio](https://aistudio.google.com/apikey) and put it in `GEMINI_API_KEY` (or use `ANTHROPIC_API_KEY`). Without a key the chatbot uses its FAQ retrieval answers |
+| RAG semantic search (hybrid) | `pip install -r requirements-optional.txt`, then in `.env` set `RAG_EMBED_MODEL=sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (downloads about 470 MB once). Optional `RAG_VECTOR_STORE=chroma` stores the vectors in ChromaDB under `instance\chroma` |
 | SetFit intent model (preferred, optional) | `pip install -r requirements-optional.txt`, `set INTENT_BACKEND=setfit`, `python scripts\train_intent.py setfit` (downloads a model once, saved to `models\intent_setfit`) |
 | Production-style server | `pip install waitress` then `waitress-serve --port=8000 --call run:app` and set `SESSION_COOKIE_SECURE=1` behind HTTPS |
 
@@ -42,9 +44,10 @@ Register/Login · Dashboard · Chatbot (confirm cards, microphone) · Transactio
 1. **Hybrid confidence-gated intent-rule framework** – a classifier (Logistic Regression / calibrated SVM / Naive Bayes, or SetFit) predicts the intent with a probability; deterministic rules rescue weak predictions and handle exact commands. ≥ 0.55 act, 0.30–0.55 ask "did you mean…?", < 0.30 ask to rephrase. A planning question such as "duit tinggal 360 sampai 25/12, macam mana nak budget makan harian?" is answered with the daily budget (RM360 ÷ days) and a food range, never saved as an expense. Anything that changes money creates a **pending confirmation card** (amount, category and date editable); nothing is saved until confirmed. Voice entries always ask. **Debts / IOUs** ("aku hutang Ali RM20", "Ali hutang aku RM10", "Ali dah bayar balik RM5", "hutang" to list, "padam hutang" to undo) are recorded by deterministic rules, recording a debt moves no cash, but settling one is a real payment: it asks for confirmation and writes an expense (you paid) or income (they paid you) to the ledger; incomplete messages like "debt rm10" ask who it is with and save nothing.
 2. **Entities** – amount (digits, "RM1.5k", sen, spoken numbers in English and Malay), category, merchant, date.
 3. **Calculations are code, not language-model guesses** – balance, safe daily limit, affordability, splits, forecast. An optional LLM may only rephrase advice, and its reply is discarded if any number differs.
-4. **Analytics** – spending forecast (EWMA blend with an uncertainty band), Isolation Forest anomaly detection (≥ 30 transactions; robust z-score below that), rule-based coaching, saving suggestions from repeated purchases. Estimates are labelled *estimate*, and nothing is shown until there is enough data (≥ 3 spending days for a forecast, ≥ 8 transactions for insights).
-5. **Receipt OCR** – Tesseract + image preprocessing → total/date/merchant with a confidence score; the student corrects fields before saving, and the merchant→category correction is remembered.
-6. **Welfare analytics** – opt-in only, cohort ≥ 5 students, complementary suppression, no names/transactions, exam-period comparisons.
+4. **RAG for knowledge questions** – questions the budget engine and FAQ cannot answer ("how does a demand draft work?") go through retrieval-augmented generation (`app/services/rag.py`): the top 4 passages are retrieved from the knowledge base (curated student FAQ, aid guide, 776 Kaggle Banking FAQ rows, and any Markdown file in `data/knowledge/`) with TF-IDF, or hybrid TF-IDF + multilingual sentence embeddings (`paraphrase-multilingual-MiniLM-L12-v2`, optionally stored in ChromaDB). Gemini (or Claude) writes the answer from those passages only, citing them as [1], [2]. Code then checks the answer: no citation, a citation to a passage that was not retrieved, or any number not found in the passages and the answer is thrown away. The reply lists its sources. The user's ledger is never sent to the LLM. There is no free-form, unsourced LLM answering.
+5. **Analytics** – spending forecast (EWMA blend with an uncertainty band), Isolation Forest anomaly detection (≥ 30 transactions; robust z-score below that), rule-based coaching, saving suggestions from repeated purchases. Estimates are labelled *estimate*, and nothing is shown until there is enough data (≥ 3 spending days for a forecast, ≥ 8 transactions for insights).
+6. **Receipt OCR** – Tesseract + image preprocessing → total/date/merchant with a confidence score; the student corrects fields before saving, and the merchant→category correction is remembered.
+7. **Welfare analytics** – opt-in only, cohort ≥ 5 students, complementary suppression, no names/transactions, exam-period comparisons.
 
 Details, diagrams, ERD and the full API list: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). Screenshots: `docs/screenshots/`.
 
@@ -54,6 +57,7 @@ Details, diagrams, ERD and the full API list: [`docs/ARCHITECTURE.md`](docs/ARCH
 python -m pytest tests -q          :: 56 tests: auth, RBAC, isolation, CSRF, ledger CRUD/filters/audit, budgets, burn-rate maths, chat gate/confirm/voice,
                                    :: groups & settlements, receipts (real Tesseract), welfare k-anonymity, Telegram, notifications, jobs
 python scripts\evaluate.py         :: writes reports\evaluation.md and .json
+python scripts\evaluate_rag.py     :: RAG retrieval: TF-IDF vs all-MiniLM-L6-v2 vs multilingual MiniLM vs hybrid -> reports\rag_evaluation.md
 ```
 
 Results of the last run (`reports/evaluation.md` has everything, including per-intent scores and confusions):
@@ -77,7 +81,7 @@ Results of the last run (`reports/evaluation.md` has everything, including per-i
 * Intent accuracy of ~84 % is why money-changing actions always ask for confirmation.
 * Entity extraction is rule-based and has known gaps (e.g. "textbook", "dentist", "rm1,5k"); see the blind-set errors in the report.
 * Voice input uses the browser's Web Speech API (Chrome/Edge, needs internet and microphone permission). Typing always works.
-* Telegram, Google Places and LLM phrasing need your own keys. Telegram delivery and Places calls could not be exercised against the live services here; Telegram handling is tested with a stub sender and Places with the key-missing fallback.
+* Telegram, Google Places, LLM phrasing and RAG answers need your own keys. RAG was tested with a stubbed LLM (citation and number checks), not against the live Gemini API. Telegram delivery and Places calls could not be exercised against the live services here; Telegram handling is tested with a stub sender and Places with the key-missing fallback.
 * The welfare dashboard shows **forecast-based risk bands**, not diagnoses; it is a support signal for staff, not an assessment of any student.
 * SQLite and the in-process login throttle suit a single server (a campus pilot), not a large multi-server deployment.
 

@@ -71,8 +71,19 @@ TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_WEBHOOK_SECRET = os.environ.get("TELEGRAM_WEBHOOK_SECRET", "")
 GOOGLE_MAPS_API_KEY = os.environ.get("GOOGLE_MAPS_API_KEY", "")
 CAMPUS_NAME = os.environ.get("CAMPUS_NAME", "UiTM Shah Alam")
+# LLM provider: "gemini" or "anthropic". Left empty, it picks whichever key is set (Gemini first).
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 LLM_MODEL = os.environ.get("LLM_MODEL", "claude-haiku-5-5")
+LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "").strip().lower()
+# RAG (retrieval-augmented generation) for knowledge questions: retrieve passages, LLM answers from them only.
+RAG_TOP_K = int(os.environ.get("RAG_TOP_K", "4"))
+RAG_MIN_SCORE = float(os.environ.get("RAG_MIN_SCORE", "0.08"))  # below this the question is treated as not covered
+RAG_EMBED_MODEL = os.environ.get("RAG_EMBED_MODEL", "")  # optional dense retriever, e.g. paraphrase-multilingual-MiniLM-L12-v2
+RAG_VECTOR_STORE = os.environ.get("RAG_VECTOR_STORE", "memory").strip().lower()  # memory | chroma (needs chromadb)
+RAG_CURATED_BOOST = float(os.environ.get("RAG_CURATED_BOOST", "1.2"))  # prior for the curated student FAQ
+RAG_DENSE_WEIGHT = float(os.environ.get("RAG_DENSE_WEIGHT", "0.6"))  # hybrid score = w*dense + (1-w)*sparse
 
 # ---- Privacy ----
 K_ANON_MIN = int(os.environ.get("K_ANON_MIN", "5"))  # minimum students behind any welfare statistic

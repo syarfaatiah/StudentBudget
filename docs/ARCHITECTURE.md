@@ -25,7 +25,8 @@ flowchart LR
   TG[Telegram Bot API]
   GM[Google Places API]
   OCR[Tesseract OCR]
-  LLM[Optional LLM<br/>phrasing only]
+  RAG[rag: retrieve top-4<br/>TF-IDF / MiniLM / ChromaDB<br/>+ citation & number check]
+  LLM[Optional LLM: Gemini or Claude<br/>phrasing + RAG generation]
   UI --> API
   UI --> ADM
   API --> SVC --> DB
@@ -34,6 +35,8 @@ flowchart LR
   TG -- webhook / polling --> PAGES
   CHAT --> GM
   REC --> OCR
+  CHAT --> RAG
+  RAG -.optional.-> LLM
   CHAT -.optional.-> LLM
   JOBS --> NOTI
 ```
@@ -62,6 +65,7 @@ flowchart TD
 * Entities (amount, category, merchant, date) come from rules + bilingual lexicon; spoken numbers ("lima belas ringgit") are converted.
 * Missing slots (e.g. no amount) trigger a follow-up question, kept in `pending_actions` (30-minute TTL).
 * All calculations (balance, safe daily limit, affordability, splits, forecast) are plain code in `services/`. An LLM, if configured, may only rephrase advice and its output is rejected if numbers differ.
+* Knowledge questions use RAG (`services/rag.py`): retrieve the top 4 passages (sparse TF-IDF, or hybrid with multilingual MiniLM embeddings), the LLM answers from those passages only with [n] citations, and code rejects answers with missing/invalid citations or numbers not in the passages. Without a key, RAG is skipped and the FAQ answer is used.
 * Voice input is marked `voice=true` and **always** asks for confirmation, even when the student enabled auto-confirm.
 
 ## 3. Database (SQLite, normalised)

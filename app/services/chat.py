@@ -23,7 +23,7 @@ from app.nlu import advice_text
 from app.nlu import debt as debt_nlu
 from app.nlu import entities, keyword_rules, slang
 from app.nlu.intent import get_model
-from app.services import alerts, analytics, budgets, companion, insights, knowledge, ledger, periods
+from app.services import alerts, analytics, budgets, companion, insights, knowledge, ledger, periods, rag
 from app.services import debts as debts_svc
 
 BM_MARKERS = set(
@@ -375,7 +375,7 @@ class ChatService:
 
     def _open_domain(self, c, user, text, today, lang, conf, source):
         """Anything the budget engine does not own: FAQ -> small talk / feelings / plans (with real figures)
-        -> LLM (if key) -> Wikipedia (facts) -> friendly fallback. Never a bare 'I don't understand'."""
+        -> RAG (retrieved passages + LLM, if key) -> Wikipedia (facts) -> friendly fallback. Never a bare 'I don't understand'."""
         style = advice_text.detect_style(text, lang)
         if companion.is_crisis(text):
             return _reply(companion.respond(text, style)[0], "companion_crisis", 1.0, decision="execute", source="companion")
@@ -406,9 +406,10 @@ class ChatService:
         if r:
             reply, kind, quick = r
             return _reply(reply, "companion_" + kind, conf, decision="execute", source="companion", quick=quick or self._menu(lang))
-        gen = llm.answer_general(text, lang)
-        if gen:
-            return _reply(gen, "general_answer", conf, decision="execute", source="llm_general")
+        rag_res = rag.answer(text, lang)   # grounded: retrieved passages -> LLM -> citation/number check
+        if rag_res:
+            return _reply(rag_res["reply"], "knowledge_answer", conf, decision="execute", source="rag",
+                          sources=rag_res["sources"])
         w = wiki.answer(text, lang)
         if w:
             return _reply(w, "general_answer", conf, decision="execute", source="wikipedia")
