@@ -383,7 +383,14 @@ class ChatService:
             r = companion.respond(text, style)
             return _reply(r[0], "companion_calc", 1.0, decision="execute", source="companion")
         personal = companion.matches(text) and not companion.THANS_OR_BYE(text)
-        ans, _ = (None, 0) if (personal or advice_text.is_off_topic(text)) else knowledge.faq_index().answer(text, lang, strict=True)
+        knowledge_q = not (personal or advice_text.is_off_topic(text))
+        rag_tried = False
+        if knowledge_q and llm.available():   # with an LLM key, a grounded RAG answer comes before the stored FAQ text
+            rag_tried = True
+            rag_res = rag.answer(text, lang)
+            if rag_res:
+                return _reply(rag_res["reply"], "knowledge_answer", conf, decision="execute", source="rag", sources=rag_res["sources"])
+        ans, _ = knowledge.faq_index().answer(text, lang, strict=True) if knowledge_q else (None, 0)
         if ans:
             return _reply(ans, "faq", conf, decision="execute", source="faq_retrieval")
         facts = None
@@ -406,7 +413,7 @@ class ChatService:
         if r:
             reply, kind, quick = r
             return _reply(reply, "companion_" + kind, conf, decision="execute", source="companion", quick=quick or self._menu(lang))
-        rag_res = rag.answer(text, lang)   # grounded: retrieved passages -> LLM -> citation/number check
+        rag_res = None if rag_tried else rag.answer(text, lang)   # grounded: retrieved passages -> LLM -> citation/number check
         if rag_res:
             return _reply(rag_res["reply"], "knowledge_answer", conf, decision="execute", source="rag",
                           sources=rag_res["sources"])
@@ -997,6 +1004,10 @@ class ChatService:
     def _h_faq(self, c, user, text, today, lang, ctx, conf):
         if advice_text.is_off_topic(text):
             return self._open_domain(c, user, text, today, lang, conf, "model")
+        if llm.available():   # grounded RAG answer first; the stored FAQ answer is the fallback
+            rag_res = rag.answer(text, lang)
+            if rag_res:
+                return _reply(rag_res["reply"], "faq", source="rag", sources=rag_res["sources"])
         ans, _ = knowledge.faq_index().answer(text, lang)
         if not ans:  # not a money/FAQ question after all ('what is recursion?'): friendly out-of-scope reply, not a dead end
             return self._open_domain(c, user, text, today, lang, conf, "faq")

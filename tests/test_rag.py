@@ -167,3 +167,25 @@ def test_chat_uses_rag_for_uncovered_question(client, monkeypatch):
     client.register("ragu1")
     r = client.post("/api/chat", {"message": "tell me about demand drafts please"}).get_json()
     assert r["source"] == "rag" and r["sources"][0]["id"] == "bank:5" and "Sources:" in r["reply"]
+
+
+def test_rag_comes_before_stored_faq_when_key_set(client, monkeypatch, with_key):
+    monkeypatch.setattr(llm, "answer_from_passages", lambda q, p, lang: "Inflation means prices go up over time [1].")
+    client.register("ragu2")
+    r = client.post("/api/chat", {"message": "what is inflation"}).get_json()
+    assert r["source"] == "rag" and "Sources:" in r["reply"]
+
+
+def test_faq_fallback_when_llm_has_no_answer(client, monkeypatch, with_key):
+    monkeypatch.setattr(llm, "answer_from_passages", lambda q, p, lang: "NO_ANSWER")
+    client.register("ragu3")
+    r = client.post("/api/chat", {"message": "what is inflation"}).get_json()
+    assert r["source"] == "faq_retrieval" and "Sources:" not in r["reply"]
+
+
+def test_money_commands_never_go_to_rag(client, monkeypatch, with_key):
+    called = []
+    monkeypatch.setattr(llm, "answer_from_passages", lambda *a: called.append(1) or "x [1]")
+    client.register("ragu4")
+    r = client.post("/api/chat", {"message": "beli nasi lemak rm5"}).get_json()
+    assert r["decision"] == "confirm" and not called
