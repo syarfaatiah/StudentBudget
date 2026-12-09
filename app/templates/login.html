@@ -27,9 +27,16 @@
       <label class="form-label">{{ 'Username' if mode == 'register' else 'Username or email' }}</label>
       <input class="form-control mb-2" name="username" required autocomplete="username">
       <label class="form-label">Password</label>
-      <input class="form-control mb-2" type="password" name="password" minlength="8" required autocomplete="{{ 'new-password' if mode == 'register' else 'current-password' }}">
+      <div class="pw-wrap mb-2">
+        <input class="form-control" type="password" name="password" minlength="8" required autocomplete="{{ 'new-password' if mode == 'register' else 'current-password' }}">
+        <button type="button" class="pw-toggle" aria-label="Show password" aria-pressed="false"></button>
+      </div>
       {% if mode == 'register' %}<div class="form-text mb-2">At least 8 characters with letters and numbers.</div>
-      <label class="form-label">Confirm password</label><input class="form-control mb-2" type="password" name="confirm" required autocomplete="new-password">{% endif %}
+      <label class="form-label">Confirm password</label>
+      <div class="pw-wrap mb-2">
+        <input class="form-control" type="password" name="confirm" required autocomplete="new-password">
+        <button type="button" class="pw-toggle" aria-label="Show password" aria-pressed="false"></button>
+      </div>{% endif %}
       <div class="form-label mt-2">Sen can help with…</div>
       <div class="auth-tags"><span>Daily spending</span><span>Safe daily limit</span><span>Saving goals</span><span>Split bills</span><span>Receipts</span><span>Debts</span></div>
       <div id="err" class="text-bad small mb-2"></div>
