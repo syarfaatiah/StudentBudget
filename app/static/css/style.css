@@ -176,6 +176,10 @@ body.auth main{max-width:none;padding:0!important}
 .auth-card .form-control:focus{background:#fff}
 .auth-card .form-label{font-size:.8rem;font-weight:600;margin-bottom:4px}
 .auth-card .btn-primary{padding:.7rem;margin-top:4px}
+.pw-wrap{position:relative}
+.pw-wrap .form-control{padding-right:2.75rem}
+.pw-toggle{position:absolute;top:50%;right:.5rem;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:2rem;height:2rem;padding:0;border:0;border-radius:8px;background:transparent;color:#6b7280;cursor:pointer}
+.pw-toggle:hover,.pw-toggle:focus-visible{color:#14181d;background:rgba(20,24,29,.06);outline:none}
 .auth-tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
 .auth-tags span{font-size:.75rem;border:1px solid rgba(20,24,29,.12);border-radius:999px;padding:3px 10px;color:#3a424b}
 .auth-wrap{max-width:430px;margin:6vh auto}
