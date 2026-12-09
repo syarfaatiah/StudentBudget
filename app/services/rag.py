@@ -32,6 +32,22 @@ from app.services import knowledge
 
 _CITE = re.compile(r"\[(\d{1,2})\]")
 
+# A message must look like a knowledge question before it is sent to RAG, so small talk
+# ("ok", "understand", "faham", "thanks") never turns into a lecture from the nearest passage.
+_QWORD = re.compile(
+    r"^(?:what|whats|what's|how|why|when|where|which|who|is|are|can|could|should|does|do|will|explain|define|tell me|"
+    r"apa|apakah|bagaimana|macam ?mana|camne|camana|kenapa|mengapa|bila|berapa|boleh|adakah|terangkan|jelaskan|cara)\b", re.I)
+_QPHRASE = re.compile(
+    r"\b(?:what is|what are|meaning of|difference between|how (?:to|do|does|can)|explain|apa itu|apa maksud|maksud|"
+    r"beza|perbezaan|macam ?mana|cara nak|cara untuk|vs|versus)\b", re.I)
+
+
+def is_knowledge_question(text):
+    t = (text or "").strip()
+    if len(t.split()) < 2:              # one word ("understand", "ok", "bnpl") is never enough on its own
+        return t.endswith("?") and len(t) > 3
+    return t.endswith("?") or bool(_QWORD.search(t)) or bool(_QPHRASE.search(t))
+
 
 @dataclass
 class Passage:
@@ -257,6 +273,6 @@ def rag_index():
 
 def answer(question, lang="en"):
     """Entry point used by the chat service."""
-    if not llm.available():
+    if not llm.available() or not is_knowledge_question(question):
         return None
     return rag_index().answer(question, lang)

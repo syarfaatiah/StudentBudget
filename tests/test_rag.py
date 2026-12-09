@@ -189,3 +189,17 @@ def test_money_commands_never_go_to_rag(client, monkeypatch, with_key):
     client.register("ragu4")
     r = client.post("/api/chat", {"message": "beli nasi lemak rm5"}).get_json()
     assert r["decision"] == "confirm" and not called
+
+
+@pytest.mark.parametrize("text", ["understand", "ok", "faham", "thanks", "ok faham", "i understand now", "thank you so much"])
+def test_small_talk_never_goes_to_rag(client, monkeypatch, with_key, text):
+    called = []
+    monkeypatch.setattr(llm, "answer_from_passages", lambda *a: called.append(1) or "Compound interest grows [1].")
+    client.register("ragst" + str(abs(hash(text)) % 10000))
+    r = client.post("/api/chat", {"message": text}).get_json()
+    assert r["source"] != "rag" and not called
+
+
+@pytest.mark.parametrize("text", ["what is compound interest", "apa itu BNPL", "compound interest?", "beza debit card dengan credit card"])
+def test_questions_are_knowledge_questions(text):
+    assert rag.is_knowledge_question(text)
