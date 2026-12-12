@@ -13,15 +13,15 @@ from sklearn.preprocessing import StandardScaler
 
 CSV = Path(__file__).resolve().parent.parent.parent / "data" / "external" / "student_spending.csv"
 FEATS = ["food", "transport", "study", "entertainment", "shopping", "health", "spend_ratio"]
-NAMES = {"food": "Food-heavy", "transport": "Commuter", "study": "Study-focused", "entertainment": "Fun-first", "shopping": "Shopper", "health": "Health-conscious", "spend_ratio": "High-outflow"}
+NAMES = {"food": "Food-heavy", "transport": "Travel-heavy", "study": "Study-focused", "entertainment": "Fun-heavy", "shopping": "Shopper", "health": "Health-conscious", "spend_ratio": "Spends most of what comes in"}
 TIPS = {
-    "food": ("Most of your money goes on food. Meal-prep or cheaper kantin days will move the needle fastest.", "Kebanyakan duit untuk makan. Masak sendiri atau makan kantin lebih kerap paling cepat menjimatkan."),
-    "transport": ("Transport is your biggest slice. Monthly passes or carpooling usually beat per-ride fares.", "Pengangkutan paling besar. Pas bulanan atau tumpang kawan selalunya lebih murah."),
-    "study": ("You invest a lot in study costs. Check second-hand books and library copies.", "Banyak belanja untuk kos belajar. Cuba buku terpakai dan pinjam di perpustakaan."),
-    "entertainment": ("Fun comes first for you. Set a fixed monthly fun budget so it never eats into food and rent.", "Hiburan didahulukan. Tetapkan bajet hiburan bulanan supaya tak makan duit makan dan sewa."),
-    "shopping": ("Shopping/personal items are your big slice. Try a 24-hour wait before non-essentials.", "Beli-belah ialah bahagian besar. Cuba tunggu 24 jam sebelum beli barang tak perlu."),
-    "health": ("Health spending stands out. Check campus clinic and generic medicines before pharmacy brands.", "Belanja kesihatan menonjol. Cuba klinik kampus dan ubat generik."),
-    "spend_ratio": ("You spend a high share of what comes in. Pay yourself first: move savings out on allowance day.", "Awak belanja sebahagian besar pendapatan. Asingkan simpanan pada hari elaun masuk."),
+    "food": ("Most of your money goes on food. Cooking your own meals or eating at the kantin more often saves the most.", "Kebanyakan duit untuk makan. Masak sendiri atau makan kantin lebih kerap paling cepat menjimatkan."),
+    "transport": ("Travel takes the biggest part of your money. A monthly pass or sharing rides with friends is usually cheaper.", "Pengangkutan paling besar. Pas bulanan atau tumpang kawan selalunya lebih murah."),
+    "study": ("You spend a lot on study things. Try second-hand books or borrow from the library.", "Banyak belanja untuk kos belajar. Cuba buku terpakai dan pinjam di perpustakaan."),
+    "entertainment": ("Fun takes a big part of your money. Set a fixed fun budget each month so you still have enough for food and rent.", "Hiburan didahulukan. Tetapkan bajet hiburan bulanan supaya tak makan duit makan dan sewa."),
+    "shopping": ("Shopping takes a big part of your money. Wait 24 hours before buying things you do not really need.", "Beli-belah ialah bahagian besar. Cuba tunggu 24 jam sebelum beli barang tak perlu."),
+    "health": ("You spend quite a lot on health. Try the campus clinic and cheaper generic medicine first.", "Belanja kesihatan menonjol. Cuba klinik kampus dan ubat generik."),
+    "spend_ratio": ("You spend most of the money you receive. Put some aside for savings as soon as your allowance comes in.", "Awak belanja sebahagian besar pendapatan. Asingkan simpanan pada hari elaun masuk."),
 }
 
 
@@ -107,4 +107,4 @@ def assess(c, uid, today, lang="en"):
             "tip": TIPS[lab][1 if lang == "bm" else 0], "shares": {k: round(v, 2) for k, v in shares.items()},
             "model": {"k": pr.k, "silhouette": round(pr.silhouette, 3), "cluster_sizes": pr.sizes, "soft_clusters": soft,
                       "data": "Kaggle student_spending.csv (fictional/synthetic, 1000 rows)"},
-            "caveat": "Clusters are soft: read this as 'closest profile', not a fixed type." if soft else "Moderately separated clusters."}
+            "caveat": "This is only the closest match, not a fixed type." if soft else "This is a fairly clear match."}

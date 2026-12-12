@@ -41,6 +41,8 @@ CREATE TABLE IF NOT EXISTS user_profiles(
   daily_summary_hour INTEGER NOT NULL DEFAULT 20 CHECK(daily_summary_hour BETWEEN 0 AND 23),
   low_balance_threshold REAL NOT NULL DEFAULT 20 CHECK(low_balance_threshold >= 0),
   welfare_opt_in INTEGER NOT NULL DEFAULT 1,
+  notify_log_reminder INTEGER NOT NULL DEFAULT 1,
+  log_reminder_hour INTEGER NOT NULL DEFAULT 19 CHECK(log_reminder_hour BETWEEN 0 AND 23),
   home_lat REAL,
   home_lng REAL
 );
@@ -287,6 +289,11 @@ def _migrate(conn):
     g = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='goals'").fetchone()
     if g and "saved" not in g[0]:   # v2.2: savings progress (current savings toward the target); existing goals start at 0
         conn.execute("ALTER TABLE goals ADD COLUMN saved REAL NOT NULL DEFAULT 0 CHECK(saved >= 0)")
+        conn.commit()
+    up = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='user_profiles'").fetchone()
+    if up and "notify_log_reminder" not in up[0]:   # v2.3: daily "did you log your money in/out?" reminder
+        conn.execute("ALTER TABLE user_profiles ADD COLUMN notify_log_reminder INTEGER NOT NULL DEFAULT 1")
+        conn.execute("ALTER TABLE user_profiles ADD COLUMN log_reminder_hour INTEGER NOT NULL DEFAULT 19 CHECK(log_reminder_hour BETWEEN 0 AND 23)")
         conn.commit()
     sg = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='shared_groups'").fetchone()
     if sg and "invite_code" not in sg[0]:   # v2.3: join-by-code; old groups get a code lazily when first opened

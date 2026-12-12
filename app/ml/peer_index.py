@@ -151,11 +151,16 @@ def predict(raw):
             "n_students": n, "interval": "80% cross-conformal", "text": _text(pct, lo, hi)}
 
 
+def _side(x):
+    x = round(x)
+    return "about the same" if x == 0 else f"{abs(x)}% {'more' if x > 0 else 'less'}"
+
+
 def _text(pct, lo, hi):
-    side = "above" if pct > 0 else "below"
-    return (f"Students like you spend about {abs(pct)}% {side} the average student in this survey "
-            f"(likely between {round((lo - 1) * 100):+d}% and {round((hi - 1) * 100):+d}%).") if abs(pct) >= 2 else \
-        f"Students like you spend about the same as the average student in this survey (likely between {round((lo - 1) * 100):+d}% and {round((hi - 1) * 100):+d}%)."
+    rng = f"It could be anywhere from {_side((lo - 1) * 100)} to {_side((hi - 1) * 100)}."
+    if abs(pct) < 2:
+        return f"Students like you spend about the same as the average student in the survey. {rng}"
+    return f"Students like you spend about {abs(pct)}% {'more' if pct > 0 else 'less'} than the average student in the survey. {rng}"
 
 
 def info():

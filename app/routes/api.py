@@ -131,7 +131,7 @@ def whoami():
 
 # ------------------------------------------------------------------ profile
 PROFILE_FIELDS = ("display_name", "university", "monthly_allowance", "opening_balance", "period_start_day", "next_allowance_date",
-                  "auto_confirm_high", "notify_telegram", "notify_daily_summary", "daily_summary_hour", "low_balance_threshold", "welfare_opt_in")
+                  "auto_confirm_high", "notify_telegram", "notify_daily_summary", "daily_summary_hour", "low_balance_threshold", "welfare_opt_in", "notify_log_reminder", "log_reminder_hour")
 
 
 @bp.get("/profile")
@@ -166,10 +166,13 @@ def put_profile():
     try:
         new["period_start_day"] = int(new["period_start_day"])
         new["daily_summary_hour"] = int(new["daily_summary_hour"])
+        new["log_reminder_hour"] = int(new["log_reminder_hour"])
     except (TypeError, ValueError):
         raise ValueError("Start day and summary hour must be whole numbers.")
     if not 1 <= new["period_start_day"] <= 28:
         raise ValueError("Budget period start day must be between 1 and 28.")
+    if not 0 <= new["log_reminder_hour"] <= 23:
+        raise ValueError("Reminder hour must be between 0 and 23.")
     if not 0 <= new["daily_summary_hour"] <= 23:
         raise ValueError("Summary hour must be between 0 and 23.")
     nad = (new["next_allowance_date"] or "").strip() or None
@@ -180,7 +183,7 @@ def put_profile():
         except ValueError as e:
             raise ValueError(str(e) if "future" in str(e) else "Next allowance date must be YYYY-MM-DD.")
     new["next_allowance_date"] = nad
-    for k in ("auto_confirm_high", "notify_telegram", "notify_daily_summary", "welfare_opt_in"):
+    for k in ("auto_confirm_high", "notify_telegram", "notify_daily_summary", "welfare_opt_in", "notify_log_reminder"):
         new[k] = 1 if new[k] in (1, True, "1", "true", "on") else 0
     sets = ", ".join(f"{k}=?" for k in PROFILE_FIELDS)
     g.db.execute(f"UPDATE user_profiles SET {sets} WHERE user_id=?", (*[new[k] for k in PROFILE_FIELDS], me()))
