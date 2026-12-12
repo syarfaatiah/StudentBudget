@@ -7,6 +7,7 @@ THEIR SHARE ONLY (source='group'). The full bill is never added to anyone's pers
 index (user_id, shared_expense_id) makes duplicates impossible. Settlement payments between friends are not
 personal expenses (the share was already counted), so they only change the group balances.
 """
+import secrets
 from datetime import date
 
 from app import db as dbm
@@ -41,11 +42,60 @@ def _name(c, uid):
     return r["display_name"] if r else f"user {uid}"
 
 
+_CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"   # no 0/O/1/I so a code is easy to read out
+
+
+def _new_code(c):
+    for _ in range(20):
+        code = "".join(secrets.choice(_CODE_CHARS) for _ in range(8))
+        if not c.execute("SELECT 1 FROM shared_groups WHERE invite_code=?", (code,)).fetchone():
+            return code
+    raise GroupError("Could not create a code. Try again.")
+
+
+def ensure_code(c, group_id):
+    r = c.execute("SELECT invite_code FROM shared_groups WHERE id=?", (group_id,)).fetchone()
+    if r and not r["invite_code"]:
+        code = _new_code(c)
+        c.execute("UPDATE shared_groups SET invite_code=? WHERE id=?", (code, group_id))
+        return code
+    return r["invite_code"] if r else None
+
+
+def reset_code(c, uid, group_id, ip=None):
+    g = c.execute("SELECT created_by FROM shared_groups WHERE id=?", (group_id,)).fetchone()
+    require_member(c, uid, group_id)
+    if g["created_by"] != uid:
+        raise PermissionError("Only the group owner can change the code.")
+    code = _new_code(c)
+    c.execute("UPDATE shared_groups SET invite_code=? WHERE id=?", (code, group_id))
+    dbm.audit(c, uid, "reset_code", "group", group_id, ip=ip)
+    return code
+
+
+def join_by_code(c, uid, code, ip=None):
+    code = "".join(ch for ch in (code or "").upper() if ch.isalnum())
+    if len(code) != 8:
+        raise GroupError("That code is not valid.")
+    g = c.execute("SELECT id, name FROM shared_groups WHERE invite_code=?", (code,)).fetchone()
+    if not g:
+        raise GroupError("That code is not valid.")
+    m = c.execute("SELECT id, status FROM group_members WHERE group_id=? AND user_id=?", (g["id"], uid)).fetchone()
+    if m and m["status"] == "active":
+        raise GroupError("You are already in this group.")
+    if m:
+        c.execute("UPDATE group_members SET status='active', joined_at=? WHERE id=?", (dbm.now_iso(), m["id"]))
+    else:
+        c.execute("INSERT INTO group_members(group_id,user_id,status,invited_by,joined_at) VALUES(?,?,'active',NULL,?)", (g["id"], uid, dbm.now_iso()))
+    dbm.audit(c, uid, "join_by_code", "group", g["id"], ip=ip)
+    return g["id"]
+
+
 def create_group(c, uid, name, ip=None):
     name = (name or "").strip()
     if not 2 <= len(name) <= 60:
         raise GroupError("Group name must be 2-60 characters.")
-    gid = c.execute("INSERT INTO shared_groups(name,created_by,created_at) VALUES(?,?,?)", (name, uid, dbm.now_iso())).lastrowid
+    gid = c.execute("INSERT INTO shared_groups(name,created_by,created_at,invite_code) VALUES(?,?,?,?)", (name, uid, dbm.now_iso(), _new_code(c))).lastrowid
     c.execute("INSERT INTO group_members(group_id,user_id,status,invited_by,joined_at) VALUES(?,?,'active',?,?)", (gid, uid, uid, dbm.now_iso()))
     dbm.audit(c, uid, "create", "group", gid, after={"name": name}, ip=ip)
     return gid
@@ -235,6 +285,7 @@ def list_groups(c, uid):
 
 def group_detail(c, uid, group_id):
     require_member(c, uid, group_id)
+    ensure_code(c, group_id)
     g = c.execute("SELECT * FROM shared_groups WHERE id=?", (group_id,)).fetchone()
     members = _active_members(c, group_id)
     names = {m: _name(c, m) for m in members}
@@ -249,5 +300,5 @@ def group_detail(c, uid, group_id):
                for s in c.execute("SELECT * FROM settlements WHERE group_id=? ORDER BY id DESC", (group_id,)).fetchall()]
     sugg = [dict(s) | {"from_name": names[s["from_user"]], "to_name": names[s["to_user"]]} for s in suggest_settlements(net)]
     pending = [m["user_id"] for m in c.execute("SELECT user_id FROM group_members WHERE group_id=? AND status='invited'", (group_id,))]
-    return {"group": dict(g), "me": uid, "members": [{"user_id": m, "name": names[m], "balance": _rm(net.get(m, 0))} for m in members],
+    return {"group": dict(g), "me": uid, "is_owner": g["created_by"] == uid, "members": [{"user_id": m, "name": names[m], "balance": _rm(net.get(m, 0))} for m in members],
             "invited": [_name(c, p) for p in pending], "expenses": expenses, "settlements": settles, "suggested": sugg}

@@ -15,6 +15,7 @@ async function open(id) {
   $("#detail").innerHTML = `<div class="card p-3 mb-3"><h2 class="h5">${esc(d.group.name)}</h2>
    <div class="row g-2 mb-2">${d.members.map(m => `<div class="col-6 col-md-4"><div class="border rounded p-2 small"><strong>${esc(m.name)}</strong><br><span class="${m.balance < 0 ? "text-bad" : "text-ok"}">${m.balance < 0 ? "owes " + rm(-m.balance) : m.balance > 0 ? "is owed " + rm(m.balance) : "settled"}</span></div></div>`).join("")}</div>
    ${d.invited.length ? `<div class="small text-muted">Pending invites: ${d.invited.map(esc).join(", ")}</div>` : ""}
+   <div class="small mt-2">Invite code: <code class="fs-6" id="icode">${esc(d.group.invite_code)}</code> <button type="button" class="btn btn-sm btn-light" id="ccopy">Copy</button>${d.is_owner ? ' <button type="button" class="btn btn-sm btn-light" id="creset">New code</button>' : ""}<div class="text-muted">Share this code with friends. They paste it under "Join with a code".</div></div>
    <form id="inv" class="input-group input-group-sm mt-2"><input class="form-control" name="identifier" placeholder="Invite by username or email" required><button class="btn btn-outline-primary">Invite</button></form></div>
   <div class="card p-3 mb-3"><h3 class="h6">Add shared expense</h3><form id="gx" class="row g-2">
    <div class="col-md-4"><input class="form-control form-control-sm" name="description" placeholder="Dinner" required maxlength="100"></div>
@@ -30,6 +31,8 @@ async function open(id) {
   <div class="card p-3"><h3 class="h6">Expenses</h3>${d.expenses.map(e => `<div class="border-top py-2 small"><div class="d-flex justify-content-between"><span><strong>${esc(e.description)}</strong> · ${e.date} · paid by ${esc(e.paid_by_name)}</span><span>${rm(e.amount)} ${e.can_delete ? `<button class="btn btn-sm btn-light" data-del="${e.id}">🗑️</button>` : ""}</span></div><div class="text-muted">${e.splits.map(s => `${esc(s.name)} ${rm(s.share)}`).join(" · ")}</div></div>`).join("") || '<div class="text-muted small">No shared expenses yet.</div>'}</div>`;
   const rel = fn => async ev => { try { await fn(ev); open(id); loadList(); } catch (x) { fail(x); } };
   $("#inv").onsubmit = ev => { ev.preventDefault(); rel(async () => { await api(`/api/groups/${id}/invite`, { method: "POST", body: Object.fromEntries(new FormData(ev.target)) }); toast("Invitation sent"); })(ev); };
+  $("#ccopy").onclick = async () => { const t = $("#icode").textContent; try { await navigator.clipboard.writeText(t); } catch (x) { } toast("Code copied: " + t); };
+  if ($("#creset")) $("#creset").onclick = e => confirm("Make a new code? The old code stops working.") && rel(async () => { await api(`/api/groups/${id}/code/reset`, { method: "POST" }); toast("New code made"); })(e);
   $("#st").onchange = () => { const c = $("#st").value === "custom"; $("#custom").classList.toggle("d-none", !c); $("#parts").classList.toggle("d-none", c); };
   $("#gx").onsubmit = ev => {
     ev.preventDefault();
@@ -47,5 +50,9 @@ async function open(id) {
 $("#gnew").addEventListener("submit", async e => {
   e.preventDefault();
   try { const r = await api("/api/groups", { method: "POST", body: Object.fromEntries(new FormData(e.target)) }); e.target.reset(); await loadList(); open(r.id); } catch (x) { fail(x); }
+});
+$("#gjoin").addEventListener("submit", async e => {
+  e.preventDefault();
+  try { const r = await api("/api/groups/join", { method: "POST", body: Object.fromEntries(new FormData(e.target)) }); e.target.reset(); toast("Joined the group"); await loadList(); open(r.id); } catch (x) { fail(x); }
 });
 loadList();

@@ -17,7 +17,7 @@ def create_app(test_config=None):
     if test_config:
         app.config.update(test_config)
     dbm.init_db()
-    if not (test_config or {}).get("TESTING"):
+    if config.ML_WARMUP and not (test_config or {}).get("TESTING"):
         import threading
 
         def _warm():   # train the small ML models in the background so the first dashboard load is fast

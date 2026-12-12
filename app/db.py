@@ -62,7 +62,8 @@ CREATE TABLE IF NOT EXISTS shared_groups(
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   name TEXT NOT NULL CHECK(length(name) BETWEEN 2 AND 60),
   created_by INTEGER NOT NULL REFERENCES users(id),
-  created_at TEXT NOT NULL
+  created_at TEXT NOT NULL,
+  invite_code TEXT
 );
 CREATE TABLE IF NOT EXISTS group_members(
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -277,7 +278,7 @@ def connect(path=None):
     conn = sqlite3.connect(path, timeout=15)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
-    conn.execute("PRAGMA journal_mode = WAL")
+    conn.execute(f"PRAGMA journal_mode = {getattr(config, "SQLITE_JOURNAL", "WAL")}")
     return conn
 
 
@@ -286,6 +287,10 @@ def _migrate(conn):
     g = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='goals'").fetchone()
     if g and "saved" not in g[0]:   # v2.2: savings progress (current savings toward the target); existing goals start at 0
         conn.execute("ALTER TABLE goals ADD COLUMN saved REAL NOT NULL DEFAULT 0 CHECK(saved >= 0)")
+        conn.commit()
+    sg = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='shared_groups'").fetchone()
+    if sg and "invite_code" not in sg[0]:   # v2.3: join-by-code; old groups get a code lazily when first opened
+        conn.execute("ALTER TABLE shared_groups ADD COLUMN invite_code TEXT")
         conn.commit()
     row = conn.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='pending_actions'").fetchone()
     if row and "plan_apply" not in row[0]:   # v2.1: new pending kind -> rebuild the table with the wider CHECK (pending rows are short-lived)

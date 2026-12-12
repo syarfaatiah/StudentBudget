@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
-<h1 class="h4 mb-3">Shared Expenses</h1><div class="row g-3"><div class="col-lg-4"><div class="card p-3 mb-3"><h2 class="h6">My groups</h2><div id="glist"></div><form id="gnew" class="input-group mt-2"><input class="form-control" name="name" placeholder="New group (e.g. Rumah sewa)" maxlength="60" required><button class="btn btn-primary">Create</button></form></div></div>
+<h1 class="h4 mb-3">Shared Expenses</h1><div class="row g-3"><div class="col-lg-4"><div class="card p-3 mb-3"><h2 class="h6">My groups</h2><div id="glist"></div><form id="gnew" class="input-group mt-2"><input class="form-control" name="name" placeholder="New group (e.g. Rumah sewa)" maxlength="60" required><button class="btn btn-primary">Create</button></form>
+<form id="gjoin" class="input-group mt-2"><input class="form-control text-uppercase" name="code" placeholder="Join with a code (e.g. K7M2QX4D)" maxlength="12" required autocomplete="off"><button class="btn btn-outline-primary">Join</button></form></div></div>
 <div class="col-lg-8"><div id="detail" class="text-muted">Select or create a group.</div></div></div>
 {% endblock %}
 {% block scripts %}<script src="{{ url_for('static', filename='js/groups.js') }}"></script>{% endblock %}

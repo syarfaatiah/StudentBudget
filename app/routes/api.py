@@ -574,6 +574,28 @@ def groups_create():
     return jsonify(id=groups.create_group(g.db, me(), body().get("name"), ip())), 201
 
 
+@bp.post("/groups/join")
+@student_required
+@api
+def groups_join():
+    key = "join:" + str(me())
+    if security.throttled(key):
+        return jsonify(error="Too many wrong codes. Try again later."), 429
+    try:
+        gid = groups.join_by_code(g.db, me(), body().get("code"), ip())
+    except groups.GroupError:
+        security.record_fail(key)
+        raise
+    return jsonify(id=gid), 201
+
+
+@bp.post("/groups/<int:gid>/code/reset")
+@student_required
+@api
+def groups_reset_code(gid):
+    return jsonify(code=groups.reset_code(g.db, me(), gid, ip()))
+
+
 @bp.get("/groups/<int:gid>")
 @student_required
 @api
