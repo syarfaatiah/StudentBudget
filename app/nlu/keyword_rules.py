@@ -18,7 +18,7 @@ RULES = [
     ("history", re.compile(r"\b(last|latest|recent|terakhir|terbaru|senarai|list)\b.*\b(transactions?|transaksi|belanja|expenses?|spending)\b|\b(transactions?|transaksi)\b.*\b(last|terakhir|semalam|yesterday)\b|^\W*(history|sejarah|transaksi)\W*$")),
     ("summary", re.compile(r"\b(ringkasan|summary|rumusan|breakdown)\b|\bberapa\b.*\b(habis|belanja|spend)\b.*\b(utk|untuk|for|on|kat)\b|\bhow much (did|have) i (spend|spent)\b|\bspending\b")),
     ("aid_help", re.compile(r"\b(bantuan|aid|financial help|zakat|tabung|bursary|mohon bantuan)\b")),
-    ("check_balance", re.compile(r"^\W*(balans|balance|baki|bal)\W*$|\b(masih ada|ada lagi|tinggal|berapa lagi|lagi berapa)\b.*\b(duit|wang|money)\b|\bduit\b.*\b(tinggal|abis|habis|ada lagi|masih ada)\b.*\b(brapa|berapa|ke|tak|belom|belum)\b|\b(my|aku|saya)\b.*\bbalance\b|\bbaki\b.*\b(brapa|berapa|skrg|sekarang)\b|\bhow much (money )?(do i have|is left)\b|\bwassup money\b")),
+    ("check_balance", re.compile(r"^\W*(balans|balance|baki|bal)(\s+(pls|plz|please|la|lah|je|jer|eh|ek|ya|dulu|dlu|sis|bro))*\W*$|\b(masih ada|ada lagi|tinggal|berapa lagi|lagi berapa)\b.*\b(duit|wang|money)\b|\bduit\b.*\b(tinggal|abis|habis|ada lagi|masih ada)\b.*\b(brapa|berapa|ke|tak|belom|belum)\b|\b(my|aku|saya)\b.*\bbalance\b|\bbaki\b.*\b(brapa|berapa|skrg|sekarang)\b|\bhow much (money )?(do i have|is left)\b|\bwassup money\b")),
     ("monthly_advice", re.compile(r"\b(risau|worried|worry|takut)\b.*\b(duit|money|cukup)\b")),
 ]
 
